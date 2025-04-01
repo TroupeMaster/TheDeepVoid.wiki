@@ -7,7 +7,7 @@ Light in the Deep Void isn't permanent. Anything that has a light level higher t
 
 ## Exceptions
 
-Some light sources do not get destroyed in the Void. These include the Ferryman's Lantern, Beacon, Eye Vines, Voidlights, Dead Ferryman, Big Eyes and Voidrium Glass. If the config is set to true, Soul Lights will also never break. Safe lights do not scare off the [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker), unlike regular lights.
+Some light sources do not get destroyed in the Void. These include the Ferryman's Lantern, Beacon, Eye Vines, Voidlights, Dead Ferryman, Big Eyes and Voidrium Glass. If the config is set to true, Soul Lights will also never break. Safe lights do not scare off the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker), unlike regular lights.
 
 ![Ferryman's Lantern](https://i.postimg.cc/MZhkFFHX/ferryman-lantern.png)
 ***
@@ -16,4 +16,4 @@ Some light sources do not get destroyed in the Void. These include the Ferryman'
 
 ## Under y=0
 
-When under y=0, lights will never break, even if the Player isn't near them. Instead, [Shadows](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#shadow) will spawn around the lights and begin slowly walking toward the light sources. When near, Shadows will break the light source and despawn. When a Player is inside light under y=0, the Darkness fog will become less thick around them.
+When under y=0, lights will never break, even if the Player isn't near them. Instead, [Shadows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#shadow) will spawn around the lights and begin slowly walking toward the light sources. When near, Shadows will break the light source and despawn. When a Player is inside light under y=0, the Darkness fog will become less thick around them.
