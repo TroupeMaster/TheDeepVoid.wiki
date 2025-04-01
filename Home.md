@@ -5,14 +5,14 @@ The Deep Void is a mod that adds a new dimension to Minecraft. ''What is at the 
 ***
 ## Wiki
 
-[Getting Started](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Getting-Started)
+[Getting Started](https://github.com/TroupeMaster/TheDeepVoid/wiki/Getting-Started)
 
-[Light](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Light)
+[Light](https://github.com/TroupeMaster/TheDeepVoid/wiki/Light)
 
-[Mobs](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Mobs)
+[Mobs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs)
 
-[Biomes](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Biomes)
+[Biomes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes)
 
-[Leaving The Dimension](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Leaving-the-dimension)
+[Leaving The Dimension](https://github.com/TroupeMaster/TheDeepVoid/wiki/Leaving-the-dimension)
 
-[The Glutton Block](https://github.com/Mortius-Mods/TheDeepVoid/wiki/The-Glutton-Block)
+[The Glutton Block](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Glutton-Block)
