@@ -9,7 +9,7 @@ The Forgotten Valley is a hilly wastelands of bones. The ground is fully made up
 
 Ores that generate here are: Onyx Ore and Lavendite Ore.
 
-Mobs that spawn here are: [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker).
+Mobs that spawn here are: [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker).
 
 ## Ashen Crags
 ![An ash-filled hilly and lukewarm wasteland with smoke vents and lava geysers](https://i.postimg.cc/kgzJQJmT/ashen-crags-new.png)
@@ -18,7 +18,7 @@ The Ashen Crags is a ash-filled hilly area with smoke vents and lava geysers. Pi
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Sulfur Ore and Bismuth Ore.
 
-Mobs that spawn here are: [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
 
 ## Grim Canopy
 ![A forest with ''trees'' make out of bones and corpses and infested trees](https://i.postimg.cc/8z5cdXrz/grim-canopy.png)
@@ -27,7 +27,7 @@ The Grim Canopy is a sort of forest composed of tree-like structures made out of
 
 Ores that generate here are: Onyx Ore and Lavendite Ore.
 
-Mobs that spawn here are: [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
 
 ## Watching Undergrowth
 ![An undergrowth filled with watching willows and twisting infested roots](https://i.postimg.cc/tRZYV6bK/watching-undergrowth.png)
@@ -54,7 +54,7 @@ The Mourning Graveyard is a sorrowful place filled with ancient fossils and corp
 
 Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
 
-Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
 
 ## Filled Graveyard
 ![A Mourning Graveyard fully covered in skulls and bones](https://i.postimg.cc/P567bvn1/filled-graveyard.png)
@@ -63,7 +63,7 @@ The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made u
 
 Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
 
-Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse).
+Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse).
 
 ## Crawler Nest
 ![A putrid area full of death and covered in goo](https://i.postimg.cc/j2Z6VNXX/crawler-nest.png)
