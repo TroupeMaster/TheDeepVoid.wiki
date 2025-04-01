@@ -18,7 +18,7 @@ The Ashen Crags is a ash-filled hilly area with smoke vents and lava geysers. Pi
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Sulfur Ore and Bismuth Ore.
 
-Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Grim Canopy
 ![A forest with ''trees'' make out of bones and corpses and infested trees](https://i.postimg.cc/8z5cdXrz/grim-canopy.png)
@@ -27,7 +27,7 @@ The Grim Canopy is a sort of forest composed of tree-like structures made out of
 
 Ores that generate here are: Onyx Ore and Lavendite Ore.
 
-Mobs that spawn here are: [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Watching Undergrowth
 ![An undergrowth filled with watching willows and twisting infested roots](https://i.postimg.cc/tRZYV6bK/watching-undergrowth.png)
@@ -36,7 +36,7 @@ The Watching Undergrowth is an undergrowth filled with Watching Willows and twis
 
 Ores that generate here are: Onyx Ore and Lavendite Ore.
 
-Mobs that spawn here are: [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Mobs#death-vulture) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Windswept Hollow
 ![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/FFZn3Yxx/windswept-hollow.png)
@@ -45,7 +45,7 @@ The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient 
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Sulfur Ore, Bismuth Ore and Grim Soil.
 
-Mobs that spawn here are: [Death's Maws](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#void-watcher), [Centigazes](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#centigaze) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher), [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Mourning Graveyard
 ![A stony plain with fossils all over](https://i.postimg.cc/mZYyKkpF/mourning-graveyard.png)
@@ -54,7 +54,7 @@ The Mourning Graveyard is a sorrowful place filled with ancient fossils and corp
 
 Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
 
-Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Filled Graveyard
 ![A Mourning Graveyard fully covered in skulls and bones](https://i.postimg.cc/P567bvn1/filled-graveyard.png)
@@ -63,7 +63,7 @@ The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made u
 
 Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
 
-Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse).
+Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TTheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse).
 
 ## Crawler Nest
 ![A putrid area full of death and covered in goo](https://i.postimg.cc/j2Z6VNXX/crawler-nest.png)
@@ -72,7 +72,7 @@ The Crawler Nest is the nest of Bone Crawlers. It smells of decay and rotting co
 
 Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redstone Ore, Lapis Lazuli Ore, Gold Ore, Diamond Ore, Onyx Ore, Lavendite Ore.
 
-Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler) is nearby.
+Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) is nearby.
 
 ## Drifting Monoliths
 ![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/QCQ8VkPQ/drifting-monoliths.png)
@@ -81,7 +81,7 @@ The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Cinnabar Ore and Voidrium Ore.
 
-Mobs that spawn here are: [Overseers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#overseer).
+Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#overseer).
 
 ## Gloomy Deathgrounds
 ![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
@@ -90,7 +90,7 @@ The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red F
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
 
-Mobs that spawn here are: [Lickers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#licker), [Flesh Cubes](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#flesh-cube), [Spore Spewers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#spore-spewer), [Devourers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#devourer), [Beholders](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#beholder), [Everhungers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#everhunger) and [Amalgams](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#amalgam).
+Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#licker), [Flesh Cubes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-cube), [Spore Spewers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#spore-spewer), [Devourers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#devourer), [Beholders](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder), [Everhungers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#everhunger) and [Amalgams](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#amalgam).
 
 ## Staring Hills
 ![A vast somewhat hilly plain with giant eyes coming out of the ground](https://i.postimg.cc/vm2vTC6s/staring-hills.png)
@@ -99,4 +99,4 @@ The Staring Hills is made up of a creature in the process of dying, still living
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
 
-Mobs that spawn here are: [Swarmers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#swarmer), [Eyekins](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#eyekin), [Scarecrows](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#scarecrow), [Lickers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#licker), [Beholders](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#beholder), [Everhungers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#everhunger) and [Amalgams](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#amalgam).
+Mobs that spawn here are: [Swarmers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#swarmer), [Eyekins](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eyekin), [Scarecrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow), [Lickers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#licker), [Beholders](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder), [Everhungers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#everhunger) and [Amalgams](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#amalgam).
