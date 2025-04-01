@@ -1,0 +1,102 @@
+## Introduction
+
+The Deep Void is composed of many distinct areas with their own unique atmosphere, mobs and mechanics. Your journey through the dimension is going to be far from boring with all these biomes to explore !
+
+## Forgotten Valley
+![A valley made out of thousands of bones ](https://i.postimg.cc/hhRvmbqK/forgotten-valley.png)
+
+The Forgotten Valley is a hilly wastelands of bones. The ground is fully made up of Blocks Of Bone Pile and Bone Marrow, Rotten Grass, Mossy Bone Pile, Pile Of Bones, Corpses and Cave Growth can generate here. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore and Lavendite Ore.
+
+Mobs that spawn here are: [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker).
+
+## Ashen Crags
+![An ash-filled hilly and lukewarm wasteland with smoke vents and lava geysers](https://i.postimg.cc/kgzJQJmT/ashen-crags-new.png)
+
+The Ashen Crags is a ash-filled hilly area with smoke vents and lava geysers. Pillars made of Deepslate and Blocks Of Bone Pile generate here. The ground is made up of Ancient Deepslate. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore, Sulfur Ore and Bismuth Ore.
+
+Mobs that spawn here are: [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+
+## Grim Canopy
+![A forest with ''trees'' make out of bones and corpses and infested trees](https://i.postimg.cc/8z5cdXrz/grim-canopy.png)
+
+The Grim Canopy is a sort of forest composed of tree-like structures made out of bones and corpses. Watching Willows also grow here. The ground is composed of Mossy Bone Piles and Blocks Of Bone Pile. A grey fog is omnipresent in this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore and Lavendite Ore.
+
+Mobs that spawn here are: [Fool Eaters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+
+## Watching Undergrowth
+![An undergrowth filled with watching willows and twisting infested roots](https://i.postimg.cc/tRZYV6bK/watching-undergrowth.png)
+
+The Watching Undergrowth is an undergrowth filled with Watching Willows and twisting infested roots. The ground is made up of Ancient Deepslate and Mossy Bone Piles also generate here and there. Void Ash covers the growth and a thick vegetation is present. An ominous creaking sound can be heard throughout the biome, as if the forest itself is alive and concious of your presence. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore and Lavendite Ore.
+
+Mobs that spawn here are: [Rooted](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#death-vulture) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+
+## Windswept Hollow
+![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/FFZn3Yxx/windswept-hollow.png)
+
+The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient ruins and covered fossils. Watching Willows can rarely generate here. Some very scarce vegetation grow here. Desolate Caves are guaranteed to spawn under this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore, Sulfur Ore, Bismuth Ore and Grim Soil.
+
+Mobs that spawn here are: [Death's Maws](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#void-watcher), [Centigazes](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#centigaze) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+
+## Mourning Graveyard
+![A stony plain with fossils all over](https://i.postimg.cc/mZYyKkpF/mourning-graveyard.png)
+
+The Mourning Graveyard is a sorrowful place filled with ancient fossils and corpses all over. The ground is composed of Ancient Deepslate and Blocks Of Bone Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
+
+Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer) and [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned).
+
+## Filled Graveyard
+![A Mourning Graveyard fully covered in skulls and bones](https://i.postimg.cc/P567bvn1/filled-graveyard.png)
+
+The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made up of Blocks Of Skull Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
+
+Mobs that spawn here are: [Lurkers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#lurker), [Gravekeepers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#gravekeeper), [Roamers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#roamer), [Mourners](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mourner), [Wanderers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#wanderer), [Damneds](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#damned), [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#rotten-corpse).
+
+## Crawler Nest
+![A putrid area full of death and covered in goo](https://i.postimg.cc/j2Z6VNXX/crawler-nest.png)
+
+The Crawler Nest is the nest of Bone Crawlers. It smells of decay and rotting corpses and serves as breeding ground for Void Flee. A sort of greenish goo covers this whole biome. Bone Crawler Eggs lay all around the Nest and inside spheres of goo. A thick and suffocating green fog is always present and looming on top of the death-filled ground. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
+
+Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redstone Ore, Lapis Lazuli Ore, Gold Ore, Diamond Ore, Onyx Ore, Lavendite Ore.
+
+Mobs that spawn here are: [Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#bone-crawler) is nearby.
+
+## Drifting Monoliths
+![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/QCQ8VkPQ/drifting-monoliths.png)
+
+The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore, Cinnabar Ore and Voidrium Ore.
+
+Mobs that spawn here are: [Overseers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#overseer).
+
+## Gloomy Deathgrounds
+![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
+
+The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
+
+Mobs that spawn here are: [Lickers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#licker), [Flesh Cubes](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#flesh-cube), [Spore Spewers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#spore-spewer), [Devourers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#devourer), [Beholders](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#beholder), [Everhungers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#everhunger) and [Amalgams](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#amalgam).
+
+## Staring Hills
+![A vast somewhat hilly plain with giant eyes coming out of the ground](https://i.postimg.cc/vm2vTC6s/staring-hills.png)
+
+The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes.
+
+Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
+
+Mobs that spawn here are: [Swarmers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#swarmer), [Eyekins](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#eyekin), [Scarecrows](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#scarecrow), [Lickers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#licker), [Beholders](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#beholder), [Everhungers](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#everhunger) and [Amalgams](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#amalgam).
