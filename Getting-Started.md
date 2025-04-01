@@ -9,7 +9,7 @@ One may access this forsaken place through many means. The easiest way is fallin
 ## Light in the Deep Void
 ![The Lighthouse](https://i.postimg.cc/159Yd583/2025-03-29-12-10-35.png)
 
-Light is temporary in the Deep Void (see [Light](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Light)) and so it is advised to bring many light sources with you, like torches, to light your way through the dimension as you're not alone in this darkness (see [The Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker)).
+Light is temporary in the Deep Void (see [Light](https://github.com/TroupeMaster/TheDeepVoid/wiki/Light)) and so it is advised to bring many light sources with you, like torches, to light your way through the dimension as you're not alone in this darkness (see [The Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker)).
 
 ## Gear
 ![A player with diamond armor in the Deep Void next to a torch](https://i.postimg.cc/9QwP8vYf/2025-03-29-12-24-57.png)
