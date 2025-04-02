@@ -21,6 +21,8 @@ The Stalker is afraid of light (light entities) and will run away from them. Do 
 
 The Stalker can also break doors, trapdoors, fences, fence gates, walls and leaves, so it cannot be trapped by those methods. This ability can be removed in the configs.
 
+When alive, no other Stalkers or Stalking Stalkers can spawn and the Stalker Spawn Timer won't go up. When the Stalker is killed, the Spawn Timer will reset.
+
 ## Stalker Treat
 A Stalker Treat can be used to lower the Spawn Timer when right clicked. If the Stalker already spawned, the Stalker Treat can be thrown away from you by shift right clicking, which will make the Stalker go to where the Treat landed and will distract it for a few seconds. Stalker Treats can be crafted of found in chests in structures.
 
