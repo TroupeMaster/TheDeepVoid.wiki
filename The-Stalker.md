@@ -30,3 +30,5 @@ A Stalker Treat can be used to lower the Spawn Timer when right clicked. If the 
 ***
 ![Stalker Treat Recipe](https://i.postimg.cc/6QPrSkdT/stalker-treat-recipe.png)
 ***
+
+![The Stalker digging to the Player](https://i.postimg.cc/76fkP2Gm/stalker-dig.png)
