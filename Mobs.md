@@ -149,7 +149,7 @@ Spawns in: [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki
 | --- | --- | --- | --- |
 | 480 | 5 | 10 | 200 |
 
-The Stalker is a mysterious being that dwells in the darkness of the Deep Void. Its long claws can tear through the thickest of armor and its reverse bent legs allows it to run very, very fast, making it easily able to outrun a Player. The Stalker will inflict the Player with the Call Of The Void effect whenever it cannot reach its target. Each attack of the Stalker inflicts Decomposition I for 8 seconds.
+The Stalker is a mysterious being that dwells in the darkness of the Deep Void. Its long claws can tear through the thickest of armor and its reverse bent legs allows it to run very, very fast, making it easily able to outrun a Player. The Stalker will inflict the Player with the Call Of The Void effect whenever it cannot reach its target. Each attack of the Stalker inflicts Decomposition I for 8 seconds. (see [The Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker) for more details)
 
 The Stalker will always drop the Stalker's Claw on death.
 
