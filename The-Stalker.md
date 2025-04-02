@@ -4,6 +4,8 @@
 ## Introduction
 The Stalker is the most complex mob in the Deep Void. It serves as a punishment for the Player if they stay in darkness for an extended period of time, a bit like the Warden, but for darkness instead of vibrations.
 
+[Stalker (Mob)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker)
+
 ## Darkness
 When in an area with a light level of 0, the Stalker Spawn Timer will go up for each Player that isn't in light. Note that on multiplayer server the Spawn Timer might not be synced and multiple Stalkers can spawn. After exactly 40 seconds (which can be changed in the configs), the Stalker will spawn somewhere around the Player in a random direction with a random distance (which can be removed entirely in the configs).
 
