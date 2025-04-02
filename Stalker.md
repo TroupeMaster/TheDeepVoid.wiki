@@ -1,0 +1,1 @@
+![The Stalker shrouded in darkness](https://i.postimg.cc/nrKkbsLL/stalker-Darkness.png)
