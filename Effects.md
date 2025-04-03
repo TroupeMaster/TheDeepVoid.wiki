@@ -21,6 +21,7 @@ Golden Blood is an effect given to the Player when eating Ambrosia. It makes any
 Pain Killer is given to the Player when using an Onyx Needle. It inflicts Weakness IV for 3 seconds each tick. When the Player is attacked, the effect will be removed and the Player will be given Speed II for 12 seconds and Regeneration II for 12 seconds.
 
 ### Motherly Call
+![Motherly Call](https://i.postimg.cc/7ZNW3s8f/motherly-call.png)
 
 Motherly Call is given to the Player when pressing the ''Mother Call Out'' button when riding a Tamed Mother Bone Crawler. Every Tamed Bone Crawlers will follow the Owner when the effect is active, except Tamed Mother Bone Crawlers.
 
