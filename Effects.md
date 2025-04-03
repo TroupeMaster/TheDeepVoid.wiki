@@ -1,0 +1,52 @@
+## Beneficial Effects
+
+### Void's Blessing
+![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
+
+Void's Blessing is an effect given to the Player that prevents the Stalker from coming, makes darkness deal no damage to the Player and negates fall damage. It can be gotten through many means. When the Player enters the Deep Void, when riding a Wanderer, from the Cult Armor and when using an Eye Of The Deep inside a Somber Cathedral.
+
+### Rotten Heart
+![Rotten Heart](https://i.postimg.cc/QMWyWXbJ/rotten-heart.png)
+
+Rotten Heart is an effect that the Player can only get when using the special ability of the Rotten Bone and Grim Rotten Bone Armor. When active, the Player will be given Speed III for 0.5 seconds each tick and Invisibility I for 0.5 seconds each tick. When the Player attacks an entity under this effect, the Player will deal 2x damage and inflict Blindness I for 4 seconds to the entity.
+
+### Golden Blood
+![Golden Blood](https://i.postimg.cc/VvHqRtsr/golden-blood.png)
+
+Golden Blood is an effect given to the Player when eating Ambrosia. It makes any regeneration 1.5x more potent.
+
+### Pain Killer
+![Pain Killer](https://i.postimg.cc/q7jzyTvg/pain-killer.png)
+
+Pain Killer is given to the Player when using an Onyx Needle. It inflicts Weakness IV for 3 seconds each tick. When the Player is attacked, the effect will be removed and the Player will be given Speed II for 12 seconds and Regeneration II for 12 seconds.
+
+### Motherly Call
+
+Motherly Call is given to the Player when pressing the ''Mother Call Out'' button when riding a Tamed Mother Bone Crawler. Every Tamed Bone Crawlers will follow the Owner when the effect is active, except Tamed Mother Bone Crawlers.
+
+## Harmful Effects
+
+### Rot
+![Rot](https://i.postimg.cc/nVsCjNbc/rot.png)
+
+Rot is a faster wither-like effect. It deals 0.5 + (Amplifier x 0.5) damage each 15 tick. It can kill the Player and deals magic damage. Many entities from the Void can inflict this effect.
+
+### Decomposition
+![Decomposition](https://i.postimg.cc/8kWTVGgW/decomposition.png)
+
+Decomposition deals heavy damage over time. It cannot kill the Player. 1.5 damage is dealt each tick until the entities reaches 20% of their max health and inflicts Hunger III for 0.5 seconds each tick.
+
+### Dead Inside
+![Dead Inside](https://i.postimg.cc/WprqYx9Y/dead-inside.png)
+
+Dead Inside is an effect given to the Player when near Mourners. It makes the Stalker Spawn Timer 2x faster and breaks any light source the Player steps on.
+
+### Call Of The Void
+![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
+
+Call Of The Void is given to the Player when the Stalker cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a Stalker exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the Stalker and begin the Dig Animation. During this, the Stalker cannot move nor deal damage to the Player.
+
+### Hallucinate
+![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
+
+Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and Hallucinations will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
