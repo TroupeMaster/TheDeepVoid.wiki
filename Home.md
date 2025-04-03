@@ -18,3 +18,5 @@ The Deep Void is a mod that adds a new dimension to Minecraft. ''What is at the 
 [The Glutton Block](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Glutton-Block)
 
 [The Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker)
+
+[Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects)
