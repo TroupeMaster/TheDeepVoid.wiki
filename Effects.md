@@ -60,7 +60,7 @@ Madness is given to the Player when a Nightmare is nearby or a Madness Lantern i
 ### Root Blind
 ![Root Blind](https://i.postimg.cc/ZKtwRnVb/root-blind.png)
 
-Root Blind is inflicted upon the Player when a Rooted targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect.
+Root Blind is inflicted upon the Player when a [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted) targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect.
 
 ### Fixation
 ![Fixation](https://i.postimg.cc/JnXbVcwb/fixation.png)
