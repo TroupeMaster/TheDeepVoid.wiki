@@ -66,3 +66,20 @@ Root Blind is inflicted upon the Player when a [Rooted](https://github.com/Troup
 ![Fixation](https://i.postimg.cc/JnXbVcwb/fixation.png)
 
 Fixation forces the Player to look at certain entities. These entities are: [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor), [Beholder](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder) and [Scarecrow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow). These entities also all inflict Fixation to the Player.
+
+## Misc Effects
+
+### Combo
+![Combo](https://i.postimg.cc/Y2Gp7nsc/combo.png)
+
+Combo is an effect given when the Player attacks with the Void Daggers or the Shadestorm. When an entity that has the effect gets attacked by the weapons that inflict the effect, they will receive more damage, depending on the weapon.
+
+### Painful
+![Painful](https://i.postimg.cc/K8NbfdRT/painful.png)
+
+Painful is inflicted on entities when the Player right clicks on an entity with the All-Seeing Sword. When the Player is attacked, any damage dealt to them will be instead dealt to the entity that has the Painful effect.
+
+### Voidrium Mark
+![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
+
+The Voidrium Mark is given Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
