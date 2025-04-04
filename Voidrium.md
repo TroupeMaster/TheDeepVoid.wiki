@@ -17,3 +17,5 @@ The Shatterbone Pickaxe can crack bedrock, allowing it to be mined, and can extr
 
 ## Rough Voidrium
 ![Rough Voidrium](https://i.postimg.cc/jq8DprVR/rough-voidrium.png)
+
+Rough Voidrium is the unrefined form of Voidrium, extracted from Voidrium Ore with a drop rate of 1 Rough Voidrium per ore.
