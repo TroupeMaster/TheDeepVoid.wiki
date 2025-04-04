@@ -55,7 +55,7 @@ Hallucinate is given to the Player when under y=1. During the duration of the ef
 ### Madness
 ![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
 
-Madness is given to the Player when a Nightmare is nearby or a Madness Lantern is nearby (Eye Lantern near a Seer). During the duration of the effect, ghosts of the Nightmare will spawn around the Player, which inflict Slowness and Weakness when touched.
+Madness is given to the Player when a [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) is nearby or a Madness Lantern is nearby (Eye Lantern near a Seer). During the duration of the effect, ghosts of the [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) will spawn around the Player, which inflict Slowness and Weakness when touched.
 
 ### Root Blind
 ![Root Blind](https://i.postimg.cc/ZKtwRnVb/root-blind.png)
