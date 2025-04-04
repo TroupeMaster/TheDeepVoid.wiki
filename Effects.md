@@ -50,7 +50,7 @@ Call Of The Void is given to the Player when the Stalker cannot reach them. When
 ### Hallucinate
 ![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
 
-Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and Hallucinations will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
+Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and [Hallucinations](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hallucination) will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
 
 ### Madness
 ![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
