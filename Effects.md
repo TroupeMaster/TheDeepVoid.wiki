@@ -40,7 +40,7 @@ Decomposition deals heavy damage over time. It cannot kill the Player. 1.5 damag
 ### Dead Inside
 ![Dead Inside](https://i.postimg.cc/WprqYx9Y/dead-inside.png)
 
-Dead Inside is an effect given to the Player when near Mourners. It makes the Stalker Spawn Timer 2x faster and breaks any light source the Player steps on.
+Dead Inside is an effect given to the Player when near [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner). It makes the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) Spawn Timer 2x faster and breaks any light source the Player steps on.
 
 ### Call Of The Void
 ![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
