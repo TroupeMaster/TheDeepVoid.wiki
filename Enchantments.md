@@ -8,4 +8,4 @@ Necrosed is a Chestplate enchantment. Its max level is IV. When on a Chestplate,
 
 ## Scourge Of Flesh
 
-Scourge Of Flesh is Melee Weapon enchantment. Its max level is V. It will make Melee Weapon deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL)).
+Scourge Of Flesh is Melee Weapon enchantment. Its max level is V. It will make Melee Weapon deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**.
