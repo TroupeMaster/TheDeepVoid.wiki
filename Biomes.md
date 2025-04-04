@@ -52,7 +52,7 @@ Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeep
 
 The Mourning Graveyard is a sorrowful place filled with ancient fossils and corpses all over. The ground is composed of Ancient Deepslate and Blocks Of Bone Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
+Ores that generate here are: Onyx Ore, Lavendite Ore and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
 Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
@@ -61,7 +61,7 @@ Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/
 
 The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made up of Blocks Of Skull Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: Onyx Ore, Lavendite Ore and Voidrium Ore.
+Ores that generate here are: Onyx Ore, Lavendite Ore and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
 Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TTheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse).
 
@@ -79,7 +79,7 @@ Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDee
 
 The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: Onyx Ore, Lavendite Ore, Cinnabar Ore and Voidrium Ore.
+Ores that generate here are: Onyx Ore, Lavendite Ore, Cinnabar Ore and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
 Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#overseer).
 
@@ -88,7 +88,7 @@ Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoi
 
 The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs.
 
-Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
+Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
 Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#licker), [Flesh Cubes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-cube), [Spore Spewers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#spore-spewer), [Devourers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#devourer), [Beholders](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder), [Everhungers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#everhunger) and [Amalgams](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#amalgam).
 
@@ -97,6 +97,6 @@ Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/
 
 The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes.
 
-Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and Voidrium Ore.
+Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
 Mobs that spawn here are: [Swarmers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#swarmer), [Eyekins](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eyekin), [Scarecrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow), [Lickers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#licker), [Beholders](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder), [Everhungers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#everhunger) and [Amalgams](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#amalgam).
