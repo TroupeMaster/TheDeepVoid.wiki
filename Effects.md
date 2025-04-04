@@ -3,7 +3,7 @@
 ### Void's Blessing
 ![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
 
-Void's Blessing is an effect given to the Player that prevents the Stalker from coming, makes darkness deal no damage to the Player and negates fall damage. It can be gotten through many means. When the Player enters the Deep Void, when riding a Wanderer, from the Cult Armor and when using an Eye Of The Deep inside a Somber Cathedral.
+Void's Blessing is an effect given to the Player that prevents the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) from coming, makes darkness deal no damage to the Player and negates fall damage. It can be gotten through many means. When the Player enters the Deep Void, when riding a Wanderer, from the Cult Armor and when using an Eye Of The Deep inside a Somber Cathedral.
 
 ### Rotten Heart
 ![Rotten Heart](https://i.postimg.cc/QMWyWXbJ/rotten-heart.png)
@@ -45,7 +45,7 @@ Dead Inside is an effect given to the Player when near Mourners. It makes the St
 ### Call Of The Void
 ![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
 
-Call Of The Void is given to the Player when the Stalker cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a Stalker exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the Stalker and begin the Dig Animation. During this, the Stalker cannot move nor deal damage to the Player.
+Call Of The Void is given to the Player when the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) and begin the Dig Animation. During this, the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot move nor deal damage to the Player.
 
 ### Hallucinate
 ![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
