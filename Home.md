@@ -22,3 +22,5 @@ The Deep Void is a mod that adds a new dimension to Minecraft. ''What is at the 
 [Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects)
 
 [Voidrium](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium)
+
+[Enchantments](https://github.com/TroupeMaster/TheDeepVoid/wiki/Enchantments)
