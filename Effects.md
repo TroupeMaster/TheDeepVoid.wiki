@@ -51,3 +51,18 @@ Call Of The Void is given to the Player when the Stalker cannot reach them. When
 ![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
 
 Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and Hallucinations will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
+
+### Madness
+![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
+
+Madness is given to the Player when a Nightmare is nearby or a Madness Lantern is nearby (Eye Lantern near a Seer). During the duration of the effect, ghosts of the Nightmare will spawn around the Player, which inflict Slowness and Weakness when touched.
+
+### Root Blind
+![Root Blind](https://i.postimg.cc/ZKtwRnVb/root-blind.png)
+
+Root Blind is inflicted upon the Player when a Rooted targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect.
+
+### Fixation
+![Fixation](https://i.postimg.cc/JnXbVcwb/fixation.png)
+
+Fixation forces the Player to look at certain entities. These entities are: [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor), [Beholder](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder) and [Scarecrow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow). These entities also all inflict Fixation to the Player.
