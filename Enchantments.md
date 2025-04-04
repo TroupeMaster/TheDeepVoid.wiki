@@ -5,3 +5,7 @@ Void Vision for the Spyglass that can be applied by combining a Spyglass with a 
 ## Necrosed
 
 Necrosed is a Chestplate enchantment. Its max level is IV. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. Level I applies Wither II for the same duration. Level II applies Wither I for the same duration. Level III applies Wither I for the duration of [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) divided by 1.5 . Level IV applies Wither I for the duration of [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) divided by 2.5 .
+
+## Scourge Of Flesh
+
+Scourge Of Flesh is Melee Weapon enchantment. Its max level is V. It will make Melee Weapon deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL)).
