@@ -1,6 +1,6 @@
 ## Void Vision
 
-Void Vision for the Spyglass that can be applied by combining a Spyglass with a Void Lens (dropped by [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher) ) in a Smithing Table. When a Spyglass with this enchantment is used, it will highlight any entity in front of the Player with Glowing.
+Void Vision for the Spyglass that can be applied by combining a Spyglass with a Void Lens (dropped by [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher)) in a Smithing Table. When a Spyglass with this enchantment is used, it will highlight any entity in front of the Player with Glowing.
 
 ## Necrosed
 
