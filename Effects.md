@@ -82,4 +82,4 @@ Painful is inflicted on entities when the Player right clicks on an entity with 
 ### Voidrium Mark
 ![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
 
-The Voidrium Mark is given Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
+The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
