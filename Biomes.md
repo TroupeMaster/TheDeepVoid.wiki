@@ -68,7 +68,7 @@ Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/
 ## Crawler Nest
 ![A putrid area full of death and covered in goo](https://i.postimg.cc/j2Z6VNXX/crawler-nest.png)
 
-The Crawler Nest is the nest of Bone Crawlers. It smells of decay and rotting corpses and serves as breeding ground for Void Flee. A sort of greenish goo covers this whole biome. Bone Crawler Eggs lay all around the Nest and inside spheres of goo. A thick and suffocating green fog is always present and looming on top of the death-filled ground. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
+The Crawler Nest is the nest of Bone Crawlers. It smells of decay and rotting corpses and serves as breeding ground for Void Flies. A sort of greenish goo covers this whole biome. Bone Crawler Eggs lay all around the Nest and inside spheres of goo. A thick and suffocating green fog is always present and looming on top of the death-filled ground. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
 
 Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redstone Ore, Lapis Lazuli Ore, Gold Ore, Diamond Ore, Onyx Ore, Lavendite Ore.
 
