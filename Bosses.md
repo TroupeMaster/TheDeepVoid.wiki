@@ -11,3 +11,6 @@ At half health, he will summon Blind Prophets to aid him in combat. The Blind Pr
 Every attack the Weaver does will heal a small portion of his health if they hit the Player.
 
 He can be summoned by placing Rough Voidrium in the Ancient Altar in the middle of the boss room that spawns at 0, 1, 0 in the dimension when the world is created.
+
+![Ancient Altar](https://i.postimg.cc/PrH5RM0D/ancient-altar.png)
+
