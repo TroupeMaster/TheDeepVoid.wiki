@@ -10,4 +10,4 @@ The boss has 5 different attacks he can use. He will always open the fight with 
 At half health, he will summon Blind Prophets to aid him in combat. The Blind Prophets will heal the Weaver and give him resistance when alive.
 Every attack the Weaver does will heal a small portion of his health if they hit the Player.
 
-He can be summoned by placing Rough Voidrium in the Altar in the middle of the boss room that spawns at 0, 1, 0 in the dimension when the world is created.
+He can be summoned by placing Rough Voidrium in the Ancient Altar in the middle of the boss room that spawns at 0, 1, 0 in the dimension when the world is created.
