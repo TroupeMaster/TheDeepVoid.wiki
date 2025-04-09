@@ -6,7 +6,7 @@
 
 Mror'dyygothre is the last Weaver of a forgotten cult. He posseses knowledge on the dead and the ancient technique of soul weaving, transforming souls into something else. Although the cult as fallen long ago, the Weaver still lives on, refining his craft.
 
-The boss has 5 different attacks he can use. He will always open the fight with Charred Spikes in a line toward the Player. The second attack he will dash where he is facing. Upon landing, he will create an explosion. His third attack is shooting Wither Skulls at the Player. After that, he will summon Charred Spike around himself and finally, he will teleport 3 times behind the Player, dealing a devastating blow that can only be dodged by blocking with a shield. His attacks will then repeat. 
+The boss has 5 different attacks he can use. He will always open the fight with Charred Spikes in a line toward the Player. For the second attack, he will dash where he is facing. Upon landing, he will create an explosion. His third attack is shooting Wither Skulls at the Player. After that, he will summon Charred Spike around himself and finally, he will teleport 3 times behind the Player, dealing a devastating blow that can only be dodged by blocking with a shield. His attacks will then repeat. 
 At half health, he will summon Blind Prophets to aid him in combat. The Blind Prophets will heal the Weaver and give him resistance when alive.
 Every attack the Weaver does will heal a small portion of his health if they hit the Player.
 
