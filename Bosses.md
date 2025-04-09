@@ -14,3 +14,6 @@ He can be summoned by placing Rough Voidrium in the Ancient Altar in the middle 
 
 ![Ancient Altar](https://i.postimg.cc/PrH5RM0D/ancient-altar.png)
 
+The Weaver Of Souls drops 24 Refined Cinnabar, 12 Refined Bismuth, 8 Rough Voidrium and 8 Sacred Cinnabar.
+
+The music that plays during the fight is **Sins And Sinners** by **DARK FANTASY STUDIO**
