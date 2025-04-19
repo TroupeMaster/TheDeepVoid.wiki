@@ -7,7 +7,7 @@ The Stalker is the most complex mob in the Deep Void. It serves as a punishment 
 [Stalker (Mob)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker)
 
 ## Darkness
-When in an area with a light level of 0, the Stalker Spawn Timer will go up for each Player that isn't in light. Note that on multiplayer servers the Spawn Timer might not be synced and multiple Stalkers can spawn. After exactly 40 seconds (which can be changed in the configs), the Stalker will spawn (which can be removed entirely in the configs) somewhere around the Player in a random direction with a random distance.
+When in an area with a light level of 0, the Stalker Spawn Timer will go up for each Player that isn't in light. After exactly 1 minute (which can be changed in the configs), the Stalker will spawn (which can be removed entirely in the configs) somewhere around the Player in a random direction with a random distance.
 
 When in darkness, the Player will hear a Warden's heartbeat, indicating how close the Stalker is. The first heartbeat appears at 40% of the Spawn Timer and a second at 75% of the Spawn Timer. When at 92% of the Timer, a red text saying ''Seek Light'' will appear on screen, right before the Stalker shows up, giving a chance for Player to avoid the encounter. This text only shows up once and can be removed in the configs.
 
