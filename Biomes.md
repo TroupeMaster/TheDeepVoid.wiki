@@ -86,7 +86,7 @@ Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoi
 ## Gloomy Deathgrounds
 ![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
 
-The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs.
+The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
@@ -95,7 +95,7 @@ Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/
 ## Staring Hills
 ![A vast somewhat hilly plain with giant eyes coming out of the ground](https://i.postimg.cc/vm2vTC6s/staring-hills.png)
 
-The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes.
+The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
 
 Ores that generate here are: Onyx Ore, Lavendite Ore, Fossilized Flesh and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
