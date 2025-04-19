@@ -3,6 +3,9 @@
 ***
 ## Light Breaking
 
+Light in the Deep Void isn't permanent. Anything that has a light level higher than 0 (with some exceptions) will attract unwanted attention. Damneds hate light and will try to break any near them. Sometimes Damneds can even spawn around light sources. The Stalking Stalker will also break lights near it. The Player needs to constantly watch over their lights, or else they will break and nothing will drop, losing them permanently.
+
+(**Versions before 1.75 / Old Light System enabled !**)
 Light in the Deep Void isn't permanent. Anything that has a light level higher than 0 (with some exceptions) will eventually break. When in the process of breaking, Dark Tear particles will appear above the torch. After exactly 7 seconds, if there are no Players nearby, the light will break. When a Player is nearby, the timer will reset. Invisible entities know as Tiny Light, Light and Big Light appear on top of any light sources in the Deep Void and ensure that this system works.
 
 ## Exceptions
