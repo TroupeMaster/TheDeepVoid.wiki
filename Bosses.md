@@ -14,6 +14,9 @@ He can be summoned by destroying the chains around him by hitting him. After 9 h
 
 ![Soul Container](https://i.postimg.cc/XYcSSHGB/soul-container.png)
 
+The Hexed Doll can be crafted.
+![Hexed Doll Recipe](https://i.postimg.cc/8zNKvjps/hexed-doll-recipe.png)
+
 The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottle O' Enchanting, Sacred Cinnabar and Hexed Doll.
 When fought a second time, the Weaver Of Souls will also drop Soul Shards.
 
