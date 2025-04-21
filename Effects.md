@@ -67,6 +67,11 @@ Root Blind is inflicted upon the Player when a [Rooted](https://github.com/Troup
 
 Fixation forces the Player to look at certain entities. These entities are: [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor), [Beholder](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder) and [Scarecrow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow). These entities also all inflict Fixation to the Player.
 
+### Hexed
+![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
+
+While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built is dealt to the entity.
+
 ## Misc Effects
 
 ### Combo
@@ -83,3 +88,8 @@ Painful is inflicted on entities when the Player right clicks on an entity with 
 ![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
 
 The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
+
+### Weaver's Curse
+![Weaver's Curse](https://i.postimg.cc/76G9MD8C/weaver-curse.png)
+
+The Weaver's Curse is given to the Player when a [Weaver Of Souls](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#weaver-of-souls) or Chained Weaver Of Souls is nearby. It stop the Player from placing and breaking blocks.
