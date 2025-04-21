@@ -14,6 +14,7 @@ He can be summoned by destroying the chains around him by hitting him. After 9 h
 
 ![Soul Container](https://i.postimg.cc/XYcSSHGB/soul-container.png)
 
-The Weaver Of Souls drops a Treasure Bag.
+The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottle O' Enchanting, Sacred Cinnabar and Hexed Doll.
+When fought a second time, the Weaver Of Souls will also drop Soul Shards.
 
 The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
