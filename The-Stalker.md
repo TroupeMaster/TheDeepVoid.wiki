@@ -26,7 +26,7 @@ When alive, no other Stalkers or Stalking Stalkers can spawn and the Stalker Spa
 ![The Stalker digging to the Player](https://i.postimg.cc/76fkP2Gm/stalker-dig.png)
 
 ## Stalker Treat
-A Stalker Treat can be used to lower the Spawn Timer when right clicked. If the Stalker already spawned, the Stalker Treat can be thrown away from you by shift right clicking, which will make the Stalker go to where the Treat landed and will distract it for a few seconds. Stalker Treats can be crafted of found in chests in structures.
+A Stalker Treat can be used to lower the Spawn Timer when right clicked. If the Stalker already spawned, the Stalker Treat can be thrown away from you by shift right clicking, which will make the Stalker go to where the Treat landed and will distract it for a few seconds. Stalker Treats can be crafted or found in chests in structures.
 
 ![Stalker Treat](https://i.postimg.cc/tRwh4N6V/stalker-treat.png)
 ***
