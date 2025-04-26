@@ -79,7 +79,7 @@ Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biome
 | --- | --- | --- | --- |
 | 5 | 1 | 0 | 4 |
 
-Baby Bone Crawlers act like regular Bone Crawlers. Eggs can be hatched by Players to tame Bone Crawlers (see Hatching A Bone Crawler Egg).
+Baby Bone Crawlers act like regular Bone Crawlers. Eggs can be hatched by Players to tame Bone Crawlers (see [Hatching A Bone Crawler Egg](https://github.com/TroupeMaster/TheDeepVoid/wiki/Hatching-A-Bone-Crawler-Egg)).
 
 They don't drop anything.
 
