@@ -9,3 +9,11 @@ Necrosed is a Chestplate enchantment. Its max level is IV. When on a Chestplate,
 ## Scourge Of Flesh
 
 Scourge Of Flesh is Melee Weapon enchantment. Its max level is V. It will make Melee Weapons deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds.
+
+## Bone Walker
+
+Bone Walker is a Boots enchantment that makes entities go faster on bone related blocks. It gives speed equal to the enchantment level +1 when on these blocks.
+
+## Curse Of Sorrow
+
+Curse Of Sorrow is an armor enchantment that gives the Player [Dead Inside](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#dead-inside) when a cursed piece of armor is worn.
