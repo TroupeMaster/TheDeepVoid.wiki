@@ -70,7 +70,7 @@ Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/
 
 The Crawler Nest is the nest of Bone Crawlers. It smells of decay and rotting corpses and serves as breeding ground for Void Flies. A sort of greenish goo covers this whole biome. Bone Crawler Eggs lay all around the Nest and inside spheres of goo. A thick and suffocating green fog is always present and looming on top of the death-filled ground. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
 
-Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redstone Ore, Lapis Lazuli Ore, Gold Ore, Diamond Ore, [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
+Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redstone Ore, Lapis Lazuli Ore, Gold Ore, Diamond Ore, [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx) and [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
 
 Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) is nearby.
 
