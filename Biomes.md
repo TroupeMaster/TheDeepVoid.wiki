@@ -79,7 +79,7 @@ Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDee
 
 The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), Cinnabar Ore and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Cinnabar Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#cinnabar) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
 Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#overseer).
 
