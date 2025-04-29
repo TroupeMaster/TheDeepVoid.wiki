@@ -16,7 +16,7 @@ Mobs that spawn here are: [Mourners](https://github.com/TroupeMaster/TheDeepVoid
 
 The Ashen Crags is a ash-filled hilly area with smoke vents and lava geysers. Pillars made of Deepslate and Blocks Of Bone Pile generate here. The ground is made up of Ancient Deepslate. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), Sulfur Ore and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
 
 Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
@@ -43,7 +43,7 @@ Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/w
 
 The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient ruins and covered fossils. Watching Willows can rarely generate here. Some very scarce vegetation grow here. Desolate Caves are guaranteed to spawn under this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), Sulfur Ore, [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth) and Grim Soil.
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur), [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth) and Grim Soil.
 
 Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher), [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
