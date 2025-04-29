@@ -28,3 +28,5 @@ The Deep Void is a mod that adds a new dimension to Minecraft. ''What is at the 
 [Bosses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses)
 
 [Hatching A Bone Crawler Egg](https://github.com/TroupeMaster/TheDeepVoid/wiki/Hatching-A-Bone-Crawler-Egg)
+
+[Ores](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores)
