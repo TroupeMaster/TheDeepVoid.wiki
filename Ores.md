@@ -1,0 +1,48 @@
+## Onyx
+![Onyx Ore](https://i.postimg.cc/Dykw3X0w/onyx-ore.png)
+
+Onyx is a very common that can be found everywhere in the Deep Void. In generates in average 5 times per chunk in 8 ore groups between y=-64 to y=16.
+
+## Lavendite
+![Lavendite Ore](https://i.postimg.cc/P5fhdzjT/lavendite-ore.png)
+
+Lavendite is also very common and can be found everywhere in the dimension. It generates in average 6 times per chunk in 6 ore groups between y=-64 to y=18.
+
+## Bismuth
+![Bismuth Ore](https://i.postimg.cc/YqpTFryx/bismuth-ore.png)
+
+Bismuth is a rare ore that can only be found in ''hot'' biomes ([Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth) and [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow)). It generates in average 9 times per chunk in 8 ore groups between y=-64 to y=24.
+
+## Rotten Fossil
+![Rotten Fossil](https://i.postimg.cc/LsNJH670/rotten-fossil-ore.png)
+
+Rotten Fossil is a common ore that only generates in the [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard) and the [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard). It generates in average 14 times per chunk in 18 ore groups between y=30 to y=256.
+
+## Sulfur
+![Sulfur Ore](https://i.postimg.cc/9FdT6VWs/sulfur-ore.png)
+
+Sulfur is a common ore that can only be found in ''hot'' biomes ([Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags) and [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow)). It generates in average 24 times per chunk in 12 ore groups between y=-64 and y=128.
+
+## Voidrium
+![Voidrium Ore](https://i.postimg.cc/x8Hxr7Cg/voidrium-ore.png)
+
+Voidrium is a very rare ore that can only be found in ''ancient'' biomes ([Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths), [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills)). It generates in average 5 times per chunk in 5 ore groups between y=-64 to y=0.
+
+## Fossilized Flesh
+![Fossilized Flesh](https://i.postimg.cc/BvK1CGwh/ancient-flesh-ore.png)
+
+Fossilized is an uncommon ore that can only be found in ''flesh'' biomes ([Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills)). It only generates inside spherical nodules found all throughout these biomes.
+
+## Cinnabar
+![Cinnabar Ore](https://i.postimg.cc/4xK1jqSc/cinnabar-ore.png)
+
+Cinnabar is a common ore that can only be found in the [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths). It generates in average 20 times per chunk in 14 ore groups between y=-60 to y=300.
+
+## Grim Soil
+![Grim Soil](https://i.postimg.cc/Nj70GfSv/grim-soil-ore.png)
+
+Grim Soil is an uncommon ore that can only be found under the [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow) inside Desolate Soil. It generates in average 14 times per chunk in 4 ore groups between y=-64 to y=30.
+
+## Vanilla Ores
+
+All of the vanilla ores generate in the [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
