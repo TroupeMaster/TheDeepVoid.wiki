@@ -52,7 +52,7 @@ Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeep
 
 The Mourning Graveyard is a sorrowful place filled with ancient fossils and corpses all over. The ground is composed of Ancient Deepslate and Blocks Of Bone Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium) and [Rotten Fossil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#rotten-fossil).
 
 Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
@@ -61,7 +61,7 @@ Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/
 
 The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made up of Blocks Of Skull Pile. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium) and [Rotten Fossil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#rotten-fossil).
 
 Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Gravekeepers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gravekeeper), [Roamers](https://github.com/TroupeMaster/TTheDeepVoid/wiki/Mobs#roamer), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler) and [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse).
 
