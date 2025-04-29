@@ -28,6 +28,8 @@ Sulfur is a common ore that can only be found in ''hot'' biomes ([Ashen Crags](h
 
 Voidrium is a very rare ore that can only be found in ''ancient'' biomes ([Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths), [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills)). It generates in average 5 times per chunk in 5 ore groups between y=-64 to y=0.
 
+(See [Voidrium](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium) for more information)
+
 ## Fossilized Flesh
 ![Fossilized Flesh](https://i.postimg.cc/BvK1CGwh/ancient-flesh-ore.png)
 
