@@ -3,7 +3,7 @@
 ***
 ## Light Breaking
 
-Light in the Deep Void isn't permanent. Anything that has a light level higher than 0 (with some exceptions) will attract unwanted attention. [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned) hate light and will try to break any near them. Sometimes [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned) can even spawn around light sources. The [Stalking Stalkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker#the-stalking-stalker) will also break lights near it. The Player needs to constantly watch over their lights, or else they will break and nothing will drop, losing them permanently.
+Light in the Deep Void isn't permanent. Anything that has a light level higher than 0 (with some exceptions) will attract unwanted attention. [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned) hate light and will try to break any near them. Sometimes [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned) can even spawn around light sources. The [Stalking Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker#the-stalking-stalker) will also break lights near it. The Player needs to constantly watch over their lights, or else they will break and nothing will drop, losing them permanently.
 
 **(Versions before 1.75 / Old Light System enabled !)**
 
