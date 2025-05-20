@@ -326,7 +326,7 @@ Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wik
 
 The Everhunger is a being that overlooks the Deathgrounds. When not alert, it stays completely still and doesn't care about nearby Players. If the Player gets too close however, the Everhunger will become awake, except if the Player is crouching. When the Player is detected by a Beholder, the Everhunger will become awake and start chasing down the Player, never losing aggro.
 
-The Everhunger doesn't drop anything.
+The Everhunger will always drop 2 to 4 Ancient Flesh and very rarely 1 Flesh Glove.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
