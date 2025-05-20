@@ -421,7 +421,7 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 ### Damned
 ![Floating glowing eyes](https://i.postimg.cc/QxSwVHtM/damned-screenshot.png)
 
-Damneds are previous adventurers that died in the Void. They stay still and stare at nearby Players. They despawn if the light level is higher than 0 or if the Player is too close. They come in different variants.
+Damneds are previous adventurers that died in the Void. They stay still and stare at nearby Players. If a light source is nearby, they will slowly walk toward it and break it. They despawn if the Player is too close or if they break a light source. They come in different variants.
 
 They don't drop anything.
 
