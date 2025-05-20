@@ -83,6 +83,15 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 
 Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#overseer).
 
+## Gathering Grounds
+![A thick black forest with ruins of an ancient civilization](https://i.postimg.cc/T34zW8VL/gathering-grounds.png)
+
+The Gathering Grounds are a thick black forest composed of Watching Willows and black moss. The sound of the souls trapped here can be heard echoing through the ''trees''. Ancient ruins are scattered all throughout the biome with treasure still within. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
+
+Mobs that spawn here are: [Forsakens](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#forsaken), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rotten Corpses (Rotten Cult Members)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Stalking Stalkers (Watching Stalkers)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalking-stalker).
+
 ## Gloomy Deathgrounds
 ![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
 
