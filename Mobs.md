@@ -198,7 +198,7 @@ The Forsakens are the abandoned members of an ancient cult. They weren't able to
 
 They don't drop anything.
 
-Spawns in:
+Spawns in: [Gathering Grounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gathering-grounds)
 
 ### Overseer
 ![A creature posing as a Monolith with a skeleton inside](https://i.postimg.cc/P54GTrLJ/overseer-screenshot.png)
