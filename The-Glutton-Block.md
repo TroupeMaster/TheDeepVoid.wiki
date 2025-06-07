@@ -6,4 +6,4 @@ Feeding the Glutton Block Desolate Soil will give items related to the Deep Void
 
 Feeding the Glutton Block Soul Sand or Soil will give items related to the Nether instead and feeding it End Stone will give items related to the End.
 
-![Glutton Block Recipe](https://media.forgecdn.net/attachments/description/982999/description_e32e760a-526b-403b-8e23-be42c78b6342.png)
+![Glutton Block Recipe](https://i.postimg.cc/s29hYfMQ/glutton-block-new-recipe.png)
