@@ -4,6 +4,6 @@ The Glutton Block is a very important block to have in mid to late progression. 
 
 Feeding the Glutton Block Desolate Soil will give items related to the Deep Void, which is a core component to getting the [Shatterbone Pickaxe](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium#shatterbone-pickaxe) to mine [Voidrium](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium).
 
-Feeding the Glutton Block Soul Sand or Soil will give items related to the Nether instead.
+Feeding the Glutton Block Soul Sand or Soil will give items related to the Nether instead and feeding it End Stone will give items related to the End.
 
 ![Glutton Block Recipe](https://media.forgecdn.net/attachments/description/982999/description_e32e760a-526b-403b-8e23-be42c78b6342.png)
