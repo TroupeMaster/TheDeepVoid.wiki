@@ -20,7 +20,25 @@ The Hexed Doll can be crafted.
 
 ![Hexed Doll Recipe](https://i.postimg.cc/8zNKvjps/hexed-doll-recipe.png)
 
-The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottle O' Enchanting, Sacred Cinnabar and Hexed Doll.
-When fought a second time, the Weaver Of Souls will also drop Soul Shards.
+The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottles O' Enchanting, Sacred Cinnabar and Hexed Doll.
 
 The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
+
+## Apostle Of Catastrophe
+![The Apostle Of Catastrophe](https://i.postimg.cc/668c3KBW/apostle-of-calamity-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 450 | 10 | 14 | 250 |
+
+The Apostle spreads the voice of the cult all throughout the Overworld and the Void. Since the cult's fall, the Apostle descended more and more into madness, repeating the ancient psalm over and over again. His sanctuary is keeping his mind from completely breaking apart.
+
+The Apostle has four distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. After that, he will jump back and shoot a throwing knife with rot precisely at the Player. Finally, the Apostle will begin spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt 1 damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. At 1/3 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when performing the third attack (jumping back) and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield.
+
+The Apostle Of Catastrophe can be found in the Apostle Sanctuary, a structure that generates anywhere in the dimension.
+
+He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
+
+The Apostle Of Catastrophe drops Ambrosia, Soul Shards, Enchanted Golden Apples and Bottles O' Enchanting.
+When defeat, a Soul Forge will be placed where the Apostle was summoned.
+
+The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
