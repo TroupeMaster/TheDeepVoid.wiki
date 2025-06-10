@@ -38,7 +38,7 @@ The Apostle Of Catastrophe can be found in the Apostle Sanctuary, a structure th
 
 He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
 
-The Apostle Of Catastrophe drops Ambrosia, Soul Shards, Enchanted Golden Apples and Bottles O' Enchanting.
+The Apostle Of Catastrophe drops Ambrosia, Soul Shards, Enchanted Golden Apples and Bottles O' Enchanting. 50% chance for Knife Glove, 50% chance for Heresy.
 When defeat, a Soul Forge will be placed where the Apostle was summoned.
 
 The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
