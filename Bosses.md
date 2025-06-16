@@ -1,3 +1,23 @@
+## Misanthropic Hivemind
+![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 400 | 12 | 0 | 250 |
+
+A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some members would find a blessing in that fate: one step closer to the Void, to God.
+
+The Misanthropic Hivemind is a simple boss, being the first the Player should fight. It can summon Flesh Fangs that will trap the Player between their jaws and can scream for aid, summoning various [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
+
+The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+It can be summoned by killing the Hive's Brain that spawns inside of the Chamber.
+
+The Misanthropic Hivemind drops 12 Bottle O' Enchanting, 2 Ancient Flesh, 12 Rotten Bone, 3 Fleshy Bone, 1 Ambrosia and 2 Enchanted Golden Apple.
+
+When defeated, a Hive's Brain will spawn where the Hivemind was killed.
+
+The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDIO**
+
 ## Weaver Of Souls
 ![The Weaver Of Souls](https://i.postimg.cc/zBwqdzC6/Weaver-Of-Souls-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
