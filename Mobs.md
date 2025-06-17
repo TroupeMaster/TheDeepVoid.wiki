@@ -412,6 +412,7 @@ They don't drop anything.
 Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
 
 ### Hive's Brain
+![A brain](https://i.postimg.cc/fy2F1vV4/hive-brain-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 40 | 0 | 0 | 0 |
