@@ -8,7 +8,7 @@ Necrosed is a Chestplate enchantment. Its max level is 4. When on a Chestplate, 
 
 ## Scourge Of Flesh
 
-Scourge Of Flesh is a Melee Weapon enchantment. Its max level is 5. It will make Melee Weapons deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds.
+Scourge Of Flesh is a Melee Weapon enchantment. Its max level is 5. It will make Melee Weapons deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds. The [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind) only takes 0.8x the level of the enchantment.
 
 ## Bone Walker
 
