@@ -387,6 +387,41 @@ They don't drop anything.
 
 Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
+### Gore Expectorator
+![A tall skinny flesh mass with a giant rig cage going from top to bottom](https://i.postimg.cc/XNGw58gT/gore-spitter-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 25 | 4 | 5 | 4 |
+
+Gore Expectorators are tall skinny masses of flesh that move around with tendrils. They spit blood at nearby Players at rapid rates and can sometimes shoot Pus Balls.
+
+They drop 1-2 Rotten Bone, 1-4 Flesh Block and 1-2 Pus Ball.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+### Flesh Fangs
+![Fangs coming out of the ground](https://i.postimg.cc/QCQCbHCW/flesh-fangs-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 15 | 4 | 0 | 0 |
+
+Flesh Fangs are fangs that come out of the ground. They trap nearby Players between their jaws to deal damage.
+
+They don't drop anything.
+
+Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
+
+### Hive's Brain
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 0 | 0 | 0 |
+
+The Hive's Brain is the center of the Hivemind. When killed, it will summon the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
+
+They don't drop anything.
+
+Spawns in: Hivemind Chamber.
+
 ## Neutral Mobs
 
 ### Roamer
