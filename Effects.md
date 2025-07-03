@@ -72,6 +72,11 @@ Fixation forces the Player to look at certain entities. These entities are: [Abd
 
 While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built is dealt to the entity.
 
+### Blood Boil
+![Blood Boil](https://i.postimg.cc/Sxp1h1SZ/blood-boil.png)
+
+While active, Blood Boil will deal 1 damage each tick. When the effect ends, all entities in a 4 block radius will be set on fire.
+
 ## Misc Effects
 
 ### Combo
