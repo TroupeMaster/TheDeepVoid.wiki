@@ -1,3 +1,9 @@
+[Beneficial Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#beneficial-effects)
+
+[Harmful Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#harmful-effects)
+
+[Misc Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#misc-effects)
+
 ## Beneficial Effects
 
 ### Void's Blessing
