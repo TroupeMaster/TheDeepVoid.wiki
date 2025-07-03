@@ -23,7 +23,7 @@ Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDee
 ## Grim Canopy
 ![A forest with ''trees'' make out of bones and corpses and infested trees](https://i.postimg.cc/8z5cdXrz/grim-canopy.png)
 
-The Grim Canopy is a sort of forest composed of tree-like structures made out of bones and corpses. Watching Willows also grow here. The ground is composed of Mossy Bone Piles and Blocks Of Bone Pile. A grey fog is omnipresent in this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+The Grim Canopy is a sort of forest composed of tree-like structures made out of bones and corpses. Watching Willows also grow here. The ground is composed of Mossy Bone Piles and Blocks Of Bone Pile. A grey fog is omnipresent in this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Mossy Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx) and [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
 
@@ -32,7 +32,7 @@ Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepV
 ## Watching Undergrowth
 ![An undergrowth filled with watching willows and twisting infested roots](https://i.postimg.cc/tRZYV6bK/watching-undergrowth.png)
 
-The Watching Undergrowth is an undergrowth filled with Watching Willows and twisting infested roots. The ground is made up of Ancient Deepslate and Mossy Bone Piles also generate here and there. Void Ash covers the growth and a thick vegetation is present. An ominous creaking sound can be heard throughout the biome, as if the forest itself is alive and concious of your presence. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+The Watching Undergrowth is an undergrowth filled with Watching Willows and twisting infested roots. The ground is made up of Ancient Deepslate and Mossy Bone Piles also generate here and there. Void Ash covers the growth and a thick vegetation is present. An ominous creaking sound can be heard throughout the biome, as if the forest itself is alive and concious of your presence. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Mossy Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
 
@@ -41,7 +41,7 @@ Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/w
 ## Windswept Hollow
 ![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/FFZn3Yxx/windswept-hollow.png)
 
-The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient ruins and covered fossils. Watching Willows can rarely generate here. Some very scarce vegetation grow here. Desolate Caves are guaranteed to spawn under this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient ruins and covered fossils. Watching Willows can rarely generate here. Some very scarce vegetation grow here. Desolate Caves are guaranteed to spawn under this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Desolate Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur), [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth) and [Grim Soil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#grim-soil).
 
@@ -77,7 +77,7 @@ Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDee
 ## Drifting Monoliths
 ![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/QCQ8VkPQ/drifting-monoliths.png)
 
-The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Ancient Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Cinnabar Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#cinnabar) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
@@ -95,7 +95,7 @@ Mobs that spawn here are: [Forsakens](https://github.com/TroupeMaster/TheDeepVoi
 ## Gloomy Deathgrounds
 ![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
 
-The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
+The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Fossilized Flesh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#fossilized-flesh) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
@@ -104,7 +104,7 @@ Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/
 ## Staring Hills
 ![A vast somewhat hilly plain with giant eyes coming out of the ground](https://i.postimg.cc/vm2vTC6s/staring-hills.png)
 
-The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here.
+The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Fossilized Flesh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#fossilized-flesh) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
