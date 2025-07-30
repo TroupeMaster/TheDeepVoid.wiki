@@ -1,7 +1,7 @@
 ## Onyx
 ![Onyx Ore](https://i.postimg.cc/Dykw3X0w/onyx-ore.png)
 
-Onyx is a very common that can be found everywhere in the Deep Void. In generates in average 5 times per chunk in 8 ore groups between y=-64 to y=16.
+Onyx is a very common that can be found everywhere in the Deep Void. It generates in average 5 times per chunk in 8 ore groups between y=-64 to y=16.
 Requires at least a Diamond Pickaxe.
 
 ## Lavendite
