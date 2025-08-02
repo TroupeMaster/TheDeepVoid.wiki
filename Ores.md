@@ -39,7 +39,7 @@ Requires at least a Shatterbone Pickaxe.
 ## Fossilized Flesh
 ![Fossilized Flesh](https://i.postimg.cc/BvK1CGwh/ancient-flesh-ore.png)
 
-Fossilized is an uncommon ore that can only be found in ''flesh'' biomes ([Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills)). It only generates inside spherical nodules found all throughout these biomes.
+Fossilized is an uncommon ore that can only be found in ''flesh'' biomes ([Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills)). It only generates inside spherical nodules or mouths found all throughout these biomes.
 Requires at least a Diamond Pickaxe.
 
 ## Cinnabar
