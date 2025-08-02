@@ -2,7 +2,7 @@
 ![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 400 | 12 | 0 | 250 |
+| 500 | 12 | 0 | 250 |
 
 A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some members would find it a blessing, being one with the Flesh: it means being one step closer to the Void, to God.
 
@@ -18,15 +18,33 @@ When defeated, a [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki
 
 The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDIO**
 
+## Primordial Bone Crawler
+![The Primordial Bone Crawler](https://i.postimg.cc/Cx703J4j/primordial-crawler-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 800 | 8 | 8 | 250 |
+
+The Primordial Bone Crawler is the queen of all the Bone Crawlers. She controls the nest and lives inside a protected cocoon underground.
+
+The queen only has 3 attacks. She will always start by slamming the ground, flinging the Player away from her and dealing a lot of damage. This is then followed by her spitting 3 times at the Player, applying nasty effects. After that, Primordial Bone Crawler will bury into the ground, chasing the Player, and resurface somewhere else. If the Player is near her during this, they will be dealt damage. The queen has high resistance during this. Finally, she will slam into the ground 2 more times in quick succession.
+
+The Primordial Bone Crawler can be found in the Primordial Nest, a structure that generates underground in the [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
+
+She can summoned by attacking the Sleeping Primordial Bone Crawler that spawns in the middle room of the room or by cracking the Giant Bone Crawler Egg that spawns where the boss dies.
+
+The Primordial Bone Crawler drops Bone Crawler Chitins, Bone Crawler Molt Pieces, Rotten Bones, Enchanted Golden Apples and Bottles O' Enchanting.
+
+The music that plays during the fight is **The Haunt - Phase Spiders Battle** by **Maskmakesmusic**
+
 ## Apostle Of Catastrophe
 ![The Apostle Of Catastrophe](https://i.postimg.cc/668c3KBW/apostle-of-calamity-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 500 | 10 | 14 | 250 |
+| 800 | 10 | 14 | 250 |
 
 The Apostle spreads the voice of the cult all throughout the Overworld and the Void. Since the cult's fall, the Apostle descended more and more into madness, repeating the ancient psalm over and over again. His sanctuary is keeping his mind from completely breaking apart.
 
-The Apostle has four distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. After that, he will jump backward and shoot a throwing knife with rot precisely at the Player. Finally, the Apostle will begin spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt 1 damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. At 1/2.5 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when jumping backward and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield.
+The Apostle has multiple distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. He will then perform a slash the the player can either block or dodge by crouching. After that, he will jump backward and shoot a throwing knife with rot precisely at the Player. The Apostle will follow that by spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. Finally, he will perform a grab move. If the player is caught, they will be strangled, dealing heavy damage and slowing them down. At 1.8 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when jumping backward and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield or by getting out of the way.
 
 The Apostle Of Catastrophe can be found in the Apostle Sanctuary, a structure that generates anywhere in the dimension.
 
