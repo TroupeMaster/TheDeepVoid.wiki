@@ -423,6 +423,18 @@ They don't drop anything.
 
 Spawns in: Hivemind Chamber.
 
+### Preserver
+![A spider-like creature with four bone legs](https://i.postimg.cc/d0Q5fjWZ/preserver-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 8 | 3 | 0 | 5 |
+
+Preservers are creatures that maintain the deathgrounds by attacking any outsiders. They roam around the biomes and destroy any pus they find. When attacking, they will attach themselves to the Player.
+
+They don't drop anything.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds)
+
 ## Neutral Mobs
 
 ### Roamer
