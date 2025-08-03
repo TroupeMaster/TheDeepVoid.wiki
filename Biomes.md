@@ -104,7 +104,7 @@ Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/
 ## Staring Hills
 ![A vast somewhat hilly plain with giant eyes coming out of the ground](https://i.postimg.cc/vm2vTC6s/staring-hills.png)
 
-The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard and huge breaths are coming and going from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
+The Staring Hills is made up of a creature in the process of dying, still living and concious. A quieter breathing can be heard coming from the thousands of tiny holes in the fleshy ground. Giant eyes are scattered throughout the biome with agglomerations of tinier eyes. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Fossilized Flesh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#fossilized-flesh) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
