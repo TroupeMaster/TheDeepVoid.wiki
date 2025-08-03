@@ -95,7 +95,7 @@ Mobs that spawn here are: [Forsakens](https://github.com/TroupeMaster/TheDeepVoi
 ## Gloomy Deathgrounds
 ![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
 
-The Gloomy Deathgrounds is a biome made is an ancient giant corpses. Still red Flesh covers the whole biome and fleshy skeletons can be found all over the place. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
+The Gloomy Deathgrounds is living biome composed of infectious flesh from an ancient creature that has fallen long ago. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Fossilized Flesh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#fossilized-flesh) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
