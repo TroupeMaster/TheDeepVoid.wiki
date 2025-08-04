@@ -17,7 +17,7 @@ In these forgotten lands, the dunes of bones may seem inhospitable and desolate,
 ![A tall black figure with eye paterns on its body](https://media.forgecdn.net/attachments/description/982999/description_c7b4d0a9-f58b-4e04-9b38-2d5bb1ac5716.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 250 | 12 | 4 | 80 |
+| 60 | 10 | 2 | 80 |
 
 Fool Eaters present themselves as tall black humanoid creatures. The eyes all over their body mimick those of Damneds in order to attract prey. They won't attack unless the Player is near them, even when attacked by said Player. When they spot a prey, they spring into a standing position with a cracking sound and start pursuing the Player. They are slightly faster than a Player and will eventually catch up.
 
