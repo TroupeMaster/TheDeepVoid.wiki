@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 500 | 12 | 0 | 250 |
 
-A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void, to God.
+A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
 The Misanthropic Hivemind is a simple boss, being the first the Player should fight. It can summon [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) that will trap the Player between their jaws and can scream for aid, summoning various [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
 
