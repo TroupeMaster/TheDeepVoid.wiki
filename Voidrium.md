@@ -18,6 +18,6 @@ The Shatterbone Pickaxe can crack bedrock, allowing it to be mined, and can extr
 ## Rough Voidrium
 ![Rough Voidrium](https://i.postimg.cc/jq8DprVR/rough-voidrium.png)
 
-Rough Voidrium is the unrefined form of Voidrium extracted from Voidrium Ore with a drop rate of 1 Rough Voidrium per ore. 4 of these are required to create 1 Voidrium Gem alongside 4 Lavendite and 1 Grim Gem. Rough Voidrium can also be gotten from the [Weaver Of Souls](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#weaver-of-souls). When defeated, he will drop 4 Rough Voidrium.
+Rough Voidrium is the unrefined form of Voidrium extracted from Voidrium Ore with a drop rate of 1 Rough Voidrium per ore. Voidrium Ore is affected by fortune. Four of these are required to create 1 Voidrium Gem alongside 4 Lavendite and 1 Grim Gem.
 
 ![Voidrium Gem Recipe](https://i.postimg.cc/L5rBgCzQ/voidrium-gem-recipe.png)
