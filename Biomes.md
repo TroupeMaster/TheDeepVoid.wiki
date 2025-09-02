@@ -54,7 +54,7 @@ The Befouled Marsh is a swamp-like biome filled with liquid void and petrified t
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
 
-Mobs that spawn here are:
+Mobs that spawn here are: [Void Tentacle](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-tentacle).
 
 ## Mourning Graveyard
 ![A stony plain with fossils all over](https://i.postimg.cc/FRWLGkMC/2025-09-02-07-43-38.png)
