@@ -47,6 +47,15 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 
 Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher), [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
+## Befouled Marsh
+![A swamp-like biome with petrified trees and pools of liquid void](https://i.postimg.cc/XNCtyRTF/2025-08-11-11-25-02.png)
+
+The Befouled Marsh is a swamp-like biome filled with liquid void and petrified trees. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
+
+Mobs that spawn here are:
+
 ## Mourning Graveyard
 ![A stony plain with fossils all over](https://i.postimg.cc/FRWLGkMC/2025-09-02-07-43-38.png)
 
