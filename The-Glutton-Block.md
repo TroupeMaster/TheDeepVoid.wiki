@@ -12,6 +12,6 @@ Feeding the Glutton Block Soul Sand or Soil will give items related to the Nethe
 
 ## Tier 1
 
-Loot in this tier is given when the glutton block is fed the following: raw meat, vegetables, bones and bone foods, rotten flesh, fruits, flesh, spider eyes.
+**Loot in this tier is given when the glutton block is fed the following:** raw meat, vegetables, bones and bone foods, rotten flesh, fruits, flesh, spider eyes.
 
-The items that can be given in this tier are: sticks, string, wheat, lily pads, ink sacs, wheat seeds, gunpowder, paper, rabbit hides, spider eyes, bone meal, bottles, clay balls, bowls, feathers and vines.
+**The items that can be given in this tier are:** sticks, string, wheat, lily pads, ink sacs, wheat seeds, gunpowder, paper, rabbit hides, spider eyes, bone meal, bottles, clay balls, bowls, feathers and vines.
