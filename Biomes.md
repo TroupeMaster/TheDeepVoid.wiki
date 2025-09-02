@@ -1,6 +1,6 @@
 ## Introduction
 
-The Deep Void is composed of many distinct areas with their own unique atmosphere, mobs and mechanics. Your journey through the dimension is going to be far from boring with all these biomes to explore !
+The Deep Void is composed of many distinct areas with their own unique atmosphere, mobs and mechanics. Your journey through the dimension is going to be far from boring with all these biomes to explore!
 
 ## Forgotten Valley
 ![A valley made out of thousands of bones ](https://i.postimg.cc/hhRvmbqK/forgotten-valley.png)
