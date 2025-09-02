@@ -17,4 +17,4 @@ Light is temporary in the Deep Void (see [Light](https://github.com/TroupeMaster
 A lot of dangers await you in the Deep Void. When entering this dimension, it is recommended to have at least Diamond Armor and Diamond Tools & Weapons. Many creatures down here deal high amounts of damage and effects such as Rot (see [Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects)) will be the bane of your existence.
 
 ***
-Now that you are ready, jump in the void and we'll see you on the other side !
+Now that you are ready, jump in the void and we'll see you on the other side!
