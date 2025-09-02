@@ -236,6 +236,18 @@ They have a chance to drop either 1-4 Void Lens, 1-6 Rotten Bone, 1-8 Desolate S
 
 Spawns in: Under the [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow), Desolate Cave.
 
+### Void Tentacle
+![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 20 | 8 | 0 | 10 |
+
+Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
+
 ### Nightmare
 ![Two tall conjoined imposing figures with 2 big eyes and various eyes on their body](https://i.postimg.cc/tJYRVnxB/nightmare-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
