@@ -28,7 +28,7 @@ Feeding the Glutton Block Soul Sand or Soil will give items related to the Nethe
 
 **The items that can be given in this tier are:** emeralds, amethyst shards, prismarine crystals, prismarine shards, redstone dust, phantom membranes, spectral arrows, golden carrots, pumpkin pies, cinnabar, lapis lazuli or fermented spider eyes.
 
-## Desolate Soil
+## Deep Void
 
 **Loot in this tier is given when the glutton block is fed the following:** desolate soil.
 
