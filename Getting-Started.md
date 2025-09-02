@@ -2,7 +2,7 @@ The Deep Void isn't for the weak and conquering its lands requires proper prepar
 
 ***
 ## How to access the Deep Void
-![A ominous hole in the bedrock](https://postimg.cc/F7bMk95t)
+![A ominous hole in the bedrock](https://i.postimg.cc/kXLqZ4T5/2025-05-17-09-03-55.png)
 
 One may access this forsaken place through many means. The easiest way is falling in the void, whether that'd be through the hole in the bedrock or the void in the End. Upon world generation, a structure will always spawn (unless otherwise) at 0, -64, 0 in the Overworld that contains that hole. Cracked bedrock can also generate to replace regular bedrock, which will crumbling upon walking on it. The abductor can also teleport you to the Deep Void (see [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor)).
 
