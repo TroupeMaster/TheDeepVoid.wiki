@@ -7,3 +7,11 @@ Feeding the Glutton Block Desolate Soil will give items related to the Deep Void
 Feeding the Glutton Block Soul Sand or Soil will give items related to the Nether instead and feeding it End Stone will give items related to the End.
 
 ![Glutton Block Recipe](https://i.postimg.cc/s29hYfMQ/glutton-block-new-recipe.png)
+
+# Loot Tables
+
+## Tier 1
+
+Loot in this tier is given when the glutton block is fed the following: raw meat, vegetables, bones and bone foods, rotten flesh, fruits, flesh, spider eyes.
+
+The items that can be given in this tier are: sticks, string, wheat, lily pads, ink sacs, wheat seeds, gunpowder, paper, rabbit hides, spider eyes, bone meal, bottles, clay balls, bowls, feathers and vines.
