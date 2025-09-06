@@ -103,4 +103,4 @@ The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass
 ### Curse Of The Cult
 ![Weaver's Curse](https://i.postimg.cc/76G9MD8C/weaver-curse.png)
 
-The Weaver's Curse is given to the Player when a [Boss](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) is nearby. It stop the Player from placing and breaking blocks.
+Curse Of The Cult is given to the Player when a [Boss](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) is nearby. It stop the Player from placing and breaking blocks.
