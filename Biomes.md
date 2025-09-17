@@ -39,7 +39,7 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Mobs#death-vulture) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Windswept Hollow
-![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/FFZn3Yxx/windswept-hollow.png)
+![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/RF6TDCRs/2025-09-16-21-17-03.png)
 
 The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient ruins and covered fossils. Watching Willows can rarely generate here. Some very scarce vegetation grow here. Desolate Caves are guaranteed to spawn under this biome. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Desolate Cave generates here.
 
@@ -84,7 +84,7 @@ Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redsto
 Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) is nearby.
 
 ## Drifting Monoliths
-![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/QCQ8VkPQ/drifting-monoliths.png)
+![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/HLP2z8Q8/2025-09-16-21-15-06.png)
 
 The Drifting Monoliths are a living hivemind composed of ancient Monoliths stuck in dunes of Void Ash built with strange ancient black rocks. Red eyes are present all over the monoliths, ominously looking at adventurers. Bones are scattered in the Void Ash. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) can spawn here. The Ancient Cave generates here.
 
@@ -102,7 +102,7 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 Mobs that spawn here are: [Forsakens](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#forsaken), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rotten Corpses (Rotten Cult Members)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Stalking Stalkers (Watching Stalkers)](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalking-stalker).
 
 ## Gloomy Deathgrounds
-![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/Y0pVf60f/gloomy-deathgrounds.png)
+![A thriving ecosystem on an ancient giant corpses](https://i.postimg.cc/TPP0nJWX/2025-09-16-21-12-48.png)
 
 The Gloomy Deathgrounds is living biome composed of infectious flesh from an ancient creature that has fallen long ago. An ominous beating heart can be heard constantly in this biome, rendering mad anybody that hears it for long periods of time. Distant cries of creatures in agony can be heard from far away, asking for release from this pain and suffering. A red blood-filled fog fills the lungs. The [Stalker](https://github.com/Mortius-Mods/The-Deep-Void/wiki/Mobs#stalker) **cannot** spawn here. The Flesh Cave generates here.
 
