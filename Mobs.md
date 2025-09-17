@@ -14,7 +14,7 @@ In these forgotten lands, the dunes of bones may seem inhospitable and desolate,
 ## Hostile Mobs
 
 ### Fool Eater
-![A tall black figure with eye paterns on its body](https://media.forgecdn.net/attachments/description/982999/description_c7b4d0a9-f58b-4e04-9b38-2d5bb1ac5716.png)
+![A tall black figure with eye patterns on its body](https://media.forgecdn.net/attachments/description/982999/description_c7b4d0a9-f58b-4e04-9b38-2d5bb1ac5716.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 60 | 10 | 2 | 80 |
@@ -130,6 +130,18 @@ Abductors are fully black humanoid creatures with a creepy smile carved in their
 They don't drop anything.
 
 Spawns in: Anywhere in the Overworld where it is dark (light level = 0).
+
+### Masked Hunter
+![A tall humanoid with antlers and a bone mask](https://i.postimg.cc/qMSp4Rcc/masked-hunter-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 140 | 5 | 15 | 15 |
+
+Masked Hunters are mysterious beings that haunt the forests of the overworld. They prey on the local wildlife by setting up traps and using the forest as camouflage. They live in abandoned cabins secluded in the middle of forests. They can use knives to inflict rot and poison to targets and summon bone spikes out of the ground to block the escape path of their prey.
+
+They always drop 8 Hunter's Hide.
+
+Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Forest, Windswept Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga.
 
 ### Gravekeeper
 ![A tall humanoid creature with heads coming out of its body and a huge smile full of teeth as a head](https://i.postimg.cc/k4rzT06N/gravekeeper-screenshot.png)
