@@ -137,7 +137,7 @@ Spawns in: Anywhere in the Overworld where it is dark (light level = 0).
 | --- | --- | --- | --- |
 | 140 | 5 | 15 | 15 |
 
-Masked Hunters are mysterious beings that haunt the forests of the overworld. They prey on the local wildlife by setting up traps and using the forest as camouflage. They live in abandoned cabins secluded in the middle of forests. They can use knives to inflict rot and poison to targets and summon bone spikes out of the ground to block the escape path of their prey.
+Masked Hunters are mysterious beings that haunt the forests of the overworld. They prey on the local wildlife by setting up traps and using the forest as camouflage. They live in abandoned cabins secluded in the middle of forests, where they store the flesh of creatures and hang hunting trophies on the walls. They can use knives to inflict rot and poison to targets and summon bone spikes out of the ground to block the escape path of their prey.
 
 They always drop 8 Hunter's Hide.
 
