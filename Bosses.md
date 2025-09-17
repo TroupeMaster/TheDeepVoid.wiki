@@ -2,7 +2,7 @@
 ![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 500 | 12 | 0 | 250 |
+| 450 | 12 | 0 | 250 |
 
 A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
@@ -22,7 +22,7 @@ The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDI
 ![The Primordial Bone Crawler](https://i.postimg.cc/Cx703J4j/primordial-crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 800 | 8 | 8 | 250 |
+| 500 | 8 | 8 | 250 |
 
 The Primordial Bone Crawler is the queen of all the Bone Crawlers. She controls the nest and lives inside a protected cocoon underground.
 
