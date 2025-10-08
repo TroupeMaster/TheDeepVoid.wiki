@@ -291,53 +291,17 @@ Stalking Stalkers are far away Stalkers that follow the Player around the Deep V
 
 ## Fleshkin
 
-### Licker
-![A creature with stone like skin and a huge maw](https://i.postimg.cc/T1Fby6pW/licker-Remodel-screenshot.png)
+### Amalgam
+![A huge flesh creature with four legs and a square body with 10 glowing eyes.](https://i.postimg.cc/CLNTVH6k/amalgam-rework-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 15 | 3 | 0 | 5 |
+| 340 | 8 | 0 | 80 |
 
-Lickers are creature that live in the caves of the Void. They stay on the ceiling with their tongue out to grab any prey that walks under them. When grabbed, the Player will be brought up to the Licker and become trapped in its jaws. The Licker will start munching on the Player and regaining health.
+Amalgams are huge predators that camouflage as deepslate in the caves of the Deep Void. When looked at in their camouflaged form, they will stop and stay still. When close to their target, they will remove their camouflage and chase their prey.
 
-They have a chance to drop 1 Licker Tongue.
+They have a chance to drop either 4-12 Bone, 4-12 Flesh Block, 2-10 Rotten Bone, 4-12 Teeth, 1-12 Onyx and are guaranteed to drop 2-8 Ancient Flesh.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-### Flesh Cube
-![A cube of flesh](https://i.postimg.cc/0NKNVB29/flesh-Cube-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 30 | 4 | 0 | 0 |
-
-Flesh Cubes are Slime-like creatures that bounce around and attack anything they see. When killed, four Small Flesh Cubes will spawn.
-
-They have a chance to drop either 1-2 Pus Ball, 1-2 Flesh Block or 1-4 Tendrils.
-
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
-
-### Spore Spewer
-![A spider-like creature made of flesh](https://i.postimg.cc/6pkKp5tN/spore-Spewer-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 25 | 4 | 2 | 5 |
-
-Spore Spewers are spider-like creatures with a sack of pus on top of their body. When near a target, they will spew pus that inflict Nausea IV for 12 seconds and Poison I for 12 seconds to every entity around them.
-
-They have a chance to drop either 1-2 Pus Ball or 1-2 Pustulent Flesh Block.
-
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
-
-### Devourer
-![A flesh creature with a huge mouth full of teeth for its body and a long tongue sticking out](https://i.postimg.cc/7LhKdSpH/devourer-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 45 | 4 | 8 | 5 |
-
-Devourers are slow creatures with a long tongue they use to pull their victims toward them.
-
-They have a chance to drop either 1-4 Tendrils or 1 Devourer Tendril.
-
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
 
 ### Beholder
 ![An eye with a sort of flesh root connecting it to the ground](https://i.postimg.cc/2j7ndVK2/beholder-screenshot.png)
@@ -351,6 +315,18 @@ They don't drop anything.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
+### Devourer
+![A flesh creature with a huge mouth full of teeth for its body and a long tongue sticking out](https://i.postimg.cc/7LhKdSpH/devourer-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 45 | 4 | 8 | 5 |
+
+Devourers are slow creatures with a long tongue they use to pull their victims toward them.
+
+They have a chance to drop either 1-4 Tendrils or 1 Devourer Tendril.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
+
 ### Everhunger
 ![A tall flesh creature with two heads with a gaping mouth and empty eye sockets.](https://i.postimg.cc/cCkH9yY4/everhunger-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -362,30 +338,6 @@ The Everhunger is a being that overlooks the Deathgrounds. When not alert, it st
 The Everhunger will always drop 2 to 4 Ancient Flesh and very rarely 1 Flesh Glove.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-### Amalgam
-![A huge flesh creature with four legs and a square body with 10 glowing eyes.](https://i.postimg.cc/CLNTVH6k/amalgam-rework-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 340 | 8 | 0 | 80 |
-
-Amalgams are huge predators that camouflage as deepslate in the caves of the Deep Void. When looked at in their camouflaged form, they will stop and stay still. When close to their target, they will remove their camouflage and chase their prey.
-
-They have a chance to drop either 4-12 Bone, 4-12 Flesh Block, 2-10 Rotten Bone, 4-12 Teeth, 1-12 Onyx and are guaranteed to drop 2-8 Ancient Flesh.
-
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-### Swarmer
-![A flying eyeball](https://i.postimg.cc/jScsZrbV/swarmer-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 15 | 2 | 0 | 5 |
-
-Swarmers are flying eyeball that attack in groups. They can spot the Player from very far away and will dash at them.
-
-They always drop 1 Eyeball.
-
-Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
 ### Eyekin
 ![An enormous flying eye](https://i.postimg.cc/tC5Tm63m/eyekin-screenshot.png)
@@ -399,29 +351,17 @@ They don't drop anything.
 
 Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
-### Scarecrow
-![A flesh giant with hanging eyes under its arms and a hollow face](https://i.postimg.cc/zX6JQkL7/scarecrow-screenshot.png)
+### Flesh Cube
+![A cube of flesh](https://i.postimg.cc/0NKNVB29/flesh-Cube-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 35 | 6 | 2 | 6 |
+| 30 | 4 | 0 | 0 |
 
-Scarecrows are giant flesh beings with eyes hanging from their arms. They walk around the Staring Hills menacingly. When the Player gets close, the Player will be forced to look at the Scarecrow and distant sounds of crows will play all around. During this, all nearby Swarmer and Eyekin will target the Player.
+Flesh Cubes are Slime-like creatures that bounce around and attack anything they see. When killed, four Small Flesh Cubes will spawn.
 
-They don't drop anything.
+They have a chance to drop either 1-2 Pus Ball, 1-2 Flesh Block or 1-4 Tendrils.
 
-Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-### Gore Expectorator
-![A tall skinny flesh mass with a giant rig cage going from top to bottom](https://i.postimg.cc/XNGw58gT/gore-spitter-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 25 | 4 | 5 | 4 |
-
-Gore Expectorators are tall skinny masses of flesh that move around with tendrils. They spit blood at nearby Players at rapid rates and can sometimes shoot Pus Balls.
-
-They drop 1-2 Rotten Bone, 1-4 Flesh Block and 1-2 Pus Ball.
-
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
 
 ### Flesh Fangs
 ![Fangs coming out of the ground](https://i.postimg.cc/QCQCbHCW/flesh-fangs-screenshot.png)
@@ -435,6 +375,18 @@ They don't drop anything.
 
 Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
 
+### Gore Expectorator
+![A tall skinny flesh mass with a giant rig cage going from top to bottom](https://i.postimg.cc/XNGw58gT/gore-spitter-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 25 | 4 | 5 | 4 |
+
+Gore Expectorators are tall skinny masses of flesh that move around with tendrils. They spit blood at nearby Players at rapid rates and can sometimes shoot Pus Balls.
+
+They drop 1-2 Rotten Bone, 1-4 Flesh Block and 1-2 Pus Ball.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
 ### Hive's Brain
 ![A brain](https://i.postimg.cc/fy2F1vV4/hive-brain-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -447,6 +399,18 @@ They don't drop anything.
 
 Spawns in: Hivemind Chamber.
 
+### Licker
+![A creature with stone like skin and a huge maw](https://i.postimg.cc/T1Fby6pW/licker-Remodel-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 15 | 3 | 0 | 5 |
+
+Lickers are creature that live in the caves of the Void. They stay on the ceiling with their tongue out to grab any prey that walks under them. When grabbed, the Player will be brought up to the Licker and become trapped in its jaws. The Licker will start munching on the Player and regaining health.
+
+They have a chance to drop 1 Licker Tongue.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
 ### Preserver
 ![A spider-like creature with four bone legs](https://i.postimg.cc/d0Q5fjWZ/preserver-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -458,6 +422,42 @@ Preservers are creatures that maintain the deathgrounds by attacking any outside
 They don't drop anything.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds)
+
+### Scarecrow
+![A flesh giant with hanging eyes under its arms and a hollow face](https://i.postimg.cc/zX6JQkL7/scarecrow-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 35 | 6 | 2 | 6 |
+
+Scarecrows are giant flesh beings with eyes hanging from their arms. They walk around the Staring Hills menacingly. When the Player gets close, the Player will be forced to look at the Scarecrow and distant sounds of crows will play all around. During this, all nearby Swarmer and Eyekin will target the Player.
+
+They don't drop anything.
+
+Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+### Spore Spewer
+![A spider-like creature made of flesh](https://i.postimg.cc/6pkKp5tN/spore-Spewer-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 25 | 4 | 2 | 5 |
+
+Spore Spewers are spider-like creatures with a sack of pus on top of their body. When near a target, they will spew pus that inflict Nausea IV for 12 seconds and Poison I for 12 seconds to every entity around them.
+
+They have a chance to drop either 1-2 Pus Ball or 1-2 Pustulent Flesh Block.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
+
+### Swarmer
+![A flying eyeball](https://i.postimg.cc/jScsZrbV/swarmer-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 15 | 2 | 0 | 5 |
+
+Swarmers are flying eyeball that attack in groups. They can spot the Player from very far away and will dash at them.
+
+They always drop 1 Eyeball.
+
+Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
 ## Neutral Mobs
 
