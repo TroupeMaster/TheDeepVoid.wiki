@@ -33,30 +33,40 @@ Void's Blessing is an effect given to the Player that prevents the [Stalker](htt
 
 ## Harmful Effects
 
-### Rot
-![Rot](https://i.postimg.cc/nVsCjNbc/rot.png)
+### Blood Boil
+![Blood Boil](https://i.postimg.cc/Sxp1h1SZ/blood-boil.png)
 
-Rot is a faster wither-like effect. It deals 0.5 + (Amplifier x 0.5) damage each 15 tick. It can kill the Player and deals magic damage. Many entities from the Void can inflict this effect.
-
-### Decomposition
-![Decomposition](https://i.postimg.cc/8kWTVGgW/decomposition.png)
-
-Decomposition deals heavy damage over time. It cannot kill the Player. 1.5 damage is dealt each tick until the entities reaches 20% of their max health and inflicts Hunger III for 0.5 seconds each tick.
-
-### Dead Inside
-![Dead Inside](https://i.postimg.cc/WprqYx9Y/dead-inside.png)
-
-Dead Inside is an effect given to the Player when near [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner). It makes the [Stalker Spawn Timer](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker) 2x faster and breaks any light source the Player steps on.
+While active, Blood Boil will deal 1 damage each tick. When the effect ends, all entities in a 4 block radius will be set on fire.
 
 ### Call Of The Void
 ![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
 
 Call Of The Void is given to the Player when the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) and begin the Dig Animation. During this, the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot move nor deal damage to the Player.
 
+### Dead Inside
+![Dead Inside](https://i.postimg.cc/WprqYx9Y/dead-inside.png)
+
+Dead Inside is an effect given to the Player when near [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner). It makes the [Stalker Spawn Timer](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker) 2x faster and breaks any light source the Player steps on.
+
+### Decomposition
+![Decomposition](https://i.postimg.cc/8kWTVGgW/decomposition.png)
+
+Decomposition deals heavy damage over time. It cannot kill the Player. 1.5 damage is dealt each tick until the entities reaches 20% of their max health and inflicts Hunger III for 0.5 seconds each tick.
+
+### Fixation
+![Fixation](https://i.postimg.cc/JnXbVcwb/fixation.png)
+
+Fixation forces the Player to look at certain entities. These entities are: [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor), [Beholder](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder) and [Scarecrow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow). These entities also all inflict Fixation to the Player.
+
 ### Hallucinate
 ![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
 
 Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and [Hallucinations](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hallucination) will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
+
+### Hexed
+![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
+
+While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built is dealt to the entity.
 
 ### Madness
 ![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
@@ -68,20 +78,10 @@ Madness is given to the Player when a [Nightmare](https://github.com/TroupeMaste
 
 Root Blind is inflicted upon the Player when a [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted) targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect.
 
-### Fixation
-![Fixation](https://i.postimg.cc/JnXbVcwb/fixation.png)
+### Rot
+![Rot](https://i.postimg.cc/nVsCjNbc/rot.png)
 
-Fixation forces the Player to look at certain entities. These entities are: [Abductor](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#abductor), [Beholder](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder) and [Scarecrow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#scarecrow). These entities also all inflict Fixation to the Player.
-
-### Hexed
-![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
-
-While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built is dealt to the entity.
-
-### Blood Boil
-![Blood Boil](https://i.postimg.cc/Sxp1h1SZ/blood-boil.png)
-
-While active, Blood Boil will deal 1 damage each tick. When the effect ends, all entities in a 4 block radius will be set on fire.
+Rot is a faster wither-like effect. It deals 0.5 + (Amplifier x 0.5) damage each 15 tick. It can kill the Player and deals magic damage. Many entities from the Void can inflict this effect.
 
 ## Misc Effects
 
@@ -89,6 +89,11 @@ While active, Blood Boil will deal 1 damage each tick. When the effect ends, all
 ![Combo](https://i.postimg.cc/Y2Gp7nsc/combo.png)
 
 Combo is an effect given when the Player attacks with the Void Daggers or the Shadestorm. When an entity that has the effect gets attacked by the weapons that inflict the effect, they will receive more damage, depending on the weapon.
+
+### Curse Of The Cult
+![Weaver's Curse](https://i.postimg.cc/76G9MD8C/weaver-curse.png)
+
+Curse Of The Cult is given to the Player when a [Boss](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) is nearby. It stop the Player from placing and breaking blocks.
 
 ### Painful
 ![Painful](https://i.postimg.cc/K8NbfdRT/painful.png)
@@ -99,8 +104,3 @@ Painful is inflicted on entities when the Player right clicks on an entity with 
 ![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
 
 The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
-
-### Curse Of The Cult
-![Weaver's Curse](https://i.postimg.cc/76G9MD8C/weaver-curse.png)
-
-Curse Of The Cult is given to the Player when a [Boss](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) is nearby. It stop the Player from placing and breaking blocks.
