@@ -6,30 +6,30 @@
 
 ## Beneficial Effects
 
-### Void's Blessing
-![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
-
-Void's Blessing is an effect given to the Player that prevents the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) from coming, makes darkness deal no damage to the Player and negates fall damage. It can be gotten through many means. When the Player enters the Deep Void, when riding a Wanderer, from the Cult Armor and when using an Eye Of The Deep inside a Somber Cathedral.
-
-### Rotten Heart
-![Rotten Heart](https://i.postimg.cc/QMWyWXbJ/rotten-heart.png)
-
-Rotten Heart is an effect that the Player can only get when using the special ability of the Rotten Bone and Grim Rotten Bone Armor. When active, the Player will be given Speed III for 0.5 seconds each tick and Invisibility I for 0.5 seconds each tick. When the Player attacks an entity under this effect, the Player will deal 2x damage and inflict Blindness I for 4 seconds to the entity.
-
 ### Golden Blood
 ![Golden Blood](https://i.postimg.cc/VvHqRtsr/golden-blood.png)
 
 Golden Blood is an effect given to the Player when eating Ambrosia. It makes any regeneration 1.5x more potent.
+
+### Motherly Call
+![Motherly Call](https://i.postimg.cc/7ZNW3s8f/motherly-call.png)
+
+Motherly Call is given to the Player when pressing the ''Mother Call Out'' button when riding a Tamed Mother Bone Crawler. Every Tamed Bone Crawlers will follow the Owner when the effect is active, except Tamed Mother Bone Crawlers.
 
 ### Pain Killer
 ![Pain Killer](https://i.postimg.cc/q7jzyTvg/pain-killer.png)
 
 Pain Killer is given to the Player when using an Onyx Needle. It inflicts Weakness IV for 3 seconds each tick. When the Player is attacked, the effect will be removed and the Player will be given Speed II for 12 seconds and Regeneration II for 12 seconds.
 
-### Motherly Call
-![Motherly Call](https://i.postimg.cc/7ZNW3s8f/motherly-call.png)
+### Rotten Heart
+![Rotten Heart](https://i.postimg.cc/QMWyWXbJ/rotten-heart.png)
 
-Motherly Call is given to the Player when pressing the ''Mother Call Out'' button when riding a Tamed Mother Bone Crawler. Every Tamed Bone Crawlers will follow the Owner when the effect is active, except Tamed Mother Bone Crawlers.
+Rotten Heart is an effect that the Player can only get when using the special ability of the Rotten Bone and Grim Rotten Bone Armor. When active, the Player will be given Speed III for 0.5 seconds each tick and Invisibility I for 0.5 seconds each tick. When the Player attacks an entity under this effect, the Player will deal 2x damage and inflict Blindness I for 4 seconds to the entity.
+
+### Void's Blessing
+![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
+
+Void's Blessing is an effect given to the Player that prevents the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) from coming, makes darkness deal no damage to the Player and negates fall damage. It can be gotten through many means. When the Player enters the Deep Void, when riding a Wanderer, from the Cult Armor and when using an Eye Of The Deep inside a Somber Cathedral.
 
 ## Harmful Effects
 
