@@ -57,7 +57,7 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 Mobs that spawn here are: [Void Tentacle](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-tentacle).
 
 ## Mourning Graveyard
-![A stony plain with fossils all over](https://i.postimg.cc/FRWLGkMC/2025-09-02-07-43-38.png)
+![A stony plain with fossils all over](https://i.postimg.cc/QdrjksCG/2025-09-02-07-43-38.png)
 
 The Mourning Graveyard is a sorrowful place filled with ancient fossils and corpses all over. The ground is composed of Ancient Deepslate and Blocks Of Bone Pile. Ominous giant tombstones loom over the landscape. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
 
