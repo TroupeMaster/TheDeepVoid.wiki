@@ -475,6 +475,15 @@ Spawns in: [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki
 
 ## Passive Mobs
 
+### Damned
+![Floating glowing eyes](https://i.postimg.cc/QxSwVHtM/damned-screenshot.png)
+
+Damneds are previous adventurers that died in the Void. They stay still and stare at nearby Players. If a light source is nearby, they will slowly walk toward it and break it. They despawn if the Player is too close or if they break a light source. They come in different variants.
+
+They don't drop anything.
+
+Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth).
+
 ### Mourner
 ![A humanoid being with crying skulls on its body and a disturbing sad smile](https://i.postimg.cc/rpN5Zb0z/mourner-remodel-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -497,13 +506,4 @@ Wanderers are creatures with very long necks and skeletons composing their body 
 
 They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 1-4 Rotten Grass.
 
-Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
-
-### Damned
-![Floating glowing eyes](https://i.postimg.cc/QxSwVHtM/damned-screenshot.png)
-
-Damneds are previous adventurers that died in the Void. They stay still and stare at nearby Players. If a light source is nearby, they will slowly walk toward it and break it. They despawn if the Player is too close or if they break a light source. They come in different variants.
-
-They don't drop anything.
-
-Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth). 
+Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard). 
