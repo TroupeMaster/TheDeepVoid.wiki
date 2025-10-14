@@ -60,7 +60,7 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 ![The Weaver Of Souls](https://i.postimg.cc/zBwqdzC6/Weaver-Of-Souls-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 500 | 8 | 10 | 250 |
+| 500 | 12 | 10 | 250 |
 
 This is the last Weaver of a forgotten cult. He posseses knowledge on the dead and the ancient technique of soul weaving, transforming souls into something else. Although the cult as fallen long ago, the Weaver still lives on, chained up in an ancient grave for an unknown reason.
 
