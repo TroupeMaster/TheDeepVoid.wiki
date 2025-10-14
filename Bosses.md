@@ -46,7 +46,7 @@ The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDI
 
 The Primordial Bone Crawler is the queen of all the Bone Crawlers. She controls the nest and lives inside a protected cocoon underground.
 
-The queen only has 3 attacks. She will always start by slamming the ground, flinging the Player away from her and dealing a lot of damage. This is then followed by her spitting 3 times at the Player, applying nasty effects. After that, Primordial Bone Crawler will bury into the ground, chasing the Player, and resurface somewhere else. If the Player is near her during this, they will be dealt damage. The queen has high resistance during this. Finally, she will slam into the ground 2 more times in quick succession.
+The queen only has multiple attacks. She will always start by slamming the ground, flinging the Player away from her and dealing a lot of damage. This is then followed by her spitting 3 times at the Player, applying nasty effects. After that, Primordial Bone Crawler will bury into the ground, chasing the Player, and resurface somewhere else. If the Player is near her during this, they will be dealt damage. The queen has high resistance during this. Finally, she will swing her arm horizontally and then follow it with a slam.
 
 The Primordial Bone Crawler can be found in the Primordial Nest, a structure that generates underground in the [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
 
