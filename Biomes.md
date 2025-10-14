@@ -2,15 +2,6 @@
 
 The Deep Void is composed of many distinct areas with their own unique atmosphere, mobs and mechanics. Your journey through the dimension is going to be far from boring with all these biomes to explore!
 
-## Forgotten Valley
-![A valley made out of thousands of bones ](https://i.postimg.cc/SRfHwqGP/2025-09-02-07-41-41.png)
-
-The Forgotten Valley is a hilly wastelands of bones. The ground is fully made up of Blocks Of Bone Pile and Bone Marrow, Rotten Grass, Mossy Bone Pile, Pile Of Bones, Corpses and Cave Growth can generate here. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
-
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx) and [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
-
-Mobs that spawn here are: [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker).
-
 ## Ashen Crags
 ![An ash-filled hilly and lukewarm wasteland with smoke vents and lava geysers](https://i.postimg.cc/3Rgqv7zw/2025-09-02-07-54-25.png)
 
@@ -19,6 +10,15 @@ The Ashen Crags is a ash-filled hilly area with smoke vents and lava geysers. Pi
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
 
 Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Rotten Corpses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rotten-corpse), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
+
+## Forgotten Valley
+![A valley made out of thousands of bones ](https://i.postimg.cc/SRfHwqGP/2025-09-02-07-41-41.png)
+
+The Forgotten Valley is a hilly wastelands of bones. The ground is fully made up of Blocks Of Bone Pile and Bone Marrow, Rotten Grass, Mossy Bone Pile, Pile Of Bones, Corpses and Cave Growth can generate here. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx) and [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
+
+Mobs that spawn here are: [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker).
 
 ## Grim Canopy
 ![A forest with ''trees'' make out of bones and corpses and infested trees](https://i.postimg.cc/9FNLzrzp/2025-09-02-07-52-56.png)
