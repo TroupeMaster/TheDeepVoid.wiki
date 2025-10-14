@@ -17,7 +17,3 @@ Some light sources do not get destroyed in the Void. These include the Ferryman'
 ***
 
 ![Ferryman's Lantern Recipe](https://i.postimg.cc/WzZyVszz/ferryman-lantern-recipe.png)
-
-## Under y=0
-
-When under y=0, [Shadows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#shadow) will spawn around the lights and begin slowly walking toward the light sources. When near, Shadows will break the light source and despawn. When a Player is inside light under y=0, the Darkness fog will become less thick around them.
