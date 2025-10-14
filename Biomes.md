@@ -88,7 +88,7 @@ Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepV
 
 The Misted Remnants is a strange biome that seems out of place. Is it really there? Are the sounds behind you real? Is that really another person far in the distance, at the edge of the mist? Did you place that torch? Where is the way back? It is a biome meant to confuse you, to make you lost. Imposing bone spirals reach up to the sky, creaking as they desperately try to support their weight. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) **cannot** spawn here.
 
-Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and .
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Misted Remains](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#misted-remains).
 
 Mobs that spawn here are: [Mimics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mimic).
 
