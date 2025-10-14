@@ -188,7 +188,7 @@ The Nightmare are two conjoined beings that dwell in the caves of the Deep Void.
 
 The Nightmare will always drop 5 Void Matter.
 
-It spawns when the Player goes mad. This can be achieved by getting jumpscared by Hallucinations too many times, staring at a Void Watcher for too long, being in Liquid Void for too long or by performing the summoning ritual.
+It spawns when the Player performs the summoning ritual.
 
 ### Overseer
 ![A creature posing as a Monolith with a skeleton inside](https://i.postimg.cc/P54GTrLJ/overseer-screenshot.png)
@@ -271,23 +271,6 @@ Void Watchers are mysterious beings that dwell deep in the caves of the Void. Wh
 They have a chance to drop either 1-3 Rotten Bone or, rarely, 1 Void Lens.
 
 Spawns in: Under the [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow), Desolate Cave.
-
-## Hallucinations
-
-### Hallucination
-![A humanoid figure the height of a Player with one big eye and many eyes on its body](https://i.postimg.cc/J4RVgknv/hallucination-New-screenshot.png)
-
-Hallucinations are beings that roam the underground in the Deep Void. When under y=0, the Player will start Hallucinating and Hallucinations will spawn. They are unpredictable and will try to approach the Player. When close enough, they will despawn and maybe jumpscare the Player, playing a breathing noise and applying Blindness. When attacked, they will despawn.
-
-### Shadow
-![A silhouette with a singular very long arm](https://i.postimg.cc/BQ7YgL1x/shadow-screenshot.png)
-
-Shadows are creatures that appear near light sources below y=0. They will slowly creep toward the light source to extinguish it. When attacked, they will despawn.
-
-### Stalking Stalker
-![A completely black Stalker](https://i.postimg.cc/Y09NGRRT/stalking-Stalker-screenshot.png)
-
-Stalking Stalkers are far away Stalkers that follow the Player around the Deep Void. They stay still and watch the Player. When looked at, they will bury into the ground and despawn. When close to the Player, they will start pursuing them and jumpscare them.
 
 ## Fleshkin
 
