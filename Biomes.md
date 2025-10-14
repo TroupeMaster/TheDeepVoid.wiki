@@ -83,6 +83,15 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 
 Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
+## Misted Remnants
+![Mist-filled bone dunes with spirals reaching the sky](https://i.postimg.cc/rwrfqKNt/misted-remnants.png)
+
+The Misted Remnants is a strange biome that seems out of place. Is it really there? Are the sounds behind you real? Is that really another person far in the distance, at the edge of the mist? Did you place that torch? Where is the way back? It is a biome meant to confuse you, to make you lost. Imposing bone spirals reach up to the sky, creaking as they desperately try to support their weight. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) **cannot** spawn here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and .
+
+Mobs that spawn here are: [Mimics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mimic).
+
 ## Mourning Graveyard
 ![A stony plain with fossils all over](https://i.postimg.cc/QdrjksCG/2025-09-02-07-43-38.png)
 
