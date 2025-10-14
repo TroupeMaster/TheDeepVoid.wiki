@@ -91,7 +91,7 @@ Spawns in: [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 | --- | --- | --- | --- |
 | 55 | 6 | 4 | 8 |
 
-Death Vultures are scavengers and opportunistic predators. They will carefully analyse their target before jumping at them and attacking. They do not take any fall damage. They will call for any other Death Vulture around them. Death Vultures can be mounted (see Capturing A Death Vulture)
+Death Vultures are scavengers and opportunistic predators. They will carefully analyse their target before jumping at them and attacking. They do not take any fall damage. They will call for any other Death Vulture around them. Death Vultures can be mounted by using a vulture muzzle while at low health. A riding crop can be used to dash.
 
 They don't drop anything.
 
