@@ -188,7 +188,7 @@ The Nightmare are two conjoined beings that dwell in the caves of the Deep Void.
 
 The Nightmare will always drop 5 Void Matter.
 
-It spawns when the Player performs the summoning ritual.
+It spawns when the Player performs the summoning ritual. To perform it, the player must stab themselves with an onyx needle while submerged in liquid void while hallucinating.
 
 ### Overseer
 ![A creature posing as a Monolith with a skeleton inside](https://i.postimg.cc/P54GTrLJ/overseer-screenshot.png)
