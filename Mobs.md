@@ -166,6 +166,18 @@ They always drop 8 Hunter's Hide.
 
 Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Forest, Windswept Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga.
 
+### Mimic
+![A black humanoid creature](https://i.postimg.cc/wBNQYZHk/mimic-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 20 | 1 | 0 | 25 |
+
+Mimics are creatures that mimic the player by copying their equipment. They act like players and will mimic their every action.
+
+They have a chance to drop 1 Misted Heart and 1-4 Misted Bone
+
+Spawns in:
+
 ### Mother Bone Crawler
 ![A huge grey beetle-like insect with eggs on its back](https://i.postimg.cc/8cfDn2TT/mother-Crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -350,7 +362,7 @@ Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wik
 ![Fangs coming out of the ground](https://i.postimg.cc/QCQCbHCW/flesh-fangs-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 15 | 4 | 0 | 0 |
+| 5 | 4 | 0 | 0 |
 
 Flesh Fangs are fangs that come out of the ground. They trap nearby Players between their jaws to deal damage.
 
@@ -406,6 +418,18 @@ They don't drop anything.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds)
 
+### Saw Thrower
+![A crawling flesh creature with four arms](https://i.postimg.cc/NMJMJGVn/saw-thrower-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 80 | 6 | 4 | 0 |
+
+Saw Throwers are creature without legs with four arms that they use to slowly move around. They can throw Bone Saws in one of four directions, spin to deal continuous damage and teleport behind their target.
+
+They don't drop anything.
+
+Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
+
 ### Scarecrow
 ![A flesh giant with hanging eyes under its arms and a hollow face](https://i.postimg.cc/zX6JQkL7/scarecrow-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -417,6 +441,18 @@ Scarecrows are giant flesh beings with eyes hanging from their arms. They walk a
 They don't drop anything.
 
 Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+### Skull Smasher
+![A beefy flesh creature with a bone mace as an arm](https://i.postimg.cc/c4MJ2cV9/skull-smasher-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 80 | 10 | 10 | 0 |
+
+Skull Smashers are slow beefy flesh creatures with a thick bone armor. They use a giant bone mace as a weapon and arm.
+
+They don't drop anything.
+
+Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
 
 ### Spore Spewer
 ![A spider-like creature made of flesh](https://i.postimg.cc/6pkKp5tN/spore-Spewer-screenshot.png)
