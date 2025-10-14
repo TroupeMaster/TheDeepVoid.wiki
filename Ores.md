@@ -28,6 +28,12 @@ Requires at least a Diamond Shovel.
 Lavendite is also very common and can be found everywhere in the dimension. It generates in average 6 times per chunk in 6 ore groups between y=-64 to y=18.
 Requires at least an Iron Pickaxe.
 
+## Misted Remains
+![Misted Remains](https://i.postimg.cc/NjC2C4Xc/misted-remains-screenshot.png)
+
+Misted Remains is an uncommon ore found exclusively in the [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants). It generates in average 8 times per chunk in 7 ore groups between y=40 to y=120.
+Requires at least a Diamond Pickaxe.
+
 ## Onyx
 ![Onyx Ore](https://i.postimg.cc/Dykw3X0w/onyx-ore.png)
 
