@@ -26,6 +26,11 @@ Pain Killer is given to the Player when using an Onyx Needle. It inflicts Weakne
 
 Rotten Heart is an effect that the Player can only get when using the special ability of the Rotten Bone and Grim Rotten Bone Armor. When active, the Player will be given Speed III for 0.5 seconds each tick and Invisibility I for 0.5 seconds each tick. When the Player attacks an entity under this effect, the Player will deal 2x damage and inflict Blindness I for 4 seconds to the entity.
 
+### Vanished
+![Vanished](https://i.postimg.cc/nrnnTN28/vanished.png)
+
+Vanished is an effect that turns the player invisible, even their armor. When it is first applied, it will produce a cloud of smoke that will blind entities around the player.
+
 ### Void's Blessing
 ![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
 
