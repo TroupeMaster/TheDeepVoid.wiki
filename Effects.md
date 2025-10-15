@@ -31,6 +31,8 @@ Rotten Heart is an effect that the Player can only get when using the special ab
 
 Vanished is an effect that turns the player invisible, even their armor. When it is first applied, it will produce a cloud of smoke that will blind entities around the player.
 
+The potion can be brewed by putting a Block Of Misted Bone Pile into an invisibility potion. It can also be extended with redstone or amplified with glowstone.
+
 ### Void's Blessing
 ![Void's Blessing](https://i.postimg.cc/zv3DnbPc/voids-blessing.png)
 
@@ -87,6 +89,8 @@ Root Blind is inflicted upon the Player when a [Rooted](https://github.com/Troup
 ![Rot](https://i.postimg.cc/nVsCjNbc/rot.png)
 
 Rot is a faster wither-like effect. It deals 0.5 + (Amplifier x 0.5) damage each 15 tick. It can kill the Player and deals magic damage. Many entities from the Void can inflict this effect.
+
+The potion can be brewed by putting a Rotten Bone into a poison potion.
 
 ## Misc Effects
 
