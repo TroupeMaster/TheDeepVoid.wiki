@@ -12,7 +12,7 @@ The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure 
 
 He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
 
-The Apostle Of Catastrophe drops Ambrosia, Soul Shards, Enchanted Golden Apples and Bottles O' Enchanting. 50% chance for Knife Glove, 50% chance for Heresy.
+The Apostle Of Catastrophe drops Ambrosia, Sacred Cinnabar, Enchanted Golden Apples and Bottles O' Enchanting. 50% chance for Knife Glove, 50% chance for Heresy.
 
 When defeated, a Soul Forge will be placed where the Apostle was summoned.
 
@@ -70,7 +70,7 @@ The Weaver Of Souls can be found in the Sepulcher, a structure found at 0, 1, 0 
 
 He can be summoned by destroying the chains around him by hitting him. After 9 hits, the Weaver will break out of his chains and start the fight. When the Weaver has already been defeated, he can be resummoned by using a Hexed Doll on the Soul Container in the middle of the structure.
 
-The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottles O' Enchanting, Sacred Cinnabar and Hexed Doll.
+The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottles O' Enchanting, Soul Shards and Hexed Doll.
 
 The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
 
