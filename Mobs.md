@@ -249,7 +249,7 @@ Rotten Cult Members are a slightly stronger version of the regular Rotten Corpse
 They have a rare chance to drop either 1 Cult Hood, 1 Cult Tunic, 1 Cult Leggings or 1 Cult Boots.
 
 ### Stalker
-![An unstoppable force of nature](https://i.postimg.cc/442gRN0w/stalker-New-screenshot.png)
+![An unstoppable force of nature](https://i.postimg.cc/5NFYW9DR/stalker-remodel-idle-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 480 | 5 | 10 | 200 |
