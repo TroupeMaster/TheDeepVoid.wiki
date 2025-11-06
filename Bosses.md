@@ -62,7 +62,7 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 | --- | --- | --- | --- |
 | 500 | 12 | 10 | 250 |
 
-This is the last Weaver of a forgotten cult. He posseses knowledge on the dead and the ancient technique of soul weaving, transforming souls into something else. Although the cult as fallen long ago, the Weaver still lives on, chained up in an ancient grave for an unknown reason.
+This is the last Weaver of a forgotten cult. He possesses knowledge on the dead and the ancient technique of soul weaving: transforming souls into something else. Although the cult as fallen long ago, the Weaver still lives on, chained up in an ancient grave, surrounded by the victims of his craft.
 
 During the boss fight, the Player has to run around the maze that is the Sepulcher. The boss is invulnerable to the Player's attacks. In order to damage him, the Player needs to find a Soul Orb in one of the four corners of the structure and bring it to the receptable at the opposite end. When the Orb is brought back, the Weaver will be stunned for some time, allowing the Player to attack him. When he's no longer stunned, he will smack the Player, which will knock them back, slowing and weakening the Player.
 
