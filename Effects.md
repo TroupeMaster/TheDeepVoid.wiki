@@ -68,7 +68,7 @@ Fixation forces the Player to look at certain entities. These entities are: [Abd
 ### Hallucinate
 ![Hallucinate](https://i.postimg.cc/Dy9j3VFW/hallucinate.png)
 
-Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player at random and [Hallucinations](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hallucination) will spawn. Eyes will appear where the Player is looking in random positions. The Eye Lantern will also give this effect when a Player is near.
+Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player and darkness will creep in.
 
 ### Hexed
 ![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
