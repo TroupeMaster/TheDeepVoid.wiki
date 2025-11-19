@@ -196,7 +196,7 @@ Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biome
 | --- | --- | --- | --- |
 | 300 | 8 | 6 | 100 |
 
-The Nightmare are two conjoined beings that dwell in the caves of the Deep Void. They attack any creature that went mad. Unlike Hallucinations, the Nightmare will attack the Player and deal damage. When present, the Nightmare will summon immaterial copies of itself to trick its victim. Whispers will linger around the Player when the Nightmare is around. When at half health, the Nightmare will teleport being its victim when attacked and dodge the damage it would've otherwise received.
+The Nightmare are two conjoined beings that dwell in the caves of the Deep Void. They attack any creature that went mad. When present, the Nightmare will summon immaterial copies of itself to trick its victim. Whispers will linger around the Player when the Nightmare is around. When at half health, the Nightmare will teleport behind its victim when attacked and dodge the damage it would've otherwise received.
 
 The Nightmare will always drop 5 Void Matter.
 
