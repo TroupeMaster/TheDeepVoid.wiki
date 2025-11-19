@@ -73,7 +73,7 @@ Hallucinate is given to the Player when under y=1. During the duration of the ef
 ### Hexed
 ![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
 
-While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built is dealt to the entity.
+While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built up is dealt to the entity.
 
 ### Madness
 ![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
@@ -97,7 +97,7 @@ The potion can be brewed by putting a Rotten Bone into a poison potion.
 ### Combo
 ![Combo](https://i.postimg.cc/Y2Gp7nsc/combo.png)
 
-Combo is an effect given when the Player attacks with the Void Daggers or the Shadestorm. When an entity that has the effect gets attacked by the weapons that inflict the effect, they will receive more damage, depending on the weapon.
+Combo is an effect given when the Player attacks with weapons like the Void Daggers or the Shadestorm. When an entity that has the effect gets attacked by the weapons that inflict the effect, they will receive more damage, depending on the weapon.
 
 ### Curse Of The Cult
 ![Weaver's Curse](https://i.postimg.cc/76G9MD8C/weaver-curse.png)
@@ -107,7 +107,7 @@ Curse Of The Cult is given to the Player when a [Boss](https://github.com/Troupe
 ### Painful
 ![Painful](https://i.postimg.cc/K8NbfdRT/painful.png)
 
-Painful is inflicted on entities when the Player right clicks on an entity with the All-Seeing Sword. When the Player is attacked, any damage dealt to them will be instead dealt to the entity that has the Painful effect.
+Painful is inflicted on entities when the Player right clicks on an entity with the All-Seeing Sword. When the Player is attacked, any damage dealt to them will instead be dealt to the entity that has the Painful effect.
 
 ### Voidrium Mark
 ![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
