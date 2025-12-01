@@ -172,11 +172,11 @@ Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Fo
 | --- | --- | --- | --- |
 | 20 | 1 | 0 | 25 |
 
-Mimics are creatures that mimic the player by copying their equipment. They act like players and will mimic their every action.
+Mimics are creatures that mimic the player by copying their equipment.
 
 They have a chance to drop 1 Misted Heart and 1-4 Misted Bone
 
-Spawns in:
+Spawns in: [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants)
 
 ### Mother Bone Crawler
 ![A huge grey beetle-like insect with eggs on its back](https://i.postimg.cc/8cfDn2TT/mother-Crawler-screenshot.png)
