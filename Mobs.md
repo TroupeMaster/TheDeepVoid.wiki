@@ -346,6 +346,18 @@ They don't drop anything.
 
 Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
+### Eye Of The Watcher
+![A pile of ichor flesh with teeth and an eye](https://i.postimg.cc/3JGNWztK/eye-Of-The-Watcher-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 0 | 0 | 0 |
+
+The Eye Of The Watcher is the overseer of the hivemind. When killed, it will summon the [Hive's Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#hives-watcher).
+
+They don't drop anything.
+
+Spawns in: Watcher Chamber.
+
 ### Flesh Cube
 ![A cube of flesh](https://i.postimg.cc/0NKNVB29/flesh-Cube-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -388,7 +400,7 @@ Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wik
 | --- | --- | --- | --- |
 | 40 | 0 | 0 | 0 |
 
-The Hive's Brain is the center of the Hivemind. When killed, it will summon the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
+The Hive's Brain is the center of the hivemind. When killed, it will summon the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
 
 They don't drop anything.
 
