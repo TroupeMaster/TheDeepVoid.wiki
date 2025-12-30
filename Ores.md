@@ -13,7 +13,7 @@ Requires at least an Iron Pickaxe.
 ## Dark Steel Deposit
 ![Dark Steel Deposit](https://i.postimg.cc/zDTXXgzJ/dark-steel-deposit-ore.png)
 
-Dark Steel Deposit is a fairly common that can only found in the Gaol Of Heretics. It generate in rocks found on the surface of the biome.
+Dark Steel Deposit is a fairly common that can only found in the [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics). It generate in rocks found on the surface of the biome.
 Requires at least the Ichor Carver.
 
 ## Fossilized Flesh
