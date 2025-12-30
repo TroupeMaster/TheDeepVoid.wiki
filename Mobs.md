@@ -174,7 +174,7 @@ Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Fo
 
 Mimics are creatures that mimic the player by copying their equipment.
 
-They have a chance to drop 1 Misted Heart and 1-4 Misted Bone
+They have a chance to drop 1-4 Misted Bone.
 
 Spawns in: [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants)
 
@@ -538,3 +538,15 @@ Wanderers are creatures with very long necks and skeletons composing their body 
 They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 1-4 Rotten Grass.
 
 Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard). 
+
+## Mini-bosses
+
+### Elder Mimic
+![A black figure with one giant eye](https://i.postimg.cc/GmTqDdHz/elder-Mimic-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 140 | 2 | 0 | 45 |
+
+Elder Mimics are more refined mimics. Unlike its inferior form, this one can use ranged attacks, teleport and create clones to disorient its victim.
+
+They drop 1 Misted Heart.
