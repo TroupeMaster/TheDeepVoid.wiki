@@ -49,6 +49,18 @@ They don't drop anything.
 
 Only spawns from breaking Bone Crawler Eggs.
 
+### Bog Walker
+![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 5 | 4 | 10 |
+
+Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
+
 ### Bone Crawler
 ![A grey beetle-like insect ](https://i.postimg.cc/T3kVPT2Q/crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
