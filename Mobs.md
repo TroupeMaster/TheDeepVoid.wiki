@@ -551,4 +551,4 @@ Elder Mimics are more refined [mimics](https://github.com/TroupeMaster/TheDeepVo
 
 They drop 1 Misted Heart.
 
-Can be summoned by using a Mimic Doll on a Soul Container like the Hexed Doll.
+Can be summoned by using a Mimic Doll on a Soul Container.
