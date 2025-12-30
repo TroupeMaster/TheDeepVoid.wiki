@@ -130,6 +130,18 @@ They don't drop anything.
 
 Spawns in: [Gathering Grounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gathering-grounds).
 
+### Gaoler
+![An heretic with a rusty cage](https://i.postimg.cc/LhKwY52b/gaoler-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 35 | 8 | 4 | 5 |
+
+Gaolers are heretics forced to work in the Gaol. They imprison other heretics and ship them to the various detention facilities. When attacking, they will put the player in a cage if they are close enough. To escape, the player must break the cage.
+
+They don't drop anything.
+
+Spawns in: [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics).
+
 ### Goo Spitter
 ![A grey beetle-like insect with a green abdomen](https://i.postimg.cc/L5pvrfph/spitter-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -232,7 +244,7 @@ Spawns in: [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki
 | --- | --- | --- | --- |
 | 50 | 15 | 0 | 10 |
 
-Penitent are heretics doomed to the Gaol. They were forced to carry the weight of their sins on their back. When attacking, they will use their cross, dealing high knockback. If blocked with a shield, the penitent will be stunned, allowing the player to kill them.
+Penitents are heretics doomed to the Gaol. They were forced to carry the weight of their sins on their back and now seek forgiveness that will never be given. When attacking, they will use their cross, dealing high knockback. If blocked with a shield, the penitent will be stunned, allowing the player to kill them.
 
 They don't drop anything.
 
