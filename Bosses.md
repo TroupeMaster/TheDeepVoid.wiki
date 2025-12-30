@@ -26,7 +26,7 @@ The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
 
 An amalgam of flesh that gained sentience. It oversees the Deathgrounds with its countless eyes, each connected with tentacles that run through the entirety of the biome. When it sees a threat, it alerts the hivemind.
 
-The Hive's Watcher simply moves in straight lines across the arena. It can move horizontally and diagonally. Every time after moving, the Hive's Watcher will shoot ichor in random directions that inflict Ambrosia Withdrawal. When stopping, geyser of ichor can occasionally appear, inflicting ichor burn to players in close proximity to them.
+The Hive's Watcher simply moves in straight lines across the arena. It can move horizontally and diagonally. Every time after moving, the Hive's Watcher will shoot ichor in random directions that inflicts [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal). When stopping, geyser of ichor can occasionally appear, inflicting [Ichor Burn](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ichor-burn) to players in close proximity to them.
 
 The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
