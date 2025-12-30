@@ -226,6 +226,18 @@ They have a guaranteed chance to drop 1 Monolithic Stone and 1 Seer. They have a
 
 Spawns in: [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths).
 
+### Penitent
+![An heretic bearing a cross](https://i.postimg.cc/fTq0NdTw/penitent-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 50 | 15 | 0 | 10 |
+
+Penitent are heretics doomed to the Gaol. They were forced to carry the weight of their sins on their back. When attacking, they will use their cross, dealing high knockback. If blocked with a shield, the penitent will be stunned, allowing the player to kill them.
+
+They don't drop anything.
+
+Spawns in: [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics).
+
 ### Rotten Corpse
 ![A skeleton overtaken by Rot](https://i.postimg.cc/XNQ7mqs2/rotten-Corpse-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
