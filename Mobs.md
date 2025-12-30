@@ -547,6 +547,8 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 | --- | --- | --- | --- |
 | 140 | 2 | 0 | 45 |
 
-Elder Mimics are more refined mimics. Unlike its inferior form, this one can use ranged attacks, teleport and create clones to disorient its victim.
+Elder Mimics are more refined [mimics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mimic). Unlike its inferior form, this one can use ranged attacks, teleport and create clones to disorient its victim.
 
 They drop 1 Misted Heart.
+
+Can be summoned by using a Mimic Doll on a Soul Container like the Hexed Doll.
