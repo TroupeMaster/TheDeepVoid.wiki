@@ -56,6 +56,15 @@ Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepV
 
 Mobs that spawn here are: [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater) and [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker).
 
+## Gaol Of Heretics
+![Barren plains of mossy bones with giant crosses built out of cut rotten bone with cages hanging from them](https://i.postimg.cc/GmL5TZvN/2025-12-30-09-40-39.png)
+
+The Gaol Of Heretics was once a prison for heretics run by heretics in which the cult would send countless prisoners, shipped to detention facility in rusty cages, never to be seen again. Today, merely ruins are left and the heretics, infected by the black moss, are now left to rot in the bone dunes. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Dark Steel Deposit](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#dark-steel-deposit) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
+
+Mobs that spawn here are:
+
 ## Gathering Grounds
 ![A thick black forest with ruins of an ancient civilization](https://i.postimg.cc/C1QRbT8W/2025-09-02-07-48-58.png)
 
