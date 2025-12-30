@@ -11,7 +11,7 @@ Light in the Deep Void isn't permanent. Anything that has a light level higher t
 
 ## Exceptions
 
-Some light sources do not get destroyed in the Void. These include the Ferryman's Lantern, Beacon, Eye Vines, Voidlights, Dead Ferryman, Big Eyes and Voidrium Glass. If the config is set to true, Soul Lights will also never break. Safe lights do not scare off the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker), unlike regular lights.
+Some light sources do not get destroyed in the Void. These include the Ferryman's Lantern, Beacon, Enchanting Table, Voidlight and its variants, Void Effigy, Peeping Stem, light block, Ichor Flesh blocks, Ichor Lantern, Blood Lantern, Eye Vines, Voidlights, Dead Ferryman, Big Eyes and Voidrium Glass. If the config is set to true, Soul Lights will also never break. Safe lights do not scare off the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker), unlike regular lights.
 
 ![Ferryman's Lantern](https://i.postimg.cc/MZhkFFHX/ferryman-lantern.png)
 ***
