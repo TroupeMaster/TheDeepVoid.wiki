@@ -30,11 +30,11 @@ The Hive's Watcher simply moves in straight lines across the arena. It can move 
 
 The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
-It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Watcher Chamber.
+It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) that spawns inside of the Watcher Chamber.
 
 The Hive's Watcher drops 4 Greater Bottle O' Enchanting, 4 Ancient Flesh, 1 Hard Flesh Smithing Template, 6 Bottle Of Ichor, 8 Ambrosial Flesh Chunk and 2 Golden Apple. With 4% chance: Rusty Claws.
 
-When defeated, an [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) will spawn where the Hive's Watcher was killed.
+When defeated, an [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) will spawn where the Hive's Watcher was killed.
 
 The music that plays during the fight is **Monster's Lair** by **Darren Curtis Music**
 
