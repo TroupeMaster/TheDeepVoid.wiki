@@ -10,6 +10,12 @@ Requires at least a Diamond Pickaxe.
 Cinnabar is a common ore that can only be found in the [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths). It generates in average 20 times per chunk in 14 ore groups between y=-60 to y=300.
 Requires at least an Iron Pickaxe.
 
+## Dark Steel Deposit
+![Dark Steel Deposit](https://i.postimg.cc/zDTXXgzJ/dark-steel-deposit-ore.png)
+
+Dark Steel Deposit is a fairly common that can only found in the Gaol Of Heretics. It generate in rocks found on the surface of the biome.
+Requires at least the Ichor Carver.
+
 ## Fossilized Flesh
 ![Fossilized Flesh](https://i.postimg.cc/BvK1CGwh/ancient-flesh-ore.png)
 
