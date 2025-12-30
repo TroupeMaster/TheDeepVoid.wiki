@@ -40,10 +40,26 @@ Void's Blessing is an effect given to the Player that prevents the [Stalker](htt
 
 ## Harmful Effects
 
+### Ambrosia Withdrawal
+![Ambrosia Withdrawal](https://i.postimg.cc/jq77b2n6/ambrosia-withdrawal.png)
+
+While active, after 50 seconds, the effect amplifies by one level. At level 1 or higher, movement speed is reduced. At level 2 or higher, attack damage is reduced by 2.5. At level 3 or higher, attack speed is reduced by 1. At level 4 or higher, max health is reduced by 8.
+The effects of this potion can be negated by drinking a Bottle Of Ichor or by eating Ambrosial Cure.
+
 ### Blood Boil
 ![Blood Boil](https://i.postimg.cc/Sxp1h1SZ/blood-boil.png)
 
 While active, Blood Boil will deal 1 damage each tick. When the effect ends, all entities in a 4 block radius will be set on fire.
+
+### Blossoming
+![Blossoming](https://i.postimg.cc/8PfwxTNb/blossom.png)
+
+While active, after 4 seconds - Level Of Effect * 1.25, 4 damage + Level Of Effect will be dealt to the entity. Upon succumbing from the effect, the affected entity will leave a Corpse Blossom behind, a flower that inflicts the effect to nearby entities.
+
+### Broken Armor
+![Broken Armor](https://i.postimg.cc/SxNLkqpP/broken-armor.png)
+
+When applied, armor and armor toughness is reduced by 65%. All [bosses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) apply this effect when attacking.
 
 ### Call Of The Void
 ![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
@@ -70,15 +86,30 @@ Fixation forces the Player to look at certain entities. These entities are: [Abd
 
 Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player and darkness will creep in.
 
+### Heavy
+![Heavy](https://i.postimg.cc/VvK6FxHj/heavy.png)
+
+While active, an entity affected by this effect will be pulled down to the ground constantly.
+
 ### Hexed
 ![Hexed](https://i.postimg.cc/y6wRSc8y/hexed.png)
 
 While Hexed is active, the entity with the effect will build damage over time. The higher the level, the higher the damage built up. When the effect ends, all of the damage that was built up is dealt to the entity.
 
+### Ichor Burn
+![Ichor Burn](https://i.postimg.cc/4NzZsk19/ichor-burn.png)
+
+While active, each 0.5 second, damage equal to the level of the effect will be dealt to the affected entity.
+
 ### Madness
 ![Madness](https://i.postimg.cc/rpQ1NF1r/madness.png)
 
 Madness is given to the Player when a [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) is nearby or a Madness Lantern is nearby (Eye Lantern near a Seer). During the duration of the effect, ghosts of the [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) will spawn around the Player, which inflict Slowness and Weakness when touched.
+
+### Plague
+![Plague](https://i.postimg.cc/jjTbL8Zm/plague.png)
+
+While active, each 1.5 seconds, damage equal to the level of the effect + 1 will be dealt to the affected entity.
 
 ### Root Blind
 ![Root Blind](https://i.postimg.cc/ZKtwRnVb/root-blind.png)
