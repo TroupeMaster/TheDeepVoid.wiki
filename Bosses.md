@@ -12,17 +12,37 @@ The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure 
 
 He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
 
-The Apostle Of Catastrophe drops Ambrosia, Sacred Cinnabar, Enchanted Golden Apples and Bottles O' Enchanting. 50% chance for Knife Glove, 50% chance for Heresy.
+The Apostle Of Catastrophe drops 8 Greater Bottle O' Enchanting, 1 Ambrosia, 8 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Knife Bandolier, with 50% chance: Ancient Gun Part, with 4% chance: Rusty Claws.
 
 When defeated, a Soul Forge will be placed where the Apostle was summoned.
 
 The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
 
+## Hive's Watcher
+![The Hive's Watcher](https://i.postimg.cc/yNdZbvy2/hive-Watcher-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 500 | 8 | 5 | 350 |
+
+An amalgam of flesh that gained sentience. It oversees the Deathgrounds with its countless eyes, each connected with tentacles that run through the entirety of the biome. When it sees a threat, it alerts the hivemind.
+
+The Hive's Watcher simply moves in straight lines across the arena. It can move horizontally and diagonally. Every time after moving, the Hive's Watcher will shoot ichor in random directions that inflict Ambrosia Withdrawal. When stopping, geyser of ichor can occasionally appear, inflicting ichor burn to players in close proximity to them.
+
+The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Watcher Chamber.
+
+The Hive's Watcher drops 4 Greater Bottle O' Enchanting, 4 Ancient Flesh, 1 Hard Flesh Smithing Template, 6 Bottle Of Ichor, 8 Ambrosial Flesh Chunk and 2 Golden Apple. With 4% chance: Rusty Claws.
+
+When defeated, an [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) will spawn where the Hive's Watcher was killed.
+
+The music that plays during the fight is **Monster's Lair** by **Darren Curtis Music**
+
 ## Misanthropic Hivemind
 ![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 400 | 8 | 0 | 250 |
+| 420 | 10 | 10 | 250 |
 
 A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
@@ -30,9 +50,9 @@ The Misanthropic Hivemind is a simple boss with very basic attacks. It can summo
 
 The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
-It can be summoned by killing the [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Chamber.
+It can be summoned by killing the [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Hivemind Chamber.
 
-The Misanthropic Hivemind drops 12 Bottle O' Enchanting, 2 Ancient Flesh, 12 Rotten Bone, 3 Fleshy Bone, 1 Ambrosia and 2 Enchanted Golden Apple.
+The Misanthropic Hivemind drops 4 Greater Bottle O' Enchanting, 2 Ancient Flesh, 1 Hard Flesh Smithing Template, 12 Rotten Bone, 6 Fleshy Bone and 2 Golden Apple. With 4% chance: Rusty Claws.
 
 When defeated, a [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) will spawn where the Hivemind was killed.
 
@@ -52,7 +72,7 @@ The Primordial Bone Crawler can be found in the Primordial Nest, a structure tha
 
 She can summoned by attacking the Sleeping Primordial Bone Crawler that spawns in the middle room of the room or by cracking the Giant Bone Crawler Egg that spawns where the boss dies.
 
-The Primordial Bone Crawler drops Bone Crawler Chitins, Bone Crawler Molt Pieces, Rotten Bones, Enchanted Golden Apples and Bottles O' Enchanting.
+The Primordial Bone Crawler drops 6 Greater Bottle O' Enchanting, 8 Bone Crawler Molt Piece, 1 Bone Crawler Egg, 12 Rotten Bone, 2 Golden Apple. With 4% chance: Rusty Claws.
 
 The music that plays during the fight is **The Haunt - Phase Spiders Battle** by **Maskmakesmusic**
 
@@ -70,7 +90,7 @@ The Weaver Of Souls can be found in the Sepulcher, a structure found at 0, 1, 0 
 
 He can be summoned by destroying the chains around him by hitting him. After 9 hits, the Weaver will break out of his chains and start the fight. When the Weaver has already been defeated, he can be resummoned by using a Hexed Doll on the Soul Container in the middle of the structure.
 
-The Weaver Of Souls drops Refined Bismuth, Refined Cinnabar, Rough Voidrium, Bottles O' Enchanting, Soul Shards and Hexed Doll.
+The Weaver Of Souls drops 10 Greater Bottle O' Enchanting, 24 Refined Cinnabar, 12 Refined Bismuth, 4 Soul Shard, 1 Soul Smithing Template, 2 Golden Apple. With 4% chance: Rusty Claws.
 
 The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
 
