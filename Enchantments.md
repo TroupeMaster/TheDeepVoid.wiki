@@ -1,6 +1,6 @@
 ## Bone Walker
 
-Bone Walker is a Boots enchantment that makes entities go faster on bone related blocks. It gives speed equal to the enchantment level +1 when on these blocks.
+Bone Walker is a Boots enchantment that makes entities go faster on bone related blocks at the exchange of a bit of durability. It functions the same as Soul Speed and is incompatible with this enchantment. The formula for the amount the player's total speed is multiplied by is as follows: (Bone Walker Level * 0.105) + 1.3.
 
 ## Curse Of Sorrow
 
@@ -8,7 +8,7 @@ Curse Of Sorrow is an armor enchantment that gives the Player [Dead Inside](http
 
 ## Necrosed
 
-Necrosed is a Chestplate enchantment. Its max level is 4. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. Level I applies Wither II for the same duration. Level II applies Wither I for the same duration. Level III applies Wither I for the duration of [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) divided by 1.5. Level IV applies Wither I for the duration of [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) divided by 2.5.
+Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. level I gives Wither I for the remaining ticks of Rot * 1.25. level II gives Wither I for the same amount of time. Level III gives Wither I for the remaining ticks of Rot divided by 1.4.
 
 ## Scourge Of Flesh
 
