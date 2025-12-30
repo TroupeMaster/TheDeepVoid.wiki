@@ -63,7 +63,7 @@ The Gaol Of Heretics was once a prison for heretics run by heretics in which the
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Dark Steel Deposit](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#dark-steel-deposit) and [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium).
 
-Mobs that spawn here are:
+Mobs that spawn here are: [Gaolers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#gaoler), [Penitents](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#penitent), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner) and [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler).
 
 ## Gathering Grounds
 ![A thick black forest with ruins of an ancient civilization](https://i.postimg.cc/C1QRbT8W/2025-09-02-07-48-58.png)
