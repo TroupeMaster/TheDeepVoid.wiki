@@ -71,7 +71,7 @@ Bone Crawlers are grey beetle-like insects that hide within the bone in the Void
 
 They have a chance to drop either 2-4 Bone Marrow or 2-4 Bone.
 
-Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
+Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics).
 
 ### Centigaze
 ![A bluish purple centipede with eyes on its back](https://i.postimg.cc/tJ5d7fF3/eye-Centipede-New-screenshot.png)
@@ -561,7 +561,7 @@ Mourners are mysterious peaceful beings stuck in these wastelands that mourn the
 
 They have a chance to drop either 1-2 Necrosed Skin, 1-2 Rotten Bone, 1 Skeleton Skull or 1-4 Bone.
 
-Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
+Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics).
 
 ### Wanderer
 ![A bipedal creature with a very long neck](https://i.postimg.cc/sgRKgbWD/wanderer-screenshot.png)
