@@ -131,7 +131,7 @@ They don't drop anything.
 Spawns in: [Gathering Grounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gathering-grounds).
 
 ### Gaoler
-![An heretic with a rusty cage](https://i.postimg.cc/LhKwY52b/gaoler-screenshot.png)
+![A heretic with a rusty cage](https://i.postimg.cc/LhKwY52b/gaoler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 35 | 8 | 4 | 5 |
@@ -239,7 +239,7 @@ They have a guaranteed chance to drop 1 Monolithic Stone and 1 Seer. They have a
 Spawns in: [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths).
 
 ### Penitent
-![An heretic bearing a cross](https://i.postimg.cc/fTq0NdTw/penitent-screenshot.png)
+![A heretic bearing a cross](https://i.postimg.cc/fTq0NdTw/penitent-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 50 | 15 | 0 | 10 |
