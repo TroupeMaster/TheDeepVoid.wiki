@@ -162,7 +162,7 @@ Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biome
 
 Gravekeepers are tall being with hooks for hands. They have a permanent smile with sharp teeth as their head and move in a jerky manner. When spotting a victim, they will jump at them from afar to surprise them and catch up. They are very fast and deadly predators. They will inflict Rot I for 5 seconds when attacking. Gravekeepers will eat any corpse around them, turning their Bones into Rotten Bones.
 
-They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 1 Skull and, very rarely, 1 Rotten Sickle.
+They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 1 Skull and 1 Rotten Sickle (1%).
 
 Spawns in: [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
 
@@ -366,7 +366,7 @@ Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wik
 
 The Everhunger is a being that overlooks the Deathgrounds. When not alert, it stays completely still and doesn't care about nearby Players. If the Player gets too close however, the Everhunger will become awake, except if the Player is crouching. When the Player is detected by a Beholder, the Everhunger will become awake and start chasing down the Player, never losing aggro.
 
-The Everhunger will always drop 2 to 4 Ancient Flesh and very rarely 1 Flesh Glove.
+The Everhunger will always drop 2 to 4 Ancient Flesh and 1 Flesh Glove (1%).
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
