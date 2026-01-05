@@ -595,7 +595,7 @@ Can be summoned by using a Mimic Doll on a Soul Container.
 | --- | --- | --- | --- |
 | 500 | 24 | 15 | 50 |
 
-Flesh Worms roam the deathgrounds, making their presence known with spine chilling screeches. They are effectively the apex predator of the flesh lands.
+Flesh Worms roam the deathgrounds, making their presence known with spine chilling screeches. They are effectively the apex predators of the flesh lands.
 
 They drop 1-2 Worm Tooth.
 
