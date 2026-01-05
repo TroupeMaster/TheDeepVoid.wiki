@@ -588,3 +588,15 @@ Elder Mimics are more refined [mimics](https://github.com/TroupeMaster/TheDeepVo
 They drop 1 Misted Heart.
 
 Can be summoned by using a Mimic Doll on a Soul Container.
+
+### Flesh Worm
+![A giant worm made of flesh](https://i.postimg.cc/fL19RKTJ/flesh-Worm-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 500 | 24 | 15 | 50 |
+
+Flesh Worms roam the deathgrounds, making their presence known with spine chilling screeches. They are effectively the apex predator of the flesh lands.
+
+They drop 1-2 Worm Tooth.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
