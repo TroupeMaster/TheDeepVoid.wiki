@@ -599,4 +599,4 @@ Flesh Worms roam the deathgrounds, making their presence known with spine chilli
 
 They drop 1-2 Worm Tooth.
 
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+Can be summoned by placing down a Thumper in [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
