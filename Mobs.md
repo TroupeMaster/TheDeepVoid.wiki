@@ -123,6 +123,9 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 
 ### Forsaken
 ![A snake-like humanoid creature with two heads](https://i.postimg.cc/Z52Q58m6/forsaken-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 65 | 3 | 5 | 10 |
 
 The Forsakens are the abandoned members of an ancient cult. They weren't able to ascend and thus now dwell within what was once the gathering grounds of the cult, overlooking the whole forest and the treasures hidden inside the ruins. When idle, they hide in the ground, their heads and hands sticking out of the ground. When a Player gets near, they will come out of the ground and attack them. If the Player has the Void's Blessing effect, they won't attack. When hurt, the Forsaken has a chance to block the attack, leaping far from the attacker or going behind them and spitting on them, which inflicts Weakness, Slowness and Poison. Every hit ignores armor and will directly remove half a heart.
 
