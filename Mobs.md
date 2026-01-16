@@ -309,7 +309,7 @@ Void Flies are giant flies native to the void. They multiply rapidly where Bone 
 
 they drop 1 Void Fly.
 
-Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
+Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing.
 
 ### Void Tentacle
 ![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
