@@ -120,6 +120,11 @@ While active, each 0.5 second, damage equal to the level of the effect will be d
 
 Madness is given to the Player when a [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) is nearby or a Madness Lantern is nearby (Eye Lantern near a Seer). During the duration of the effect, ghosts of the [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare) will spawn around the Player, which inflict Slowness and Weakness when touched.
 
+### Parasitized
+![Parasitized](https://i.postimg.cc/6pC34ZXB/parasitized.png)
+
+This effect is given by right clicking on an entity with a Flesh Parasite or by getting attacked by [Void Flies](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-fly). If the source is a [Void Fly](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-fly), at the end of the duration of the effect, [Maggots](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#maggot) will burst out of the entity, dealing damage.
+
 ### Plague
 ![Plague](https://i.postimg.cc/jjTbL8Zm/plague.png)
 
