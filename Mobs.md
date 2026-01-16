@@ -3,8 +3,6 @@ In these forgotten lands, the dunes of bones may seem inhospitable and desolate,
 
 [Hostile Mobs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hostile-mobs)
 
-[Hallucinations](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hallucinations)
-
 [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin)
 
 [Neutral Mobs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#neutral-mobs)
