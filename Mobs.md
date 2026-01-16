@@ -460,7 +460,7 @@ Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepV
 | --- | --- | --- | --- |
 | 60 | 6 | 0 | 10 |
 
-Flesh Lampreys are predators that dwell within the flesh of the Deathgrounds. They can move through flesh like water.
+Flesh Lampreys are predators that dwell within the flesh of the Deathgrounds. They can move through flesh and blood like water.
 
 They drop 1 Lamprey.
 
