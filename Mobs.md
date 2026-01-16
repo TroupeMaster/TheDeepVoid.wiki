@@ -181,6 +181,15 @@ They have a chance to drop either 1-3 Lurker Head or 1-3 Rotten Bone.
 
 Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
 
+### Maggot
+![A void fly maggot](https://i.postimg.cc/rmk5tTb3/maggot-screenshot.png)
+
+Maggots are parasites that feed off living or dead organisms. They grow inside eggs or bodies.
+
+they drop 1 Void Fly Maggot. When growing into Void Flies (by feeding them rotten flesh/flesh blocks/spider eyes), they will drop Fly Wing Pieces.
+
+Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing.
+
 ### Masked Hunter
 ![A tall humanoid with antlers and a bone mask](https://i.postimg.cc/qMSp4Rcc/masked-hunter-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
