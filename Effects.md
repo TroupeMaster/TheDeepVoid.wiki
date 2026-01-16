@@ -6,6 +6,20 @@
 
 ## Beneficial Effects
 
+### Crate Magnet
+![Crate Magnet](https://i.postimg.cc/hjqHYJz4/crate-magnet.png)
+
+Crate Magnet increases the chance of fishing up crate.
+
+The potion can be brewed by putting any crate into a fishy potion.
+
+### Creature Repellent
+![Creature Repellent](https://i.postimg.cc/9z3TPjgk/creature-repellent.png)
+
+Creature Repellent prevents fishing up creature.
+
+The potion can be brewed by putting a lamprey (cooked or raw) into a fishy potion.
+
 ### Golden Blood
 ![Golden Blood](https://i.postimg.cc/VvHqRtsr/golden-blood.png)
 
@@ -29,7 +43,7 @@ Rotten Heart is an effect that the Player can only get when using the special ab
 ### Vanished
 ![Vanished](https://i.postimg.cc/nrnnTN28/vanished.png)
 
-Vanished is an effect that turns the player invisible, even their armor. When it is first applied, it will produce a cloud of smoke that will blind entities around the player.
+Vanished is an effect that turns the player invisible, even their armor. When it is first applied, it will produce a cloud of smoke that will blind entities around the player. If the player hits an entity while under the effect, the effect will cease.
 
 The potion can be brewed by putting a Block Of Misted Bone Pile into an invisibility potion. It can also be extended with redstone or amplified with glowstone.
 
@@ -114,7 +128,7 @@ While active, each 1.5 seconds, damage equal to the level of the effect + 1 will
 ### Root Blind
 ![Root Blind](https://i.postimg.cc/ZKtwRnVb/root-blind.png)
 
-Root Blind is inflicted upon the Player when a [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted) targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect.
+Root Blind is inflicted upon the Player when a [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted) targets them or when near a Rooter. When active, the entity won't be able to move and will be given Blindness. Roots will cover the whole screen during the duration of the effect. The player can hold the left mouse button for 3 seconds to break the roots and remove the effect.
 
 ### Rot
 ![Rot](https://i.postimg.cc/nVsCjNbc/rot.png)
@@ -144,3 +158,9 @@ Painful is inflicted on entities when the Player right clicks on an entity with 
 ![Voidrium Mark](https://i.postimg.cc/nLzykM88/voidrium-mark.png)
 
 The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
+
+## Ingredients
+
+### Fishy Potion
+
+Fishy Potions can be brewed by putting a Voidfish into a Water Bottle
