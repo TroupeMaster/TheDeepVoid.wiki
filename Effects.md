@@ -9,7 +9,7 @@
 ### Crate Magnet
 ![Crate Magnet](https://i.postimg.cc/hjqHYJz4/crate-magnet.png)
 
-Crate Magnet increases the chance of fishing up crate.
+Crate Magnet increases the chance of fishing up crates.
 
 The potion can be brewed by putting any crate into a fishy potion.
 
