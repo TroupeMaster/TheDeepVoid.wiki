@@ -121,6 +121,18 @@ They have a chance to drop either 6-24 Rotten Bone, 4-14 Necrosed Skin, 2-10 Bla
 
 Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy).
 
+### Formed Void
+![A void mass with white eyes, long arms and hands](https://i.postimg.cc/P5JgBsSR/formed-void-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 45 | 6 | 1 | 10 |
+
+On occasion, void can form into shapes. Sometimes, it can even mimic living beings. It has no thoughts, only acting by instincts and lashes out at anything it sees. It does not feel hunger or pain, it simply exists.
+
+They drop 1-2 Solid Void.
+
+Spawns in: by fishing.
+
 ### Forsaken
 ![A snake-like humanoid creature with two heads](https://i.postimg.cc/Z52Q58m6/forsaken-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
