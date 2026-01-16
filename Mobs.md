@@ -478,6 +478,18 @@ They drop 1-2 Rotten Bone, 1-4 Flesh Block and 1-2 Pus Ball.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
+### Hive Fangs
+![Giant fangs of bone and flesh](https://i.postimg.cc/k5bgPtTw/hive-Fangs-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 1 | 10 | 0 | 0 |
+
+Hive Fangs act like Evoker Fangs. They deal damage to entities close by.
+
+They don't drop anything.
+
+Spawns in: summoned by the [Hive's Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#hives-watcher)
+
 ### Hive's Brain
 ![A brain](https://i.postimg.cc/fy2F1vV4/hive-brain-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
