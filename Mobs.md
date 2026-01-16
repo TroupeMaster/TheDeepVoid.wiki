@@ -299,6 +299,18 @@ The Stalker will always drop the Stalker's Claw on death.
 
 It spawns if the Player stays in the dark for too long above y=0.
 
+### Void Fly
+![A giant black fly](https://i.postimg.cc/dQ7JTCRJ/void-Fly-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 6 | 5 | 10 |
+
+Void Flies are giant flies native to the void. They multiply rapidly where Bone Crawlers can be found. They are parasitic and will infect eggs or living organisms to grow their own offspring. They can sometimes dodge out of the way of attacks.
+
+they drop 1 Void Fly.
+
+Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
+
 ### Void Tentacle
 ![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
