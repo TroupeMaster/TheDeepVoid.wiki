@@ -454,6 +454,18 @@ They don't drop anything.
 
 Summoned by the [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind).
 
+### Flesh Lamprey
+![A lamprey made of flesh](https://i.postimg.cc/FR6dVQnF/flesh-Lamprey-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 60 | 6 | 0 | 10 |
+
+Flesh Lamprey are predators that dwell within the flesh of the Deathgrounds. They can move through flesh like water.
+
+They drop 1 Lamprey.
+
+Spawns in: by fishing.
+
 ### Gore Expectorator
 ![A tall skinny flesh mass with a giant rig cage going from top to bottom](https://i.postimg.cc/XNGw58gT/gore-spitter-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
