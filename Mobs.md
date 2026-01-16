@@ -188,7 +188,7 @@ Maggots are parasites that feed off living or dead organisms. They grow inside e
 
 they drop 1 Void Fly Maggot. When growing into Void Flies (by feeding them rotten flesh/flesh blocks/spider eyes), they will drop Fly Wing Pieces.
 
-Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing.
+Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing. They can also spawn from the [Parasitized](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#parasitized) effect.
 
 ### Masked Hunter
 ![A tall humanoid with antlers and a bone mask](https://i.postimg.cc/qMSp4Rcc/masked-hunter-screenshot.png)
@@ -314,7 +314,7 @@ It spawns if the Player stays in the dark for too long above y=0.
 | --- | --- | --- | --- |
 | 40 | 6 | 5 | 10 |
 
-Void Flies are giant flies native to the void. They multiply rapidly where Bone Crawlers can be found. They are parasitic and will infect eggs or living organisms to grow their own offspring. They can sometimes dodge out of the way of attacks.
+Void Flies are giant flies native to the void. They multiply rapidly where Bone Crawlers can be found. They are parasitic and will infect eggs or living organisms to grow their own offspring. They can sometimes dodge out of the way of attacks. They apply [Parasitized](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#parasitized) on hit.
 
 they drop 1 Void Fly.
 
