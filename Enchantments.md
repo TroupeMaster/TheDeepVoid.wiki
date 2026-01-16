@@ -6,6 +6,10 @@ Bone Walker is a Boots enchantment that makes entities go faster on bone related
 
 Curse Of Sorrow is an armor enchantment that gives the Player [Dead Inside](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#dead-inside) when a cursed piece of armor is worn.
 
+## Curse Of Gods' Blood
+
+Curse Of Sorrow is an armor enchantment that gives the Player [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal) when a cursed piece of armor is worn.
+
 ## Necrosed
 
 Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. level I gives Wither I for the remaining ticks of Rot * 1.25. level II gives Wither I for the same amount of time. Level III gives Wither I for the remaining ticks of Rot divided by 1.4.
