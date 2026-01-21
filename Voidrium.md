@@ -13,7 +13,7 @@ Voidrium ore is distinct from other ores. It is composed of Ancient Deepslate an
 
 The Shatterbone Pickaxe can crack bedrock, allowing it to be mined, and can extract Rough Voidrium from the Ore. It has an efficiency of 30, enchantability of 10 and a durability of 2 761. The pickaxe is immune to fire and lava. To craft it, you need: Ancient Onyx (From the [Glutton Block](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Glutton-Block) by feeding it Desolate Soil), 2 Bone Crawler Molt Pieces (From the [Primordial Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#primordial-bone-crawler)), 1 Grim Gem (crafted from Grim Shards and Cinnabar, which can be gotten by mining Grim Soil with a diamond shovel or from the [Glutton Block](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Glutton-Block) by feeding it Desolate Soil), 2 Void Matter (Dropped by the [Nightmare](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#nightmare)) and 1 Dark Steel Scrap from a [Dark Steel Deposit](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#dark-steel-deposit).
 
-![Shatterbone Pickaxe Recipe](https://i.postimg.cc/0Qnz5Tbd/shatterbone-pickaxe.png)
+![Shatterbone Pickaxe Recipe](https://i.postimg.cc/TYpG7jmN/Screenshot-2026-01-20-191939.png)
 
 ## Rough Voidrium
 ![Rough Voidrium](https://i.postimg.cc/jq8DprVR/rough-voidrium.png)
