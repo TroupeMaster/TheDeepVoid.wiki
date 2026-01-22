@@ -104,3 +104,25 @@ The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
 The Hexed Doll can be crafted.
 
 ![Hexed Doll Recipe](https://i.postimg.cc/8zNKvjps/hexed-doll-recipe.png)
+
+# Structures
+
+## Hivemind Chamber
+![Hivemind Chamber](https://i.postimg.cc/K8tJDH0Y/2026-01-22-16-27-34.png)
+
+Generates in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+## Overlooking Citadel
+![Overlooking Citadel](https://i.postimg.cc/LXQTsK8v/2026-01-22-16-25-54.png)
+
+Generates in: [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Morning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth), [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow).
+
+## Primordial Nest
+![Primordial Nest](https://i.postimg.cc/Y2VRKHVj/2026-01-22-16-31-23.png)
+
+Generates in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
+
+## Watcher Chamber
+![Watcher Chamber](https://i.postimg.cc/8zdm6rCz/2026-01-22-16-29-11.png)
+
+Generates in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
