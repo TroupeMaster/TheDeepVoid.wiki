@@ -571,7 +571,8 @@ Spawns in: by fishing.
 | 999 | 15 | 99 | 0 |
 
 Deep underground, within the darkness, void thrives. The presence of any lifeform is enough to aggravate the black liquid, which takes on many forms in order to bring back silence within the caves. The Voidborn is one of those forms. It attacks any player that dares explore the cave of the Deep Void.
-When in darkness, its regeneration is too fast to deal even a scratch. When exposed to light, it is vulnerable to attacks. If exposed for too long, the Voidborn will retreat.
+When in darkness, its regeneration is too fast to deal even a scratch. When exposed to light, it is vulnerable to attacks. If exposed for too long, the Voidborn will retreat. It will flee from any light source.
+The Voidborn will summon tentacles form time-to-time to destroy nearby light sources.
 When in the presence of a Voidborn, a heartbeat can be heard. It gets louder and louder the closer it is to its target. It will only approach in total darkness. Catching it off-guard is the only way to defeat it.
 When in its presence, the player will receive the [Heavy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#heavy) effect.
 
