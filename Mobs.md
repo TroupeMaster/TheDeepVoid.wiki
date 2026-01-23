@@ -107,18 +107,6 @@ They have a chance to drop either 6-24 Rotten Bone, 4-14 Necrosed Skin, 2-10 Bla
 
 Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy).
 
-### Formed Void
-![A void mass with white eyes, long arms and hands](https://i.postimg.cc/P5JgBsSR/formed-void-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 45 | 6 | 1 | 10 |
-
-On occasion, void can form into shapes. Sometimes, it can even mimic living beings. It has no thoughts, only acting by instincts and lashes out at anything it sees. It does not feel hunger or pain, it simply exists.
-
-They drop 1-2 Solid Void.
-
-Spawns in: by fishing.
-
 ### Forsaken
 ![A snake-like humanoid creature with two heads](https://i.postimg.cc/Z52Q58m6/forsaken-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -554,21 +542,33 @@ Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biom
 ![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 40 | 5 | 4 | 10 |
+| 60 | 4 | 4 | 10 |
 
-Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
+Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. When in darkness, they will regenerate at an incredibly fast rate. Light completely stops any healing.
 
 They don't drop anything.
 
 Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
 
+### Formed Void
+![A void mass with white eyes, long arms and hands](https://i.postimg.cc/P5JgBsSR/formed-void-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 45 | 6 | 1 | 10 |
+
+On occasion, void can form into shapes. Sometimes, it can even mimic living beings. It has no thoughts, only acting by instincts and lashes out at anything it sees. It does not feel hunger or pain, it simply exists.
+
+They drop 1-2 Solid Void.
+
+Spawns in: by fishing.
+
 ### Void Tentacle
 ![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 20 | 8 | 0 | 10 |
+| 40 | 8 | 0 | 10 |
 
-Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
+Void Tentacles are giant creatures made of liquid void. When in darkness, they will regenerate at an incredibly fast rate. Light completely stops any healing.
 
 They don't drop anything.
 
