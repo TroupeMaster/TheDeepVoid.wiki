@@ -562,6 +562,20 @@ They drop 1-2 Solid Void.
 
 Spawns in: by fishing.
 
+### Voidborn
+![A humanoid composed entirely of void](https://i.postimg.cc/pdKXf7cq/voidborn-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 999 | 15 | 99 | 0 |
+
+Deep underground, within the darkness, void thrives. The presence of any lifeform is enough to aggravate the black liquid, which takes on many forms in order to bring back silence within the caves. The Voidborn is one of those forms. It attacks any player that dares explore the cave of the Deep Void.
+When in darkness, its regeneration is too fast to deal even a scratch. When exposed to light, it is vulnerable to attacks. If exposed for too long, the Voidborn will retreat.
+When in the presence of a Voidborn, a heartbeat can be heard. It gets louder and louder the closer it is to its target. It will only approach in total darkness. Catching it off-guard is the only way to defeat it.
+
+It always drops 1 Voided Heart.
+
+Spawns in if the player stays in light level 0 while hallucinating for 30 seconds. It can also be summoned by using an Onyx Needle in total darkness while hallucinating.
+
 ### Void Tentacle
 ![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
