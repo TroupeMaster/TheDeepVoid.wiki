@@ -548,6 +548,32 @@ They always drop 1 Eyeball.
 
 Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
+## Voidling
+
+### Bog Walker
+![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 5 | 4 | 10 |
+
+Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
+
+### Void Tentacle
+![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 20 | 8 | 0 | 10 |
+
+Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
+
 ## Neutral Mobs
 
 ### Roamer
@@ -622,29 +648,3 @@ Flesh Worms roam the deathgrounds, making their presence known with spine chilli
 They drop 1-2 Worm Tooth.
 
 Can be summoned by placing down a Thumper in [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-## Voidling
-
-### Bog Walker
-![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 40 | 5 | 4 | 10 |
-
-Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
-
-They don't drop anything.
-
-Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
-
-### Void Tentacle
-![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 20 | 8 | 0 | 10 |
-
-Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
-
-They don't drop anything.
-
-Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
