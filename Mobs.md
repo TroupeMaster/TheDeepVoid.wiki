@@ -47,18 +47,6 @@ They don't drop anything.
 
 Only spawns from breaking Bone Crawler Eggs.
 
-### Bog Walker
-![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 40 | 5 | 4 | 10 |
-
-Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
-
-They don't drop anything.
-
-Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
-
 ### Bone Crawler
 ![A grey beetle-like insect ](https://i.postimg.cc/T3kVPT2Q/crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -236,18 +224,6 @@ They have a chance to drop either 2-4 Bone, 2-4 Rotten Bone or 2-4 Bone Marrow a
 
 Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
 
-### Nightmare
-![Two tall conjoined imposing figures with 2 big eyes and various eyes on their body](https://i.postimg.cc/tJYRVnxB/nightmare-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 300 | 8 | 6 | 100 |
-
-The Nightmare are two conjoined beings that dwell in the caves of the Deep Void. They attack any creature that went mad. When present, the Nightmare will summon immaterial copies of itself to trick its victim. Whispers will linger around the Player when the Nightmare is around. When at half health, the Nightmare will teleport behind its victim when attacked and dodge the damage it would've otherwise received.
-
-The Nightmare will always drop 5 Void Matter.
-
-It spawns when the Player performs the summoning ritual. To perform it, the player must stab themselves with an onyx needle while submerged in liquid void while hallucinating.
-
 ### Overseer
 ![A creature posing as a Monolith with a skeleton inside](https://i.postimg.cc/P54GTrLJ/overseer-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -329,18 +305,6 @@ Void Flies are giant flies native to the void. They multiply rapidly where Bone 
 they drop 1 Void Fly.
 
 Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing.
-
-### Void Tentacle
-![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 20 | 8 | 0 | 10 |
-
-Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
-
-They don't drop anything.
-
-Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
 
 ### Void Watcher
 ![A tall humanoid creature with one huge eye and a tentacle like arm](https://i.postimg.cc/vZPP01gr/void-Watcher-screenshot.png)
@@ -658,3 +622,29 @@ Flesh Worms roam the deathgrounds, making their presence known with spine chilli
 They drop 1-2 Worm Tooth.
 
 Can be summoned by placing down a Thumper in [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+## Voidling
+
+### Bog Walker
+![A giant black squid-like creature](https://i.postimg.cc/WzbPphpC/bog-walker-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 5 | 4 | 10 |
+
+Bog Walkers are void creatures that grab prey with their tentacles when they are close enough. They can only be harmed by light.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
+
+### Void Tentacle
+![A giant dark tentacle](https://i.postimg.cc/MTFxK1fS/void-tentacle-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 20 | 8 | 0 | 10 |
+
+Void Tentacles are giant creatures made of liquid void. They cannot be harmed directly, only light can hurt them.
+
+They don't drop anything.
+
+Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
