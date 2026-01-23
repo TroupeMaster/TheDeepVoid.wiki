@@ -5,6 +5,8 @@ In these forgotten lands, the dunes of bones may seem inhospitable and desolate,
 
 [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin)
 
+[Voidling](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#voidling)
+
 [Neutral Mobs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#neutral-mobs)
 
 [Passive Mobs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#passive-mobs)
