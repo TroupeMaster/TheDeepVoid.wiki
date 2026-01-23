@@ -576,7 +576,7 @@ The Voidborn will summon tentacles form time-to-time to destroy nearby light sou
 When in the presence of a Voidborn, a heartbeat can be heard. It gets louder and louder the closer it is to its target. It will only approach in total darkness. Catching it off-guard is the only way to defeat it.
 When in its presence, the player will receive the [Heavy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#heavy) effect.
 
-It always drops 1 Voided Heart.
+It always drops 1 Voided Heart after getting hit 12 times.
 
 Spawns in if the player stays in light level 0 while hallucinating for 30 seconds. It can also be summoned by using an Onyx Needle in total darkness while hallucinating.
 
