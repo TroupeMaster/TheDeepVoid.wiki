@@ -22,9 +22,13 @@ Curse Of Sorrow is an armor enchantment that gives the Player [Ambrosia Withdraw
 
 Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. level I gives Wither I for the remaining ticks of Rot * 1.25. level II gives Wither I for the same amount of time. Level III gives Wither I for the remaining ticks of Rot divided by 1.4.
 
+## Radiance
+
+Radiance is a Melee Weapon enchantment. It will make Melee Weapons deal more damage to [Voidlings](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#voidling). It adds 8 damage to the weapon's attack damage. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds.
+
 ## Scourge Of Flesh
 
-Scourge Of Flesh is a Melee Weapon enchantment. Its max level is 5. It will make Melee Weapons deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds. The [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind) only takes 0.8x the level of the enchantment.
+Scourge Of Flesh is a Melee Weapon enchantment. Its max level is V. It will make Melee Weapons deal more damage to [Fleshkin](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fleshkin). The formula for the final damage dealt is as follows: **AMOUNT OF DAMAGE + (2.5(ENCHANTMENT LEVEL))**. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds. The [Misanthropic Hivemind](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#misanthropic-hivemind) only takes 0.8x the level of the enchantment.
 
 ## Void Vision
 
