@@ -16,7 +16,7 @@ Curse Of Sorrow is an armor enchantment that gives the Player [Dead Inside](http
 
 ## Curse Of Gods' Blood
 
-Curse Of Sorrow is an armor enchantment that gives the Player [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal) when a cursed piece of armor is worn.
+Curse Of Gods' Blood is an armor enchantment that gives the Player [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal) when a cursed piece of armor is worn.
 
 ## Necrosed
 
