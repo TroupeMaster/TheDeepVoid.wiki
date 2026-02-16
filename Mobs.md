@@ -320,7 +320,7 @@ Amalgams are huge predators that camouflage as deepslate in the caves of the Dee
 
 They have a chance to drop either 4-12 Bone, 4-12 Flesh Block, 2-10 Rotten Bone, 4-12 Teeth, 1-12 Onyx and are guaranteed to drop 2-8 Ancient Flesh.
 
-Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills) (Underground).
 
 ### Beholder
 ![An eye with a sort of flesh root connecting it to the ground](https://i.postimg.cc/2j7ndVK2/beholder-screenshot.png)
@@ -429,6 +429,18 @@ Gore Expectorators are tall skinny masses of flesh that move around with tendril
 They drop 1-2 Rotten Bone, 1-4 Flesh Block and 1-2 Pus Ball.
 
 Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+
+### Gore Lurker
+![A giant spider made of flesh with corpses on its back](https://i.postimg.cc/zB6bPvKN/harvestmen.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 100 | 12 | 10 | 10 |
+
+Gore Lurkers are giant spiders that roam the deathgrounds. Their bite is lethal and will inflict Blossoming.
+
+They don't drop anything.
+
+Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills) (Underground).
 
 ### Hive Fangs
 ![Giant fangs of bone and flesh](https://i.postimg.cc/k5bgPtTw/hive-Fangs-screenshot.png)
