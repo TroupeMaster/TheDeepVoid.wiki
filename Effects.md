@@ -54,6 +54,11 @@ Void's Blessing is an effect given to the Player that prevents the [Stalker](htt
 
 ## Harmful Effects
 
+### Abyssal Mark
+![Abyssal Mark](https://i.postimg.cc/Sxby18PT/abyssal-mark.png)
+
+When the effect ends, damage equal to the level of the effect * 2.25 is dealt to the affected entity.
+
 ### Ambrosia Withdrawal
 ![Ambrosia Withdrawal](https://i.postimg.cc/jq77b2n6/ambrosia-withdrawal.png)
 
