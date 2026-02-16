@@ -179,7 +179,7 @@ Hollowed are rot beings that lurk within the marrow. They hunt in groups, scream
 
 They don't drop anything.
 
-Spawns in: [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows)
+Spawns in: [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows).
 
 ### Lurker
 ![A creature with 3 heads made of bone](https://i.postimg.cc/GmBfrgdB/lurker-New-screenshot.png)
