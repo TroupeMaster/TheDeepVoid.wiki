@@ -49,6 +49,18 @@ They don't drop anything.
 
 Only spawns from breaking Bone Crawler Eggs.
 
+### Banished Guard
+![A prison guard](https://i.postimg.cc/1tH7Gxqq/banished-guard-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 75 | 8 | 15 | 35 |
+
+Banished Guards are prison guards, sent to the Gaol to ensure order is kept in the prison. Prisoner themselves, they do their duty in hopes of earning forgiveness for their sins, which will never come. Most guards, like the penitents, are dead and are now mere walking corpses, continuing their duty even after death.
+
+They can drop 1 Onyx Naginata (8%).
+
+Spawns in: [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics) (in structures).
+
 ### Bone Crawler
 ![A grey beetle-like insect ](https://i.postimg.cc/T3kVPT2Q/crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
