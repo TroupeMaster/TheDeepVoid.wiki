@@ -29,6 +29,15 @@ Ores that generate here are: Coal Ore, Copper Ore, Iron Ore, Emerald Ore, Redsto
 
 Mobs that spawn here are: [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Alpha Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#alpha-bone-crawler), [Goo Spitters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#goo-spitter) and [Mother Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler). [Baby Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#baby-bone-crawler) can hatch from the eggs if stepped on, broken or if a [Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) is nearby.
 
+## Deep Marrows
+![Bone dunes with ancient fossils all throughout the biome and giant holes leading to the underground](https://i.postimg.cc/3rtxtdjW/2026-02-06-19-23-15.png)
+
+The Deep Marrows are a gathering ground for all rotten creatures. They feed on the marrow present in the biome. Giant holes can be found connecting the surface to the underground. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here. The Mossy Cave generates here.
+
+Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Rotten Fossil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#rotten-fossil).
+
+Mobs that spawn here are: [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) and Hollowed.
+
 ## Drifting Monoliths
 ![Void Ash dunes with strange Monoliths built with an ancient black rock and strange red eyes all over](https://i.postimg.cc/HLP2z8Q8/2025-09-16-21-15-06.png)
 
@@ -41,7 +50,7 @@ Mobs that spawn here are: [Overseers](https://github.com/TroupeMaster/TheDeepVoi
 ## Filled Graveyard
 ![A Mourning Graveyard fully covered in skulls and bones](https://i.postimg.cc/SRnzPNqS/2025-09-02-07-59-15.png)
 
-The Filled Graveyard is a Mourning Graveyard full of bones. The ground is made up of Blocks Of Skull Pile. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
+The Filled Graveyard is a Mourning Graveyard overflowing with bones. The ground is made up of Blocks Of Skull Pile. The [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) can spawn here.
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Voidrium Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#voidrium) and [Rotten Fossil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#rotten-fossil).
 
