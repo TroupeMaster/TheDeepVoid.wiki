@@ -169,6 +169,18 @@ They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 
 
 Spawns in: [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
 
+### Hollowed
+![A tall humanoid with a very long neck](https://i.postimg.cc/br6zFFKG/hollowed-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 100 | 10 | 0 | 10 |
+
+Hollowed are rot beings that lurk within the marrow. They hunt in groups, screaming to alert other Holloweds. They can control the marrow, keeping prey in place within cages made of bones.
+
+They don't drop anything.
+
+Spawns in: [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows)
+
 ### Lurker
 ![A creature with 3 heads made of bone](https://i.postimg.cc/GmBfrgdB/lurker-New-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
