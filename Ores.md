@@ -68,4 +68,4 @@ Requires at least a Shatterbone Pickaxe.
 
 ## Vanilla Ores
 
-All of the vanilla ores generate in the [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest).
+Most vanilla ores can be found in the Deep Void as "ancient" ores. They drop more ores than their Overworld counterparts.
