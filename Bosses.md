@@ -1,22 +1,24 @@
-## Apostle Of Catastrophe
-![The Apostle Of Catastrophe](https://i.postimg.cc/668c3KBW/apostle-of-calamity-screenshot.png)
+## Misanthropic Hivemind
+![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 800 | 10 | 14 | 250 |
+| 420 | 10 | 10 | 250 |
 
-The Apostle spreads the voice of the cult all throughout the Overworld and the Void. Since the cult's fall, the Apostle descended more and more into madness, repeating the ancient psalm over and over again. His sanctuary is keeping his mind from completely breaking apart.
+A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
-The Apostle has multiple distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. He will then perform a slash the the player can either block or dodge by crouching. After that, he will jump backward and shoot a throwing knife with rot precisely at the Player. The Apostle will follow that by spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. Finally, he will perform a grab move. If the player is caught, they will be strangled, dealing heavy damage and slowing them down. At 1.8 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when jumping backward and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield or by getting out of the way.
+The Misanthropic Hivemind is a simple boss with very basic attacks. It can summon [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) that will trap the Player between their jaws and can scream for aid, summoning a [Saw Thrower](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#saw-thrower) and a [Skull Smasher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#skull-smasher) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
 
-The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
+The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
-He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
+It can be summoned by killing the [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Hivemind Chamber.
 
-The Apostle Of Catastrophe drops 5 Greater Bottle O' Enchanting, 8 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Knife Bandolier, with 50% chance: Ancient Gun Part, with 8% chance: Rusty Claws.
+The Misanthropic Hivemind drops 2 Greater Bottle O' Enchanting, 1 Hard Flesh Smithing Template, 6 Fleshy Bone and 2 Golden Apple. With 8% chance: Rusty Claws.
 
-When defeated, a Soul Forge will be placed where the Apostle was summoned.
+When defeated, a [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) will spawn where the Hivemind was killed.
 
-The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
+The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDIO**
+
+***
 
 ## Hive's Watcher
 ![The Hive's Watcher](https://i.postimg.cc/yNdZbvy2/hive-Watcher-screenshot.png)
@@ -38,25 +40,7 @@ When defeated, an [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVo
 
 The music that plays during the fight is **Monster's Lair** by **Darren Curtis Music**
 
-## Misanthropic Hivemind
-![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 420 | 10 | 10 | 250 |
-
-A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
-
-The Misanthropic Hivemind is a simple boss with very basic attacks. It can summon [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) that will trap the Player between their jaws and can scream for aid, summoning a [Saw Thrower](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#saw-thrower) and a [Skull Smasher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#skull-smasher) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
-
-The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
-
-It can be summoned by killing the [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Hivemind Chamber.
-
-The Misanthropic Hivemind drops 2 Greater Bottle O' Enchanting, 1 Hard Flesh Smithing Template, 6 Fleshy Bone and 2 Golden Apple. With 8% chance: Rusty Claws.
-
-When defeated, a [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) will spawn where the Hivemind was killed.
-
-The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDIO**
+***
 
 ## Primordial Bone Crawler
 ![The Primordial Bone Crawler](https://i.postimg.cc/Cx703J4j/primordial-crawler-screenshot.png)
@@ -75,6 +59,30 @@ She can summoned by attacking the Sleeping Primordial Bone Crawler that spawns i
 The Primordial Bone Crawler drops 4 Greater Bottle O' Enchanting, 8 Bone Crawler Molt Piece, 1 Bone Crawler Egg, 2 Golden Apple. With 8% chance: Rusty Claws.
 
 The music that plays during the fight is **The Haunt - Phase Spiders Battle** by **Maskmakesmusic**
+
+***
+
+## Apostle Of Catastrophe
+![The Apostle Of Catastrophe](https://i.postimg.cc/668c3KBW/apostle-of-calamity-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 800 | 10 | 14 | 250 |
+
+The Apostle spreads the voice of the cult all throughout the Overworld and the Void. Since the cult's fall, the Apostle descended more and more into madness, repeating the ancient psalm over and over again. His sanctuary is keeping his mind from completely breaking apart.
+
+The Apostle has multiple distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. He will then perform a slash the the player can either block or dodge by crouching. After that, he will jump backward and shoot a throwing knife with rot precisely at the Player. The Apostle will follow that by spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. Finally, he will perform a grab move. If the player is caught, they will be strangled, dealing heavy damage and slowing them down. At 1.8 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when jumping backward and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield or by getting out of the way.
+
+The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
+
+He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
+
+The Apostle Of Catastrophe drops 5 Greater Bottle O' Enchanting, 8 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Knife Bandolier, with 50% chance: Ancient Gun Part, with 8% chance: Rusty Claws.
+
+When defeated, a Soul Forge will be placed where the Apostle was summoned.
+
+The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
+
+***
 
 ## Weaver Of Souls
 ![The Weaver Of Souls](https://i.postimg.cc/zBwqdzC6/Weaver-Of-Souls-screenshot.png)
@@ -104,6 +112,8 @@ The music that plays during the fight is **Darkmare** by **DARK FANTASY STUDIO**
 The Hexed Doll can be crafted.
 
 ![Hexed Doll Recipe](https://i.postimg.cc/8zNKvjps/hexed-doll-recipe.png)
+
+***
 
 # Structures
 
