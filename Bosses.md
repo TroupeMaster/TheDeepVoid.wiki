@@ -8,7 +8,7 @@ A culmination of living flesh, bones and sinew. Once a great sage of the cult, n
 
 The Misanthropic Hivemind is a simple boss with very basic attacks. It can summon [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) that will trap the Player between their jaws and can scream for aid, summoning a [Saw Thrower](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#saw-thrower) and a [Skull Smasher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#skull-smasher) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
 
-The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
 
 It can be summoned by killing the [Hive's Brain](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hives-brain) that spawns inside of the Hivemind Chamber.
 
@@ -30,7 +30,7 @@ An amalgam of flesh that gained sentience. It oversees the Deathgrounds with its
 
 The Hive's Watcher simply moves in straight lines across the arena. It can move horizontally and diagonally. Every time after moving, the Hive's Watcher will shoot ichor in random directions that inflict [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal). When stopping, [Hive Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hive-fangs) can occasionally appear, dealing damage to players in close proximity to them. The Hive's Watcher can also sometimes summon Bone Spikes that will follow the player, dealing damage upon coming out the ground.
 
-The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds) and the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
 It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) that spawns inside of the Watcher Chamber.
 
@@ -120,7 +120,7 @@ The Hexed Doll can be crafted.
 ## Hivemind Chamber
 ![Hivemind Chamber](https://i.postimg.cc/K8tJDH0Y/2026-01-22-16-27-34.png)
 
-Generates in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+Generates in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
 
 ## Overlooking Citadel
 ![Overlooking Citadel](https://i.postimg.cc/LXQTsK8v/2026-01-22-16-25-54.png)
@@ -135,4 +135,4 @@ Generates in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bi
 ## Watcher Chamber
 ![Watcher Chamber](https://i.postimg.cc/8zdm6rCz/2026-01-22-16-29-11.png)
 
-Generates in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+Generates in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
