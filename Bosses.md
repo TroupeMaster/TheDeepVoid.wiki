@@ -46,7 +46,7 @@ The music that plays during the fight is **Monster's Lair** by **Darren Curtis M
 ![The Primordial Bone Crawler](https://i.postimg.cc/Cx703J4j/primordial-crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 500 | 8 | 8 | 250 |
+| 600 | 8 | 14 | 250 |
 
 The Primordial Bone Crawler is the queen of all the Bone Crawlers. She controls the nest and lives inside a protected cocoon underground.
 
