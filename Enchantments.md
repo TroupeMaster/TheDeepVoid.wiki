@@ -24,7 +24,7 @@ Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate
 
 ## Radiance
 
-Radiance is a Melee Weapon enchantment. It will make Melee Weapons deal more damage to [Voidlings](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#voidling). It adds 6 damage to the weapon's base attack damage. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds.
+Radiance is a Melee Weapon enchantment that can only be found in chests. It will make Melee Weapons deal more damage to [Voidlings](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#voidling). It adds 6 damage to the weapon's base attack damage. When attacked, the entity will be given Weakness I and Slowness I for 5 seconds.
 
 ## Scourge Of Flesh
 
