@@ -20,7 +20,7 @@ Curse Of Gods' Blood is an armor enchantment that gives the Player [Ambrosia Wit
 
 ## Dimensional Burst
 
-Dimensional Burst is an enchantment for the Black Hole crossbow. It allows the crossbow to fire all of its arrows at once instead of shooting them one by one. The amount of arrows that can stored in the weapon is limited when the enchantment is applied.
+Dimensional Burst is an enchantment for the Black Hole crossbow that can only be found in chests. It allows the crossbow to fire all of its arrows at once instead of shooting them one by one. The amount of arrows that can stored in the weapon is limited when the enchantment is applied.
 
 ## Necrosed
 
@@ -28,7 +28,7 @@ Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate
 
 ## Quick Trigger
 
-Quick Trigger is an enchantment for the Black Hole crossbow. It allows the crossbow to shoot two arrows instead of one for the cost of a single arrow. It cannot be combined with Dimensional Burst.
+Quick Trigger is an enchantment for the Black Hole crossbow that can only be found in chests. It allows the crossbow to shoot two arrows instead of one for the cost of a single arrow. It cannot be combined with Dimensional Burst.
 
 ## Radiance
 
