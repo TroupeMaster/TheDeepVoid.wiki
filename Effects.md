@@ -31,7 +31,7 @@ Golden Blood is an effect given to the Player when eating Ambrosia. It makes any
 Motherly Call is given to the Player when pressing the ''Mother Call Out'' button when riding a Tamed Mother Bone Crawler. Every Tamed Bone Crawlers will follow the Owner when the effect is active, except Tamed Mother Bone Crawlers.
 
 ### Pain Killer
-![Pain Killer](https://i.postimg.cc/q7jzyTvg/pain-killer.png)
+![Pain Killer](https://i.postimg.cc/wML8XFnp/pain-killer-new.png)
 
 Pain Killer is given to the Player when using an Onyx Needle. It inflicts Weakness IV for 3 seconds each tick. When the Player is attacked, the effect will be removed and the Player will be given Speed II for 12 seconds and Regeneration II for 12 seconds.
 
@@ -66,7 +66,7 @@ While active, after 50 seconds, the effect amplifies by one level. At level 1 or
 The effects of this potion can be negated by drinking a Bottle Of Ichor or by eating Ambrosial Cure.
 
 ### Blood Boil
-![Blood Boil](https://i.postimg.cc/Sxp1h1SZ/blood-boil.png)
+![Blood Boil](https://i.postimg.cc/3JQH85Dy/blood-boil-new.png)
 
 While active, Blood Boil will deal 1 damage each tick. When the effect ends, all entities in a 4 block radius will be set on fire.
 
@@ -81,12 +81,12 @@ While active, after 4 seconds - Level Of Effect * 1.25, 4 damage + Level Of Effe
 When applied, armor and armor toughness is reduced by 65%. All [bosses](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses) apply this effect when attacking.
 
 ### Call Of The Void
-![Call Of The Void](https://i.postimg.cc/RZqMyHSC/call-of-the-void.png)
+![Call Of The Void](https://i.postimg.cc/TwyXwT9G/call-of-the-void-new.png)
 
 Call Of The Void is given to the Player when the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) and begin the Dig Animation. During this, the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot move nor deal damage to the Player.
 
 ### Dead Inside
-![Dead Inside](https://i.postimg.cc/WprqYx9Y/dead-inside.png)
+![Dead Inside](https://i.postimg.cc/RV1xqscg/dead-inside-new.png)
 
 Dead Inside is an effect given to the Player when near [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner). It makes the [Stalker Spawn Timer](https://github.com/TroupeMaster/TheDeepVoid/wiki/The-Stalker) 2x faster and breaks any light source the Player steps on.
 
