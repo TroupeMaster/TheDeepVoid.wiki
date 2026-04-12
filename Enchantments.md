@@ -18,9 +18,17 @@ Curse Of Sorrow is an armor enchantment that gives the Player [Dead Inside](http
 
 Curse Of Gods' Blood is an armor enchantment that gives the Player [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal) when a cursed piece of armor is worn.
 
+## Dimensional Burst
+
+Dimensional Burst is an enchantment for the Black Hole crossbow. It allows the crossbow to fire all of its arrows at once instead of shooting them one by one. The amount of arrows that can stored in the weapon is limited when the enchantment is applied.
+
 ## Necrosed
 
 Necrosed is a Chestplate enchantment. Its max level is III. When on a Chestplate, it will convert any [Rot](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#rot) into Wither. level I gives Wither I for the remaining ticks of Rot * 1.25. level II gives Wither I for the same amount of time. Level III gives Wither I for the remaining ticks of Rot divided by 1.4.
+
+## Quick Trigger
+
+Quick Trigger is an enchantment for the Black Hole crossbow. It allows the crossbow to shoot two arrows instead of one for the cost of a single arrow. It cannot be combined with Dimensional Burst.
 
 ## Radiance
 
