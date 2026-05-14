@@ -282,7 +282,7 @@ Spawns in: [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 
 Rotten Corpses are skeleton of previous adventurers overtaken by Rot. They linger in the Void and attack any Player they see. They spawn in most structures with spawners. Upon attacking, they inflict Rot I for 5 seconds.
 
-They don't drop anything.
+They drop 1-4 Bone (50%), 1-2 Rotten Bone (50%).
 
 Spawns in: [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
 
