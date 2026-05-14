@@ -80,4 +80,34 @@ Requires at least a Shatterbone Pickaxe.
 
 ## Vanilla Ores
 
-Most vanilla ores can be found in the Deep Void as "ancient" ores. They drop more ores than their Overworld counterparts.
+Most vanilla ores can be found in the Deep Void as "ancient" ores. They drop more ores than their Overworld counterparts. Ancient ores generate the same as their Overworld counterparts.
+
+## Ancient Copper Ore
+![Ancient Copper Ore](https://i.postimg.cc/BQps30RY/copper.png)
+
+Found in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard), [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics), [Gathering Grounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gathering-grounds), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard) and [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth).
+
+## Ancient Diamond Ore
+![Ancient Diamond Ore](https://i.postimg.cc/y8KJQs0k/diamond.png)
+
+Found in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow) and [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows).
+
+## Ancient Gold Ore
+![Ancient Gold Ore](https://i.postimg.cc/mZSKzSVh/gold.png)
+
+Found in: [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh) and [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow).
+
+## Ancient Iron Ore
+![Ancient Iron Ore](https://i.postimg.cc/76kQbCzD/iron.png)
+
+Found in: [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#windswept-hollow), [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants) and [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows).
+
+## Ancient Lapis Lazuli Ore
+![Ancient Lapis Lazuli Ore](https://i.postimg.cc/s2FT0BwX/lapis-lazuli.png)
+
+Found in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh), [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Drifting Monoliths](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#drifting-monoliths), [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills), [Gathering Grounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gathering-grounds), [Gaol Of Heretics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gaol-of-heretics) and [Deep Marrows](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#deep-marrows).
+
+## Ancient Redstone Ore
+![Ancient Redstone Ore](https://i.postimg.cc/fyk7bZB6/redstone.png)
+
+Found in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills), [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags) and [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley).
