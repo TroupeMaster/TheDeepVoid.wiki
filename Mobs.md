@@ -199,7 +199,7 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 | --- | --- | --- | --- |
 | 40 | 8 | 15 | 10 |
 
-Mad Cultist are followers of the Apostle. They listen to his preaching and help spread the word of the cult. Since the cult's downfall, these cultists slowly went mad alongside the Apostle.
+Mad Cultists are followers of the Apostle. They listen to his preaching and help spread the word of the cult. Since the cult's downfall, these cultists slowly went mad alongside the Apostle.
 
 They drop 1 Cult Armor piece (2%), 1 Ceremonial Dagger (10%), 1-4 Dark Steel Kunai (20%).
 
