@@ -70,7 +70,22 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 
 The Apostle spreads the voice of the cult all throughout the Overworld and the Void. Since the cult's fall, the Apostle descended more and more into madness, repeating the ancient psalm over and over again. His sanctuary is keeping his mind from completely breaking apart.
 
-The Apostle has multiple distinct attacks that he will perform in succession. He will teleport behind or in front of the Player after bowing, which is then followed by him shooting three throwing knives, two poison and one rot. He will then perform a slash the the player can either block or dodge by crouching. After that, he will jump backward and shoot a throwing knife with rot precisely at the Player. The Apostle will follow that by spinning and chasing the Player. If they are caught in the spinning, they will be inflicted with poison, rot and slowness and will be dealt damage each tick. During this, the Apostle gains speed II. This can be countered by using a shield, but it will be put on a cooldown and be dealt heavy damage. Finally, he will perform a grab move. If the player is caught, they will be strangled, dealing heavy damage and slowing them down. At 1.8 of his health, the Apostle will cycle through attacks much faster. He will throw four knives when jumping backward and will dash toward the Player to deal damage each time he teleports, which can be stopped by using a shield or by getting out of the way.
+The Apostle has multiple distinct attacks that he can perform randomly.
+Ranged:
+1- Shoots three knives in a bifurcated pattern. The Apostle may follow this attack with #2.
+2- Shoots three knives three times in quick succession. If this attacks follows melee #1 or #2, the Apostle can follow this attack with grab #1.
+3- Jumps backwards and shoots multiple knives rapidly towards the player. This can be followed by attack #1.
+
+Melee:
+1- Slashes two times while dashing towards the player. The Apostle may follow this attack with ranged #2.
+2- Slashes three times while dashing towards the player. The Apostle may follow this attack with ranged #2.
+3- Spins while chasing the player across the arena. If the player is caught in the spin, they will be dealt low damage at a really fast rate and be slowed and weakened. The Apostle may follow this attack with grab #2.
+4- Does a slow, but hard-hitting slash. This attack can be dodged by crouching. The Apostle may follow this attack with grab #1.
+
+Grab moves:
+1- Runs towards the player with arms open. If the player collides with the Apostle during this, the player will be launched upwards and then slammed into the ground, dealing massive damage.
+2- Dashes towards the player and pierces them. If the player is caught, they will be dealt damage over-time until released.
+
 
 The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
 
