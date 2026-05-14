@@ -298,15 +298,15 @@ They have a chance to drop either 1-4 Infested Rotten Log, 1-4 Rotten Bone, 1-4 
 
 Spawns in: [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy).
 
-### Rotten Cult Member
+### Rotten Cultist
 ![A cult member overtaken by Rot](https://i.postimg.cc/d3pMFbk0/rotten-Cult-Member-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 24 | 4 | 2 | 5 |
 
-Rotten Cult Members are a slightly stronger version of the regular Rotten Corpse. They have a chance to replace Rotten Corpses when spawning.
+Rotten Cultists are a slightly stronger version of the regular Rotten Corpse. They have a chance to replace Rotten Corpses when spawning.
 
-They have a rare chance to drop either 1 Cult Hood, 1 Cult Tunic, 1 Cult Leggings or 1 Cult Boots.
+They drop 1 Tattered Cult Armor piece (5%), 1-4 Bone (40%), 1-2 Rotten Bone (40%).
 
 ### Stalker
 ![An unstoppable force of nature](https://i.postimg.cc/5NFYW9DR/stalker-remodel-idle-screenshot.png)
