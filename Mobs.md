@@ -193,12 +193,24 @@ They have a chance to drop either 1-3 Lurker Head or 1-3 Rotten Bone.
 
 Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#forgotten-valley), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
 
+### Mad Cultist
+![A hooded figure with a ceremonial dagger in hand](https://i.postimg.cc/YCyvpgJq/mad-Cultist.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 40 | 8 | 15 | 10 |
+
+Mad Cultist are followers of the Apostle. They listen to his preaching and help spread the word of the cult. Since the cult's downfall, these cultists slowly went mad alongside the Apostle.
+
+They drop 1 Cult Armor piece (2%), 1 Ceremonial Dagger (10%), 1-4 Dark Steel Kunai (20%).
+
+Spawns in: [Overlooking Citadel](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#overlooking-citadel)
+
 ### Maggot
 ![A void fly maggot](https://i.postimg.cc/rmk5tTb3/maggot-screenshot.png)
 
 Maggots are parasites that feed off living or dead organisms. They grow inside eggs or bodies.
 
-they drop 1 Void Fly Maggot. When growing into Void Flies (by feeding them rotten flesh/flesh blocks/spider eyes), they will drop Fly Wing Pieces.
+They drop 1 Void Fly Maggot. When growing into Void Flies (by feeding them rotten flesh/flesh blocks/spider eyes), they will drop Fly Wing Pieces.
 
 Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing. They can also spawn from the [Parasitized](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#parasitized) effect.
 
