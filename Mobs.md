@@ -691,6 +691,16 @@ They drop 1 Misted Heart.
 
 Can be summoned by using a Mimic Doll on a Soul Container.
 
+### Executioner
+![An armored executioner with a sword](https://i.postimg.cc/mhfcGGqZ/executioner.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 350 | 18 | 15 | 100 |
+
+The Executioner resides in the now empty dungeons of the [Overlooking Citadel](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#overlooking-citadel). The Executioner cannot be hurt and arrows bounce right off his armor. The only way to make him vulnerable is by doing sprint attacks.
+
+They drop 1 Executioner's Sword, 8 Refined Onyx, 4 Greater Bottle O' Enchanting.
+
 ### Flesh Worm
 ![A giant worm made of flesh](https://i.postimg.cc/fL19RKTJ/flesh-Worm-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
