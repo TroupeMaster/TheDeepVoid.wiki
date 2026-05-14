@@ -63,7 +63,7 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 ***
 
 ## Apostle Of Catastrophe
-![The Apostle Of Catastrophe](https://i.postimg.cc/668c3KBW/apostle-of-calamity-screenshot.png)
+![The Apostle Of Catastrophe](https://i.postimg.cc/NGJ1SqL7/apostle-Of-Catastrophe-new.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 800 | 10 | 14 | 250 |
