@@ -78,7 +78,7 @@ Requires at least a Shatterbone Pickaxe.
 
 (See [Voidrium](https://github.com/TroupeMaster/TheDeepVoid/wiki/Voidrium) for more information)
 
-## Vanilla Ores
+# Vanilla Ores
 
 Most vanilla ores can be found in the Deep Void as "ancient" ores. They drop more ores than their Overworld counterparts. Ancient ores generate the same as their Overworld counterparts.
 
