@@ -98,6 +98,10 @@ Grab moves:
 
 2- Dashes towards the player and pierces them. If the player is caught, they will be dealt damage over-time until released.
 
+Other:
+
+1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately.
+
 ***
 
 The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
