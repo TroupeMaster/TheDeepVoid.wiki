@@ -683,7 +683,9 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 | --- | --- | --- | --- |
 | 60 | 0 | 20 | 8 |
 
-Wanderers are creatures with very long necks and skeletons composing their body that wander around the wastelands of the Deep Void. They can be ridden, which will prevent the Stalker from coming by giving the Void's Blessing I effect for 0,5 seconds to the Player. They always walk to 0, 0 in the dimension. When encountering another Wanderer, they will start burying themselves into the grounds and despawn, leaving behind Black Moss.
+Wanderers are creatures with very long necks and skeletons composing their body that wander around the wastelands of the Deep Void. They can be ridden, which will prevent the Stalker from coming by giving the Void's Blessing I effect for 0,5 seconds to the Player. When encountering another Wanderer, they will start burying themselves into the grounds and despawn, leaving behind Black Moss.
+
+Wanderers can be tamed with grimberries and controlled using a grimberry on a stick. Wanderers must be tamed first before being able to control them.
 
 They have a chance to drop either 1-4 Rotten Bone, 1-4 Bone Marrow, 1-4 Bone or 1-4 Rotten Grass.
 
