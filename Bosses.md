@@ -100,7 +100,7 @@ Grab moves:
 
 Other:
 
-1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately.
+1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately. This only happens at half health
 
 ***
 
