@@ -100,13 +100,13 @@ Grab moves:
 
 Other:
 
-1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately. This only happens at half health
+1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately. This only happens at half health.
 
 ***
 
 The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
 
-He can be summoned by getting close to his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
+He can be summoned by hitting his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
 
 The Apostle Of Catastrophe drops 5 Greater Bottle O' Enchanting, 8 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Knife Bandolier, with 50% chance: Ancient Gun Part, with 8% chance: Rusty Claws.
 
