@@ -73,17 +73,23 @@ The Apostle spreads the voice of the cult all throughout the Overworld and the V
 The Apostle has multiple distinct attacks that he can perform randomly.
 Ranged:
 1- Shoots three knives in a bifurcated pattern. The Apostle may follow this attack with #2.
+
 2- Shoots three knives three times in quick succession. If this attacks follows melee #1 or #2, the Apostle can follow this attack with grab #1.
+
 3- Jumps backwards and shoots multiple knives rapidly towards the player. This can be followed by attack #1.
 
 Melee:
 1- Slashes two times while dashing towards the player. The Apostle may follow this attack with ranged #2.
+
 2- Slashes three times while dashing towards the player. The Apostle may follow this attack with ranged #2.
+
 3- Spins while chasing the player across the arena. If the player is caught in the spin, they will be dealt low damage at a really fast rate and be slowed and weakened. The Apostle may follow this attack with grab #2.
+
 4- Does a slow, but hard-hitting slash. This attack can be dodged by crouching. The Apostle may follow this attack with grab #1.
 
 Grab moves:
 1- Runs towards the player with arms open. If the player collides with the Apostle during this, the player will be launched upwards and then slammed into the ground, dealing massive damage.
+
 2- Dashes towards the player and pierces them. If the player is caught, they will be dealt damage over-time until released.
 
 
