@@ -72,6 +72,8 @@ The Apostle spreads the voice of the cult all throughout the Overworld and the V
 
 The Apostle has multiple distinct attacks that he can perform randomly.
 
+***
+
 Ranged:
 
 1- Shoots three knives in a bifurcated pattern. The Apostle may follow this attack with #2.
@@ -96,6 +98,7 @@ Grab moves:
 
 2- Dashes towards the player and pierces them. If the player is caught, they will be dealt damage over-time until released.
 
+***
 
 The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
 
