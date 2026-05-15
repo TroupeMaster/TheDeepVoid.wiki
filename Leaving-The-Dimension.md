@@ -2,7 +2,7 @@
 ***
 
 Leaving the Deep Void seems impossible, but it is actually really easy.
-The Void Pendant is an item that allows you to leave the dimension. Upon right clicking, the Player will be inflicted with Darkness and a Nether Portal sound will play. After a short while, the Player will be teleported to the Overworld at the same position they were in the Deep Void. The Void Pendant has a chance to break when used.
+The Void Pendant is an item that allows you to leave the dimension. Upon right clicking, the Player will be inflicted with Darkness and a Nether Portal sound will play. After a short while, the Player will be teleported to the Overworld at the same position they were in the Deep Void.
 
 ![Void Pendant Recipe](https://i.postimg.cc/mDFRLwb4/void-pendant-new.png)
 
