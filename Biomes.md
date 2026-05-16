@@ -154,3 +154,10 @@ Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeep
 The Gloom Caves can be found under the Windswept Hollow. Desolate Soil can be found here.
 
 Mobs that spawn here are: [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher) and [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze).
+
+## Ichor Caves
+![A cave with ponds of ichor scattered across the cave](https://i.postimg.cc/MZ13CmxN/2026-05-16-10-35-47.png)
+
+Ichor Caves can be found under flesh biomes. Liquid Ichor generates naturally here.
+
+Mobs that spawn here are: Mobs that spawn here are: [Lickers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#licker), [Flesh Cubes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-cube), [Spore Spewers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#spore-spewer), [Devourers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#devourer), [Beholders](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#beholder), [Everhungers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#everhunger) and [Amalgams](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#amalgam).
