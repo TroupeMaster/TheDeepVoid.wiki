@@ -144,4 +144,13 @@ The Windswept Hollow  is a barren wasteland of Void Ash containing very ancient 
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite), [Sulfur Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#sulfur), [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth) and [Grim Soil](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#grim-soil).
 
-Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#deaths-maw), [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher), [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
+Mobs that spawn here are: [Death's Maws](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#deaths-maw) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
+
+# Cave biomes
+
+## Gloom Caves
+![A cave with blue soil on the ground and weird glowing plants with eyes](https://i.postimg.cc/cLcSdNWs/2026-05-16-10-32-58.png)
+
+The Gloom Caves can be found under the Windswept Hollow. Desolate Soil can be found here.
+
+Mobs that spawn here are: [Void Watchers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#void-watcher) and [Centigazes](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#centigaze).
