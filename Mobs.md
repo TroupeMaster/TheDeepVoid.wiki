@@ -214,6 +214,18 @@ They drop 1 Void Fly Maggot. When growing into Void Flies (by feeding them rotte
 
 Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest) or by fishing. They can also spawn from the [Parasitized](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#parasitized) effect.
 
+### Maniac
+![A hunter with a double-barreled shotgun and a black hat holding a ferryman's lantern](https://i.postimg.cc/d0PChgFp/maniac-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 100 | 12 | 10 | 25 |
+
+The Maniac was once part of the cult, but he now wanders the grim canopy, hunting death vultures. His shotgun is extremely lethal with the capability of one-shotting a player in full netherite armor at point blank.
+
+He drops 1 Double-Barreled Shotgun (20%), 1 Ferryman's Lantern (25%), 2-4 Gunpowder (55%), 2-5 Dark Steel Chainmail (50%), 2-6 Dark Cloth (50%).
+
+Spawns in: [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth).
+
 ### Masked Hunter
 ![A tall humanoid with antlers and a bone mask](https://i.postimg.cc/qMSp4Rcc/masked-hunter-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
