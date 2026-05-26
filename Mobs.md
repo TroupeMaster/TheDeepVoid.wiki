@@ -105,7 +105,7 @@ Spawns in: [Windswept Hollow](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 
 Death Vultures are scavengers and opportunistic predators. They will carefully analyse their target before jumping at them and attacking. They do not take any fall damage. They will call for any other Death Vulture around them. Death Vultures can be mounted by using a vulture muzzle while at low health. A riding crop can be used to dash.
 
-They don't drop anything.
+They drop 1-2 Death Vulture Feather (25%), 1-4 Rotten Bone (25%), 2-4 Bone (50%).
 
 Spawns in: [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth), [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy).
 
