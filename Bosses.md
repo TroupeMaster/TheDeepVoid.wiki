@@ -82,8 +82,6 @@ Ranged:
 
 3- Jumps backwards and shoots multiple knives rapidly towards the player. This can be followed by attack #1.
 
-4- If the player is too far away or above him, the Apostle can throw out a chain to bring the player closer, making his next attack come out faster.
-
 Melee:
 
 1- Slashes two times while dashing towards the player. The Apostle may follow this attack with ranged #2.
@@ -103,6 +101,8 @@ Grab moves:
 Other:
 
 1- Teleports four times randomly around the player. When the Apostle stops teleporting, his next attack will come out immediately. This only happens at half health.
+
+2- If the player is too far away or above him, the Apostle can throw out a chain to bring the player closer, making his next attack come out faster.
 
 ***
 
