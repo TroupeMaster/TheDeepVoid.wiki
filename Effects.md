@@ -7,7 +7,7 @@
 ## Beneficial Effects
 
 ### Bullseye
-[Bullseye](https://i.postimg.cc/K8NfBncT/bullseye.png)
+![Bullseye](https://i.postimg.cc/K8NfBncT/bullseye.png)
 
 Removes gun cooldown and makes the player automatically aim at nearby targets.
 
@@ -91,7 +91,7 @@ When applied, armor and armor toughness is reduced by 65%. All [bosses](https://
 Call Of The Void is given to the Player when the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot reach them. When the effect ends, it will make breaking sounds and particles where the effect ended if a [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) exists in a 350 block radius. After 9 seconds, if there is a Player near, it will teleport the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) and begin the Dig Animation. During this, the [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker) cannot move nor deal damage to the Player.
 
 ### Chained
-[Chained](https://i.postimg.cc/Qdx1LvsH/chained.png)
+![Chained](https://i.postimg.cc/Qdx1LvsH/chained.png)
 
 Brings the affected entity closer to the attacker.
 
