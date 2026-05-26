@@ -110,7 +110,7 @@ The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure 
 
 He can be summoned by hitting his idling form, which spawns in the Sanctuary, or by using a Hexed Doll on a Soul Forge, which will destroy it.
 
-The Apostle Of Catastrophe drops 5 Greater Bottle O' Enchanting, 12 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Knife Bandolier, with 50% chance: Ancient Gun Part, with 8% chance: Rusty Claws.
+The Apostle Of Catastrophe drops 5 Greater Bottle O' Enchanting, 12 Sacred Cinnabar, 2 Golden Apple. With 50% chance: Knife Glove, with 50% chance: Chain Gauntlet, with 50% chance: Ancient Gun Part, with 8% chance: Rusty Claws.
 
 When defeated, a Soul Forge will be placed where the Apostle was summoned.
 
