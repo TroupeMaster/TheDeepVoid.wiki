@@ -82,6 +82,8 @@ Ranged:
 
 3- Jumps backwards and shoots multiple knives rapidly towards the player. This can be followed by attack #1.
 
+4- If the player is too far away or above him, the Apostle can throw out a chain to bring the player closer, making his next attack come out faster.
+
 Melee:
 
 1- Slashes two times while dashing towards the player. The Apostle may follow this attack with ranged #2.
