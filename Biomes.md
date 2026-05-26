@@ -99,7 +99,7 @@ The Grim Canopy is a sort of forest composed of tree-like structures made out of
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx) and [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite).
 
-Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
+Mobs that spawn here are: [Fool Eaters](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#fool-eater), [Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler), [Lurkers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#lurker), [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#death-vulture), [Mourners](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mourner), [Wanderers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#wanderer), [Maniac](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#maniac) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Misted Remnants
 ![Mist-filled bone dunes with spirals reaching the sky](https://i.postimg.cc/rwrfqKNt/misted-remnants.png)
@@ -135,7 +135,7 @@ The Watching Undergrowth is an undergrowth filled with Watching Willows and twis
 
 Ores that generate here are: [Onyx Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#onyx), [Lavendite Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#lavendite) and [Bismuth Ore](https://github.com/TroupeMaster/TheDeepVoid/wiki/Ores#bismuth).
 
-Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/Mortius-Mods/TheDeepVoid/wiki/Mobs#death-vulture) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
+Mobs that spawn here are: [Rooted](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#rooted), [Death Vultures](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#death-vulture), [Maniac](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#maniac) and [Damneds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#damned).
 
 ## Windswept Hollow
 ![A barren plain of Void Ash with ancient ruins](https://i.postimg.cc/RF6TDCRs/2025-09-16-21-17-03.png)
