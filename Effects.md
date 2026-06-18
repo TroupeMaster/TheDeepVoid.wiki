@@ -157,6 +157,11 @@ Rot is a faster wither-like effect. It deals 0.5 + (Amplifier x 0.5) damage each
 
 The potion can be brewed by putting a Rotten Bone into a poison potion.
 
+### Tribute To The Void
+![Tribute To The Void](https://i.postimg.cc/HxGRcbDJ/tribute.png)
+
+For the duration of the effect, the affected entity receives double the damage from all sources.
+
 ## Misc Effects
 
 ### Combo
