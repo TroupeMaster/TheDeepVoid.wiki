@@ -1,12 +1,12 @@
 ## Misanthropic Hivemind
-![The Misanthropic Hivemind](https://i.postimg.cc/hvWjw1Ry/misanthropic-hivemind-screenshot.png)
+![The Misanthropic Hivemind](https://i.postimg.cc/cHmggMgt/hivemind-Rework.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 420 | 10 | 10 | 250 |
+| 420 | 8 | 10 | 250 |
 
 A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
-The Misanthropic Hivemind is a simple boss with very basic attacks. It can summon [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) that will trap the Player between their jaws and can scream for aid, summoning a [Saw Thrower](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#saw-thrower) and a [Skull Smasher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#skull-smasher) to help it in battle. As a last resort, the Hivemind can kill all of its minions to replenish health, so it is advised to kill them before it can heal.
+The Misanthropic Hivemind summons [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) in a cross shape, followed by shooting blood in a star shape. The Hivemind summons more [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) in an "X" shape and then starts sucking the player in. If the player makes contact with the boss during, they will be dealt heavy damage that ignores i-frames and be digested, giving back some health to the boss. The boss ends by surrounding itself with [Flesh Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#flesh-fangs) and summoning tentacles to protect itself against projectiles. At half-health, the boss summons a [Saw Thrower](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#saw-thrower) and a [Skull Smasher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#skull-smasher). The boss cannot be dealt damage while its minions are alive.
 
 The Misanthropic Hivemind can be found in the Hivemind Chamber, a structure that generates in the [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds).
 
