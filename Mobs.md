@@ -542,7 +542,7 @@ Spawns in: [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wik
 ![A crawling flesh creature with four arms](https://i.postimg.cc/NMJMJGVn/saw-thrower-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 80 | 6 | 4 | 0 |
+| 180 | 6 | 4 | 0 |
 
 Saw Throwers are creature without legs with four arms that they use to slowly move around. They can throw Bone Saws in one of four directions, spin to deal continuous damage and teleport behind their target.
 
@@ -566,7 +566,7 @@ Spawns in: [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biom
 ![A beefy flesh creature with a bone mace as an arm](https://i.postimg.cc/c4MJ2cV9/skull-smasher-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 80 | 10 | 10 | 0 |
+| 160 | 10 | 6 | 0 |
 
 Skull Smashers are slow beefy flesh creatures with a thick bone armor. They use a giant bone mace as a weapon and arm.
 
