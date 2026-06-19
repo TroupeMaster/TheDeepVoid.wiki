@@ -2,7 +2,7 @@
 ![The Misanthropic Hivemind](https://i.postimg.cc/cHmggMgt/hivemind-Rework.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
-| 420 | 8 | 10 | 250 |
+| 420 | 8 | 17 | 250 |
 
 A culmination of living flesh, bones and sinew. Once a great sage of the cult, now reduced to this pathetic pile of horrid meat due to the infection. It controls the entirety of the Hivemind that composes the Deathgrounds. It can see everything, feel everything, control everything. Some crazed members would find it a blessing, being one with the Flesh: it means being one step closer to the Void.
 
