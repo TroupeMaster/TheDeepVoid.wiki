@@ -179,7 +179,7 @@ For the duration of the effect, the affected entity receives double the damage f
 ### Brain Fog
 ![Brain Fog](https://i.postimg.cc/C5JZ0LXs/brain-fog.png)
 
-Brain Fog works in multiple stages: 1- Placed light sources will be removed when a player isn't near them, 2- The player forgets the existence of their pets and other players, 3- The False Hydra will start singing in random location within the misted remnants. If the player follows the singing and finds the location of the hydra 4 times, the boss will appear.
+Brain Fog works in multiple stages (effect level): Level 1- Placed light sources will be removed when a player isn't near them, Level 2- The player forgets the existence of their pets and other players, Level 4- The False Hydra will start singing in random location within the misted remnants. If the player follows the singing and finds the location of the hydra 4 times, the boss will appear.
 
 ### Combo
 ![Combo](https://i.postimg.cc/Y2Gp7nsc/combo.png)
