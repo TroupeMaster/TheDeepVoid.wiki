@@ -4,6 +4,8 @@
 
 [Misc Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#misc-effects)
 
+[False Hydra Effects](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#false-hydra-effects)
+
 ## Beneficial Effects
 
 ### Bullseye
