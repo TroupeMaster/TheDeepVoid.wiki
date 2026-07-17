@@ -8,6 +8,11 @@
 
 ## Beneficial Effects
 
+### Adapted
+![Adapted](https://i.postimg.cc/pLrj2z2Y/adapted.png)
+
+Increases attack damage, attack speed and movement speed.
+
 ### Bullseye
 ![Bullseye](https://i.postimg.cc/K8NfBncT/bullseye.png)
 
@@ -117,6 +122,11 @@ Fixation forces the Player to look at certain entities. These entities are: [Abd
 
 Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player and darkness will creep in.
 
+### Hands Of The Aberration
+![Hands Of The Aberration](https://i.postimg.cc/0QkPsdsC/hands-of-the-aberration.png)
+
+Pulls the affected entity towards the ground. If they start suffocating, they die.
+
 ### Heavy
 ![Heavy](https://i.postimg.cc/VvK6FxHj/heavy.png)
 
@@ -166,6 +176,11 @@ For the duration of the effect, the affected entity receives double the damage f
 
 ## Misc Effects
 
+### Brain Fog
+![Brain Fog](https://i.postimg.cc/C5JZ0LXs/brain-fog.png)
+
+Brain Fog works in multiple stages: 1- Placed light sources will be removed when a player isn't near them, 2- The player forgets the existence of their pets and other players, 3- The False Hydra will start singing in random location within the misted remnants. If the player follows the singing and finds the location of the hydra 4 times, the boss will appear.
+
 ### Combo
 ![Combo](https://i.postimg.cc/Y2Gp7nsc/combo.png)
 
@@ -191,22 +206,22 @@ The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass
 ### Adaptive
 ![Adaptive](https://i.postimg.cc/15x7VRg8/adaptive.png)
 
-Whenever the False Hydra is attacked, it gains one more level of resistance
+Whenever the False Hydra is attacked, it gains one more level of resistance.
 
 ### Dominate
 ![Dominate](https://i.postimg.cc/dQC4FMWP/dominate.png)
 
-Whenever the player uses a shield, the False Hydra gains strength
+Whenever the player uses a shield, the False Hydra gains strength.
 
 ### Gluttony
 ![Gluttony](https://i.postimg.cc/HLj9PFJ3/gluttony.png)
 
-Whenever the player heals, the False Hydra heals for quintuple the amount
+Whenever the player heals, the False Hydra heals for quintuple the amount.
 
 ### Terror
 ![Terror](https://i.postimg.cc/G3vJNFp5/terror.png)
 
-Whenever the player uses an item, this item is put on cooldown. Disallows the use of bows and crossbows
+Whenever the player uses an item, this item is put on cooldown. Disallows the use of bows and crossbows.
 
 ## Ingredients
 
