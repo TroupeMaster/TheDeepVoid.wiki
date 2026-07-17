@@ -184,6 +184,28 @@ Painful is inflicted on entities when the Player right clicks on an entity with 
 
 The Voidrium Mark is given to Players that are near a Beacon with Voidrium Glass on top. It stops them from breaking and placing blocks.
 
+## False Hydra Effects
+
+### Adaptive
+![Adaptive](https://i.postimg.cc/15x7VRg8/adaptive.png)
+
+Whenever the False Hydra is attacked, it gains one more level of resistance
+
+### Dominate
+![Dominate](https://i.postimg.cc/dQC4FMWP/dominate.png)
+
+Whenever the player uses a shield, the False Hydra gains strength
+
+### Gluttony
+![Gluttony](https://i.postimg.cc/HLj9PFJ3/gluttony.png)
+
+Whenever the player heals, the False Hydra heals for quintuple the amount
+
+### Terror
+![Terror](https://i.postimg.cc/G3vJNFp5/terror.png)
+
+Whenever the player uses an item, this item is put on cooldown. Disallows the use of bows and crossbows
+
 ## Ingredients
 
 ### Fishy Potion
