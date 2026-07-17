@@ -62,6 +62,24 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 
 ***
 
+## False Hydra
+![The False Hydra](https://i.postimg.cc/Tw4S4rYW/false-Hydra.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 600 | 10 | 10 | 250 |
+
+The False Hydra wanders from place to place in search of food. Once it finds a place with a lot of people, like a village, it hides itself in the ground. As it feeds, it makes people forget its existence and the existence of other people. It feeds until no one remains and then moves on in search of more food.
+
+The False Hydra has six different attacks it cycles through. It always start the fight by applying one of the following effects to the player: [Adaptive](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#adaptive), [Dominate](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#dominate), [Gluttony](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#gluttony) and [Terror](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#terror). It then tries to take a bite out of the player four times, dealing massive damage and bringing the player closer and closer to itself. It then slams the ground, summon arms to attack player and follows it with either a sweep attack or throwing a bone boulder, depending on how far the player is to the boss. Finally, it starts sliding towards the player, dealing contact damage, and the attacks repeat.
+
+The False Hydra spawns in the [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants) after the player manages to find the ''?'' entity four times at level 4 [Brain Fog](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#brain-fog).
+
+The False Hydra does not despawn and will instead heal if there are no players nearby.
+
+The False Hydra drops 3 Greater Bottle O' Enchanting, 1 Heart Of The Aberration, 4 Block Of Misted Bone Pile, 2 Golden Apple and with 8% chance: Rusty Claws.
+
+The music that plays during the fight is **Slaughter** by **DARK FANTASY STUDIO**
+
 ## Apostle Of Catastrophe
 ![The Apostle Of Catastrophe](https://i.postimg.cc/NGJ1SqL7/apostle-Of-Catastrophe-new.png)
 | Health | Attack Damage | Armor | XP amount |
