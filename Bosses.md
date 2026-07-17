@@ -80,6 +80,8 @@ The False Hydra drops 3 Greater Bottle O' Enchanting, 1 Heart Of The Aberration,
 
 The music that plays during the fight is **Slaughter** by **DARK FANTASY STUDIO**
 
+***
+
 ## Apostle Of Catastrophe
 ![The Apostle Of Catastrophe](https://i.postimg.cc/NGJ1SqL7/apostle-Of-Catastrophe-new.png)
 | Health | Attack Damage | Armor | XP amount |
