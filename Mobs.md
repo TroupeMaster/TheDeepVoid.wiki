@@ -705,18 +705,6 @@ Spawns in: [Forgotten Valley](https://github.com/TroupeMaster/TheDeepVoid/wiki/B
 
 ## Mini-bosses
 
-### Elder Mimic
-![A black figure with one giant eye](https://i.postimg.cc/GmTqDdHz/elder-Mimic-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 140 | 2 | 0 | 45 |
-
-Elder Mimics are more refined [mimics](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mimic). Unlike its inferior form, this one can use ranged attacks, teleport and create clones to disorient its victim.
-
-They drop 1 Misted Heart.
-
-Can be summoned by using a Mimic Doll on a Soul Container.
-
 ### Executioner
 ![An armored executioner with a sword](https://i.postimg.cc/mhfcGGqZ/executioner.png)
 | Health | Attack Damage | Armor | XP amount |
