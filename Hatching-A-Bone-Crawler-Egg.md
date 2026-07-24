@@ -4,7 +4,7 @@
 
 ![Bone Crawler Egg](https://i.postimg.cc/26VWSPQd/bone-crawler-egg.png)
 
-[Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) can be tamed through hatching eggs. To get Bone Crawlers Eggs the Player has to either kill a [Mother Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler) or break an egg with silk touch. Be careful, as the eggs are very fragile !
+[Bone Crawlers](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#bone-crawler) can be tamed through hatching eggs. To get Bone Crawlers Eggs the Player has to either kill a [Mother Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#mother-bone-crawler), kill the [Primordial Bone Crawler](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bosses#primordial-bone-crawler) or break an egg with silk touch. Be careful, as the eggs are very fragile!
 
 To hatch the egg, right click with an Hatching Enzyme, crafted from 1 Honey Bottle, 2 Rotten Bone, 4 Goo Ball and 2 Bone Mush.
 
