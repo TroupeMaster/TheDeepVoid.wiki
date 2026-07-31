@@ -18,7 +18,7 @@ In light, the Player's Stalker Spawn Timer will go down by 4 every tick.
 ## The Stalker
 When the Stalker appears, the targeted Player will be given the Call Of The Void effect for 21 seconds, which will make the Stalker dig to that Player when the effect ends. All Players nearby will be given the Darkness effect and will be able to hear a heartbeat followed by the sounds of souls, which indicates that the Stalker is somewhere nearby.
 
-The Stalker is afraid of light (light entities) and will run away from them. Do note that it will try to get some hits in before fleeing away. It is recommended to place a lot of torches around yourself to make sure it doesn't get those hits in. You can also build up a few blocks to be sure, but keep in mind that the Stalker can jump when attacked if the Player is not too high up on their pillar.
+The Stalker is afraid of light (light entities) and will run away from them. Do note that it will try to get some hits in before fleeing away. It is recommended to place a lot of torches around yourself to make sure it doesn't get those hits in. You can also build up a few blocks to be sure, but keep in mind that the Stalker can jump when attacked if the Player is not too high up on their pillar and can climb to reach said Player.
 
 The Stalker can also break doors, trapdoors, fences, fence gates, walls and leaves, so it cannot be trapped by those methods. This ability can be removed in the configs.
 
