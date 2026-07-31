@@ -6,6 +6,10 @@ Bait is a fishing rod enchantment. Its max level is III. When fishing with an en
 
 Bone Walker is a Boots enchantment that makes entities go faster on bone related blocks at the exchange of a bit of durability. It functions the same as Soul Speed and is incompatible with that enchantment. The formula for the amount the player's total speed is multiplied by is as follows: (Bone Walker Level * 0.105) + 1.3.
 
+## Conservation
+
+Conservation makes the Flare Gun have a 15% chance to not consume flares when fired.
+
 ## Crate Catcher
 
 Crate Catcher is a fishing rod enchantment. Its max level is III. When fishing with an enchanted rod, crates have a higher chance of getting fished up.
