@@ -33,5 +33,5 @@ A Stalker Treat can be used to lower the Spawn Timer when right clicked. If the 
 ***
 ![Stalker Treat Recipe](https://i.postimg.cc/6QPrSkdT/stalker-treat-recipe.png)
 
-## Rotten Flare Gun
-The Rotten Flare Gun can be shot at the Stalker to slow it down temporarily.
+## Flare Gun
+The Flare Gun can be fired at the Stalker to slow it down temporarily with bright flares.
