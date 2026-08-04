@@ -63,7 +63,7 @@ The music that plays during the fight is **The Haunt - Phase Spiders Battle** by
 ***
 
 ## False Hydra
-![The False Hydra](https://imgur.com/a/W7uKjyD)
+![The False Hydra](https://i.postimg.cc/3xRQq6KS/false-Hydra.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 600 | 10 | 10 | 250 |
