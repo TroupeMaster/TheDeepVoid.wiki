@@ -123,7 +123,7 @@ Fixation forces the Player to look at certain entities. These entities are: [Abd
 Hallucinate is given to the Player when under y=1. During the duration of the effect, random sounds will be played around the Player and darkness will creep in.
 
 ### Hands Of The Aberration
-![Hands Of The Aberration](https://i.postimg.cc/0QkPsdsC/hands-of-the-aberration.png)
+![Hands Of The Aberration](https://i.postimg.cc/1tFfdfJL/hands-of-the-aberration.png)
 
 Pulls the affected entity towards the ground. If they start suffocating, they die.
 
