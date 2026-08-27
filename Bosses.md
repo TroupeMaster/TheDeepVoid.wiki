@@ -76,6 +76,8 @@ The False Hydra spawns in the [Misted Remnants](https://github.com/TroupeMaster/
 
 The False Hydra does not despawn and will instead heal if there are no players nearby.
 
+The False Hydra can be refought by using a Memory Locket.
+
 The False Hydra drops 3 Greater Bottle O' Enchanting, 1 Heart Of The Aberration, 4 Block Of Misted Bone Pile, 2 Golden Apple and with 8% chance: Rusty Claws.
 
 The music that plays during the fight is **Slaughter** by **DARK FANTASY STUDIO**
