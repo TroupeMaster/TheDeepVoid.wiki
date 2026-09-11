@@ -660,11 +660,23 @@ Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bio
 | --- | --- | --- | --- |
 | 25 | 5 | 4 | 8 |
 
-Roamers are neutral creatures that wander around the Graveyard in groups. They only attack if the Player is in light.
+Roamers are neutral creatures that wander around the Graveyard in groups. They only attack if the Player is hungry, is at low health or has a negative status effect.
 
 They are guaranteed to drop 1-8 Bone and 1-8 Rotten Bone
 
 Spawns in: [Mourning Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#mourning-graveyard), [Filled Graveyard](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#filled-graveyard).
+
+### Undertaker
+![A guy slouched over with a coffin on his back](https://i.postimg.cc/pLVHbdp4/undertaker.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 240 | 32 | 15 | 25 |
+
+The Undertaker is a mysterious figure that wanders around the deep void, searching for loot to sell to the player.
+
+He always drop 2 Greater Bottle o' Enchanting.
+
+The Undertaker can spawn anywhere on the surface of the dimension except in the following biomes: [Ashen Crags](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#ashen-crags), [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh), [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#crawler-nest), [Gloomy Deathgrounds](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#gloomy-deathgrounds), [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants) and [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills). The Undertaker may only spawn after 20 minutes with a 50% if the player isn't near a [Stalker](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#stalker), no Undertakers are already alive near the player and the player doesn't have any of the following effects: [Call Of The Void](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#call-of-the-void) and [Curse Of The Cult](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#curse-of-the-cult).
 
 ## Passive Mobs
 
