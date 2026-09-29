@@ -30,7 +30,7 @@ An amalgam of flesh that gained sentience. It oversees the Deathgrounds with its
 
 The Hive's Watcher simply moves in straight lines across the arena. It can move horizontally and diagonally. Every time after moving, the Hive's Watcher will shoot ichor in random directions that inflict [Ambrosia Withdrawal](https://github.com/TroupeMaster/TheDeepVoid/wiki/Effects#ambrosia-withdrawal). When stopping, [Hive Fangs](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#hive-fangs) can occasionally appear, dealing damage to players in close proximity to them. The Hive's Watcher can also sometimes summon Bone Spikes that will follow the player, dealing damage upon coming out the ground.
 
-The Hive's Watcher can be found in the Watcher Chamber, a structure that generates underground in the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
+The Hive's Watcher can be found in the Watcher Chamber, a structure that generates in the [Staring Hills](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#staring-hills).
 
 It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) that spawns inside of the Watcher Chamber.
 
