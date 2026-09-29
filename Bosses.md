@@ -34,7 +34,7 @@ The Hive's Watcher can be found in the Watcher Chamber, a structure that generat
 
 It can be summoned by killing the [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) that spawns inside of the Watcher Chamber.
 
-The Hive's Watcher drops 2 Greater Bottle O' Enchanting, 1 Hard Flesh Smithing Template, 2 Bottle Of Ichor, 12 Ambrosial Flesh Chunk and 2 Golden Apple. With 8% chance: Rusty Claws.
+The Hive's Watcher drops 2 Greater Bottle O' Enchanting, 1 Hard Flesh Smithing Template, 2 Bottle Of Ichor, 12 Ambrosia Flesh Chunk and 2 Golden Apple. With 8% chance: Rusty Claws.
 
 When defeated, an [Eye Of The Watcher](https://github.com/TroupeMaster/TheDeepVoid/wiki/Mobs#eye-of-the-watcher) will spawn where the Hive's Watcher was killed.
 
