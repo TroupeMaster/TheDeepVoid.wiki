@@ -239,7 +239,7 @@ They always drop 8 Hunter's Hide.
 Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Forest, Windswept Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga.
 
 ### Mimic
-![A black humanoid creature](https://i.postimg.cc/wBNQYZHk/mimic-screenshot.png)
+![A black humanoid creature](https://i.postimg.cc/8P32GSf4/mimic-New-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 20 | 1 | 0 | 25 |
