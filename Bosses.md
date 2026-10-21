@@ -21,7 +21,7 @@ The music that plays during the fight is **Pitch black** by **DARK FANTASY STUDI
 ***
 
 ## Hive's Watcher
-![The Hive's Watcher](https://i.postimg.cc/yNdZbvy2/hive-Watcher-screenshot.png)
+![The Hive's Watcher](https://i.postimg.cc/Vv1Drx1M/hive-Watcher-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 500 | 8 | 5 | 350 |
@@ -141,7 +141,7 @@ The music that plays during the fight is **CHAINSAW** by **DARK FANTASY STUDIO**
 ***
 
 ## Weaver Of Souls
-![The Weaver Of Souls](https://i.postimg.cc/zBwqdzC6/Weaver-Of-Souls-screenshot.png)
+![The Weaver Of Souls](https://i.postimg.cc/Hs6BnvNL/Weaver-Of-Souls-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
 | --- | --- | --- | --- |
 | 500 | 12 | 10 | 250 |
