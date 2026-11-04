@@ -126,6 +126,8 @@ Other:
 
 2- If the player is too far away or above him, the Apostle can throw out a chain to bring the player closer, making his next attack come out faster.
 
+3- If the player is within 8 blocks of the Apostle and his stomp is not on cooldown, the Apostle will stomp the ground, dealing damage to nearby entities and pushing them away. This attack cannot be blocked, but it can be dodge by jumping.
+
 ***
 
 The Apostle Of Catastrophe can be found in the Overlooking Citadel, a structure that generates anywhere in the dimension.
