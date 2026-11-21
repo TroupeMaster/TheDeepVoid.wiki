@@ -222,7 +222,7 @@ Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biome
 
 The Maniac was once part of the cult, but he now wanders the grim canopy, hunting death vultures. His shotgun is extremely lethal with the capability of one-shotting a player in full netherite armor at point blank.
 
-He drops 1 Double-Barreled Shotgun (20%), 1 Ferryman's Lantern (25%), 2-4 Gunpowder (55%), 2-5 Dark Steel Chainmail (50%), 2-6 Dark Cloth (50%).
+He drops 1 Double-Barreled Shotgun (20%), 1 Ferryman's Lantern (25%), 2-4 Gunpowder (55%), 2-5 Dark Steel Chainmail (50%), 2-6 Dark Cloth (50%) and 1 Simple Gun Part (20%).
 
 Spawns in: [Grim Canopy](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#grim-canopy), [Watching Undergrowth](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#watching-undergrowth).
 
