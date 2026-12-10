@@ -606,7 +606,7 @@ Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Bio
 | --- | --- | --- | --- |
 | 60 | 8 | 0 | 16 |
 
-Chest Mimics are entities that rarely spawn underground, desguising themselves as regular chests. When a player tries to open it, it springs to life and attacks them relentlessly. They jump around frantically and apply Slowness III and Heavy I to its target.
+Chest Mimics are entities that rarely spawn underground, desguising themselves as regular chests. When a player tries to open it, it springs to life and attacks them relentlessly. They jump around frantically and apply Slowness III and Heavy I on hit.
 
 They drop treasure structure chest loot and 1 Amalgamated Pearl.
 
