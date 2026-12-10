@@ -238,18 +238,6 @@ They always drop 8 Hunter's Hide.
 
 Spawns in: Forest, Flower Forest, Birch Forest, Dark Forest, Old Growth Birch Forest, Windswept Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Snowy Taiga, Taiga.
 
-### Mimic
-![A black humanoid creature](https://i.postimg.cc/8P32GSf4/mimic-New-screenshot.png)
-| Health | Attack Damage | Armor | XP amount |
-| --- | --- | --- | --- |
-| 20 | 1 | 0 | 25 |
-
-Mimics are creatures that mimic the player by copying their equipment.
-
-They have a chance to drop 1-4 Misted Bone.
-
-Spawns in: [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants)
-
 ### Mother Bone Crawler
 ![A huge grey beetle-like insect with eggs on its back](https://i.postimg.cc/8cfDn2TT/mother-Crawler-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
@@ -623,6 +611,18 @@ On occasion, void can form into shapes. Sometimes, it can even mimic living bein
 They drop 1-2 Solid Void.
 
 Spawns in: by fishing.
+
+### Mimic
+![A black humanoid creature](https://i.postimg.cc/8P32GSf4/mimic-New-screenshot.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 20 | 1 | 0 | 25 |
+
+Mimics are creatures that mimic the player by copying their equipment.
+
+They have a chance to drop 1-4 Misted Bone.
+
+Spawns in: [Misted Remnants](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#misted-remnants)
 
 ### Voidborn
 ![A humanoid composed entirely of void](https://i.postimg.cc/pdKXf7cq/voidborn-screenshot.png)
