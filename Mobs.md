@@ -600,6 +600,18 @@ They don't drop anything.
 
 Spawns in: [Befouled Marsh](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biomes#befouled-marsh).
 
+### Chest Mimic
+![A chest with black tentacles coming out of it](https://i.postimg.cc/5y10Gx10/chest-mimic.png)
+| Health | Attack Damage | Armor | XP amount |
+| --- | --- | --- | --- |
+| 60 | 8 | 0 | 16 |
+
+Chest Mimics are entities that rarely spawn underground, desguising themselves as regular chests. When a player tries to open it, it springs to life and attacks them relentlessly. They jump around frantically and apply Slowness III and Heavy I to its target.
+
+They drop treasure structure chest loot and 1 Amalgamated Pearl.
+
+Spawns in: any Deep Void biome.
+
 ### Formed Void
 ![A void mass with white eyes, long arms and hands](https://i.postimg.cc/P5JgBsSR/formed-void-screenshot.png)
 | Health | Attack Damage | Armor | XP amount |
