@@ -338,7 +338,7 @@ Spawns in: [Crawler Nest](https://github.com/TroupeMaster/TheDeepVoid/wiki/Biome
 | --- | --- | --- | --- |
 | 20 | 6 | 5 | 6 |
 
-Void Watchers are mysterious beings that dwell deep in the caves of the Void. When looked at, they won't move and will inflict the Player with Blindness. When stared at for too long, they will attract the Nightmare.
+Void Watchers are mysterious beings that dwell deep in the caves of the Void. When looked at, they won't move and will inflict the Player with Blindness.
 
 They have a chance to drop either 1-3 Rotten Bone or, rarely, 1 Void Lens.
 
